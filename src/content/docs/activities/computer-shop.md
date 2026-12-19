@@ -71,7 +71,7 @@ Stock and production › Recipes says what one PC is made of: one processor, one
 
 Stock and production › Orders to produce, tab **Produce**:
 
-1. Choose the **Product** (ByteBuild Office PC), its **Unit** (Piece), the **Quantity** and **Made at** (Back store). The unit is not filled in for you: choose it.
+1. Choose the **Product** (ByteBuild Office PC), its **Unit** (Piece), the **Quantity** and **Made at** (Back store). The unit is filled in with the product's first unit; change it if you produce in another.
 2. Press **Work out ingredients**. Each ingredient shows what leaves stock and what the place holds; a row is marked **short** when the place holds less.
 3. Press **Produce**.
 
@@ -137,11 +137,13 @@ On the card, press **Make the offer**. A **Repair offer** (ROF0) opens: add the 
 
 The card moves to **Offer given** and waits for the client's answer:
 
-![The repair board: Sean Murphy's laptop under Offer given, with Accepted and Refused](/screenshots/activities/computer-shop/repair-board-offer.png)
+![The repair board: Brightside's job with its offer ROF1 accepted and the button Post the offer](/screenshots/activities/computer-shop/repair-board-offer.png)
 
 ### 3. The client accepts
 
-Press **Accepted** on the card. **Post the offer** (open ROF0 and press **Post**): posting an offer books nothing, but the bill is made only from a posted offer. Without it, **Make the bill** is refused with *post it first: an invoice is made only from a posted document*.
+Press **Accepted** on the card. The card now shows **Post the offer**: press it. Posting an offer books nothing, but the bill is made only from a posted offer, so **Make the bill** appears only after it.
+
+![The same card after Post the offer: Make the bill](/screenshots/activities/computer-shop/repair-board-posted.png)
 
 ### 4. Bill and collect
 

@@ -24,13 +24,10 @@
     ]
    },
    {
-    "sleep": 500
+    "sleep": 1000
    },
    {
-    "pick": [
-     "Unit",
-     "Piece"
-    ]
+    "sleep": 500
    },
    {
     "type": [
