@@ -43,7 +43,7 @@ The ERP offers posted documents with this bank on the right side (the receiving 
 
 ### Write a new document for it
 
-1. Press **Match** on the line. Under the matches, press **Write a new document: …**: a receipt for money in, a payment for money out.
+1. Press **Match** on the line. Under the matches, press **Write a new document: …**: a receipt for money in, a payment for money out. Each button names the type and the category it opens in (for example *Receipt · Cash desk* or *Receipt · Journal*), so types with the same name are told apart.
 2. The editor opens with the bank and the date filled in, and the statement line shown above.
 3. Choose the client or supplier, type the invoice numbers and the amount. The amount is not filled in for you.
 4. Save and post.

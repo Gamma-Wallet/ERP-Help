@@ -20,14 +20,41 @@ In the starter pack, three types sell assets: **Sales invoice, goods**, **Sales 
 2. Add a line with the asset's product and unit. The price proposed is what is left of the asset in the book that posts. You may change it.
 3. Save and post the document as usual.
 
-![A draft sales invoice with the delivery van on a Fixed asset line](/screenshots/general/fixed-assets/asset-sale-line.png)
+![The posted sales invoice INV4 with the delivery van on a Fixed asset line](/screenshots/general/fixed-assets/asset-sale-line.png)
 
 ### What happens when it posts
 
 - The entries are written by the line's posting scenario, like any other sale. Stock moves as on any sale.
-- Each asset line keeps the asset's cost, its depreciation so far and its book value, in the company's currency. Posting the gain or loss, and taking the cost and depreciation off the books, is configuration: your company adds those scenario lines. The starter pack adds none. See [Posting groups](/general/accounting/posting-groups/).
+- Each asset line keeps the asset's cost, its depreciation so far and its book value, in the company's currency. The starter pack's scenario for a fixed-asset line reads them and posts:
+
+  | Side | Amount | Account (Ireland) |
+  |------|--------|-------------------|
+  | Debit | Price with VAT | 2201 Trade debtors |
+  | Credit | VAT | 4401 Output VAT |
+  | Credit | Price | 5103 Gain on disposal |
+  | Debit | Depreciation so far | The category's accumulated depreciation, e.g. 1203 |
+  | Credit | Cost | The category's asset account, e.g. 1103 |
+  | Debit | Book value | 7702 Loss on disposal |
+
+  The price less the book value is the gain or loss. Other countries use their own accounts; change them under Accounting setup › Scenario lines (see [Posting groups](/general/accounting/posting-groups/)).
 - The asset is marked sold in **every** depreciation book, the Tax book too, and leaves all their depreciation runs.
 - On Fixed assets › Depreciation it shows as **Disposed**, and Remaining asset value no longer counts it.
+
+### Worked example: the delivery van
+
+Liffey Trading sells its van (cost 28,000, depreciated 460.02 in December, book value 27,539.98) to Quayside Offices for 26,500 plus 23% VAT. INV4 posts:
+
+| Account | Debit | Credit |
+|---------|------:|-------:|
+| 1103 Plant and machinery | | 28,000.00 |
+| 1203 Plant and machinery (accumulated depreciation) | 460.02 | |
+| 2201 Trade debtors | 32,595.00 | |
+| 4401 Output VAT | | 6,095.00 |
+| 5103 Gain on disposal | | 26,500.00 |
+| 7702 Loss on disposal | 27,539.98 | |
+| **Total** | **60,595.00** | **60,595.00** |
+
+The loss is 27,539.98 − 26,500.00 = 1,039.98. The van is now Disposed in both books.
 
 ### Correct a sale
 
