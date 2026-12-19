@@ -1,0 +1,174 @@
+[
+ {
+  "user": "sean.till",
+  "place": "Till 1",
+  "name": "activities/minimarket/till-card",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "wait": "input[aria-label='Scan a barcode']"
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "on": "Drinks"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Iced coffee 250 ml"
+   },
+   {
+    "sleep": 700
+   },
+   {
+    "on": "Snacks"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Milk chocolate bar 45 g"
+   },
+   {
+    "sleep": 700
+   },
+   {
+    "text": "Pay",
+    "exact": true
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Credit card"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "text": "Exact"
+   },
+   {
+    "sleep": 600
+   }
+  ]
+ },
+ {
+  "user": "sean.till",
+  "place": "Till 1",
+  "name": "activities/minimarket/till-menu",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "wait": "input[aria-label='Scan a barcode']"
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "on": "Drinks"
+   },
+   {
+    "sleep": 800
+   }
+  ]
+ },
+ {
+  "user": "sean.till",
+  "place": "Till 1",
+  "name": "activities/minimarket/till-basket",
+  "actions": [
+   {
+    "on": "Drinks"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Still water 500 ml"
+   },
+   {
+    "sleep": 700
+   },
+   {
+    "on": "Still water 500 ml"
+   },
+   {
+    "sleep": 700
+   },
+   {
+    "on": "Snacks"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Cheese and onion crisps 50 g"
+   },
+   {
+    "sleep": 700
+   }
+  ]
+ },
+ {
+  "user": "sean.till",
+  "place": "Till 1",
+  "name": "activities/minimarket/till-shift",
+  "actions": [
+   {
+    "text": "Shift"
+   },
+   {
+    "sleep": 2000
+   }
+  ]
+ },
+ {
+  "user": "ie-minimarket",
+  "name": "activities/minimarket/sale-menu",
+  "actions": [
+   {
+    "menu": [
+     "Products and services",
+     "Sale menu categories"
+    ]
+   },
+   {
+    "sleep": 2000
+   }
+  ]
+ },
+ {
+  "user": "ie-minimarket",
+  "name": "activities/minimarket/shift-closed",
+  "goto": "/pos-shifts",
+  "actions": [
+   {
+    "sleep": 2000
+   }
+  ]
+ },
+ {
+  "user": "ie-minimarket",
+  "name": "activities/minimarket/bakery-payment",
+  "goto": "/documents/cash-desk/01a28fe4-7b34-7932-abf8-66db455976ea",
+  "actions": [
+   {
+    "sleep": 2000
+   }
+  ]
+ }
+]
