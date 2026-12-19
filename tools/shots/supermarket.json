@@ -18,7 +18,7 @@
  {
   "user": "ie-supermarket",
   "name": "activities/supermarket/purchase-lots",
-  "goto": "/documents/purchases/01a28f99-9957-7b62-8189-b4fc8c995b1e",
+  "goto": "/documents/purchases/01a28fd2-5bf4-7eb7-8c7a-3f5bdfa4c323",
   "actions": [
    {
     "sleep": 1800
@@ -157,7 +157,7 @@
  {
   "user": "ie-supermarket",
   "name": "activities/supermarket/till-bill",
-  "goto": "/documents/sales/01a28fa3-d94d-732e-8df1-14508802bd3c",
+  "goto": "/documents/sales/01a28fd5-ff94-79cb-b13a-3eeef4958adc",
   "actions": [
    {
     "sleep": 1800
@@ -180,6 +180,32 @@
    },
    {
     "text": "Shift"
+   },
+   {
+    "sleep": 1500
+   }
+  ]
+ },
+ {
+  "user": "ie-supermarket",
+  "name": "activities/supermarket/write-off",
+  "goto": "/documents/transfers/01a28fd6-7d0a-7587-badd-9b4a3c54a43d",
+  "actions": [
+   {
+    "sleep": 1800
+   }
+  ]
+ },
+ {
+  "user": "ie-supermarket",
+  "name": "activities/supermarket/write-off-posting",
+  "goto": "/documents/transfers/01a28fd6-7d0a-7587-badd-9b4a3c54a43d",
+  "actions": [
+   {
+    "sleep": 1500
+   },
+   {
+    "on": "Posting"
    },
    {
     "sleep": 1500

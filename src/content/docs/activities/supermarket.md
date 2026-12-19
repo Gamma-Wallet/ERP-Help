@@ -1,6 +1,6 @@
 ---
 title: Supermarket (lots, expiry and barcodes)
-description: A supermarket that buys fresh food lot by lot with expiry dates, sells at the till by barcode, never sells an expired lot, and closes the shift at night, worked on the demo company Harbour Fresh Supermarket.
+description: A supermarket that buys fresh food lot by lot with expiry dates, sells at the till by barcode, never sells an expired lot, closes the shift at night and writes off what expired, worked on the demo company Harbour Fresh Supermarket.
 sidebar:
   order: 2
 ---
@@ -87,7 +87,7 @@ Stock and production › Lots, tab **Find**, lists every lot held, soonest expir
 
 ![The Lots screen filtered to lots already expired: M1212 in the stockroom and in the shop](/screenshots/activities/supermarket/lots-expiring.png)
 
-Nothing alerts anyone: check this list every morning and take the expired lot off the shelf.
+Nothing alerts anyone: check this list every morning, take the expired lot off the shelf and [write it off](#writing-off-the-expired-milk).
 
 ## Selling at the till
 
@@ -101,11 +101,11 @@ She taps M1216, scans the second milk (M1216 again: the line goes to 2), the yog
 
 ![The basket: 2 milk of lot M1216, yogurt of lot Y0103, cola and crisps, 10.65 to pay](/screenshots/activities/supermarket/till-basket.png)
 
-**Pay**, **Cash**, **Exact**, **Pay 10.65**. The bill RCPT2 is issued and posted only now, to the walk-in client, from the shop: stock of those lots leaves the shop, and 2201 Trade debtors 10.65 goes against 5001 Sales of goods 9.55 and 4401 Output VAT 1.10 (23% on the cola and crisps only). The payment POSR0 moves the 10.65 from 2201 to the cash desk, 2801.
+**Pay**, **Cash**, **Exact**, **Pay 10.65**. The bill RCPT0 is issued and posted only now, to the walk-in client, from the shop: stock of those lots leaves the shop, and 2201 Trade debtors 10.65 goes against 5001 Sales of goods 9.55 and 4401 Output VAT 1.10 (23% on the cola and crisps only). The payment POSR0 moves the 10.65 from 2201 to the cash desk, 2801.
 
-Two more customers follow: cheddar and milk of lot M1221 (RCPT3, 5.28), then yogurt and crisps (RCPT4, 4.64). Every bill keeps its lots on its lines:
+Two more customers follow: cheddar and milk of lot M1221 (RCPT1, 5.28), then yogurt and crisps (RCPT2, 4.64). Every bill keeps its lots on its lines:
 
-![The posted bill RCPT4: yogurt with lot Y0103 and its expiry date, crisps without a lot](/screenshots/activities/supermarket/till-bill.png)
+![The posted bill RCPT2: yogurt with lot Y0103 and its expiry date, crisps without a lot](/screenshots/activities/supermarket/till-bill.png)
 
 :::note
 If an expired lot reaches a bill anyway (the product type was changed, or a document typed by hand), posting refuses it with *lot M1212 of Fresh milk 1 L expired on 2026-12-18*. The till then saves nothing, and the basket stays as it was to fix.
@@ -119,16 +119,32 @@ At night the **Shift** tab shows what the till took: 3 bills, 20.57 in sales, al
 
 Aoife counts the drawer, types **170.57** in **Counted cash** and presses **Close the shift**. Only then does the till show what was expected (150.00 + 20.57 = 170.57) and the difference, here 0.00. A closed shift is final.
 
+## Writing off the expired milk
+
+The expired milk can't be sold, so it leaves the books as a loss. Documents › Transfers › New, type **Stock write-off**, from **Harbour Fresh shop** (a write-off has no To). One **Written-off goods** line: Fresh milk 1 L, lot **M1212**, quantity 10. A write-off may take an expired lot: only a client can't receive one.
+
+![The posted write-off WOF0: 10 milk of lot M1212 from the shop](/screenshots/activities/supermarket/write-off.png)
+
+Posting takes the lot off the shelf and posts what the milk cost, not what it sells for: 10 × 0.62 = 6.20 from 6001 Purchases of goods to 7705 Inventory losses and waste.
+
+![The Posting tab of WOF0: 7705 Inventory losses and waste 6.20 debit, 6001 Purchases of goods 6.20 credit](/screenshots/activities/supermarket/write-off-posting.png)
+
+The 14 left in the stockroom are a second write-off, WOF1, from the Stockroom: 8.68. A write-off posted by mistake is undone with **Reverse**: *Reversal of stock write-off* puts the lot back where it was, at the same cost.
+
+There is no document for goods found: stock comes in only with a purchase bill or from another place of the company.
+
 ## Where the stock is now
 
 | Place | Lot | Product | Quantity | Expires |
 |-------|-----|---------|---------:|---------|
-| Harbour Fresh shop | M1212 | Fresh milk 1 L | 10 | 18/12/2026, expired |
 | Harbour Fresh shop | M1216 | Fresh milk 1 L | 28 | 23/12/2026 |
 | Harbour Fresh shop | M1221 | Fresh milk 1 L | 19 | 26/12/2026 |
 | Harbour Fresh shop | Y0103 | Natural yogurt 500 g | 10 | 03/01/2027 |
 | Harbour Fresh shop | C0315 | Mature cheddar 200 g | 7 | 15/03/2027 |
-| Stockroom | M1212 | Fresh milk 1 L | 14 | 18/12/2026, expired |
+| Stockroom | M1216 | Fresh milk 1 L | 18 | 23/12/2026 |
+| Stockroom | M1221 | Fresh milk 1 L | 28 | 26/12/2026 |
+| Stockroom | Y0103 | Natural yogurt 500 g | 18 | 03/01/2027 |
+| Stockroom | C0315 | Mature cheddar 200 g | 12 | 15/03/2027 |
 
 ## Do it with Claude
 
@@ -140,6 +156,7 @@ Ask in your own words; Claude shows what it will do and waits for your yes. For 
 - *"Book Shannon Dairy's invoice SD-30418 into the stockroom: 24 milk lot M1212 expiring 18 December and 48 lot M1216 expiring the 23rd at 0.62, 30 yogurt lot Y0103 expiring 3 January at 1.10."* (`save_draft_document`, `post_document`)
 - *"Move 30 milk of lot M1216 and 12 yogurt to the shop."* (`save_draft_document` with a transfer, `post_document`)
 - *"Which lots of milk does the shop hold, and has any expired?"* (`lots_held`, which marks an expired lot)
+- *"Write off the 14 expired milk of lot M1212 in the stockroom."* (`save_draft_document` with a stock write-off, `post_document`)
 - *"Open Till 1 with 150 in the drawer"*, and at night *"close it, I counted 170.57"* (`pos_shift`)
 
 The basket at the till is rung up on the till screen itself.
