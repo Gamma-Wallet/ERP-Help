@@ -1,0 +1,842 @@
+[
+ {
+  "user": "ie-general",
+  "name": "general/accounting/chart-tree",
+  "goto": "/entities/charts",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/accounting/chart-setup",
+  "goto": "/setup/charts",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/accounting/closed-periods",
+  "goto": "/config/closed-periods",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/accounting/posting-scenarios",
+  "goto": "/config/scenarios",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/accounting/unbalanced-scenarios",
+  "goto": "/reports/unbalanced-scenarios",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "text": "Show"
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/accounting/vat-groups",
+  "goto": "/config/vat-groups",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/accounting/vat-books",
+  "goto": "/reports/vat-register",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "pick": [
+     "Document categories",
+     "Sales"
+    ]
+   },
+   {
+    "text": "Show"
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/accounting/year-closing",
+  "goto": "/year-closing",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/documents/approval-limits",
+  "goto": "/config/approval-limits",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/documents/generate-menu",
+  "goto": "/documents/01a28f02-a6a2-7e52-a06b-9acde329829d/01a28f1e-af6e-7b2a-bf42-f5947519c330",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "text": "Generate"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/documents/sales-list",
+  "goto": "/documents/01a28f02-a5ed-78e2-b9e3-b033f303438b",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/documents/posting-tab",
+  "goto": "/documents/01a28f02-a5ed-78e2-b9e3-b033f303438b/01a28f0d-32dd-7fd6-801b-81cbffe32517",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Posting"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/documents/lines-grid",
+  "goto": "/documents/01a28f02-a5ed-78e2-b9e3-b033f303438b/01a28f0d-6174-7a21-8238-9733fe6b0477",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/documents/side-balance",
+  "goto": "/documents/01a28f02-a5ed-78e2-b9e3-b033f303438b/01a28f0d-3553-7dbd-b5e2-731b1e04ca57",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/documents/receipt-invoice-number",
+  "goto": "/documents/01a28f02-a6a2-77ff-8112-9ca6ae61d672/01a28f16-c8c3-70cb-b158-f7f71038a53a",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/documents/client-ledger",
+  "goto": "/reports/partner-ledger",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "pick": [
+     "Partner",
+     "Quayside"
+    ]
+   },
+   {
+    "text": "Show"
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/documents/reverse-dialog",
+  "goto": "/documents/01a28f02-a5ed-78e2-b9e3-b033f303438b/01a28f0d-32dd-7fd6-801b-81cbffe32517",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "text": "Generate"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "on": "Reverse…"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/fixed-assets/run-preview",
+  "goto": "/depreciation",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "pick": [
+     "Book",
+     "Company book"
+    ]
+   },
+   {
+    "on": "Run"
+   },
+   {
+    "type": [
+     "Up to",
+     "2027-01-31"
+    ]
+   },
+   {
+    "text": "Preview"
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/fixed-assets/remaining-value",
+  "goto": "/asset-value",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "pick": [
+     "Book",
+     "Company book"
+    ]
+   },
+   {
+    "pick": [
+     "Asset (product)",
+     "Delivery van"
+    ]
+   },
+   {
+    "pick": [
+     "Unit",
+     "Piece"
+    ]
+   },
+   {
+    "text": "Show"
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/fixed-assets/assets-tab",
+  "goto": "/depreciation",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "pick": [
+     "Book",
+     "Company book"
+    ]
+   },
+   {
+    "on": "Assets"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/fixed-assets/asset-sale-line",
+  "goto": "/documents/01a28f02-a5ed-78e2-b9e3-b033f303438b/01a28f1e-b124-7a79-b235-ad08f301e48b",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/money/bank-statements-list",
+  "goto": "/bank-statements",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/money/bank-statement-match",
+  "goto": "/bank-statements",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "text": "Lines"
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "text": "Match"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/money/currency-rates",
+  "goto": "/currencies",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "USD"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/money/bank-accounts-connected",
+  "goto": "/bank-statements",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/money/payment-methods",
+  "goto": "/config/payment-methods",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/money/payment-methods-by-cost-centre",
+  "goto": "/config/payment-method-cost-centers",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/registers/cost-centres-tree",
+  "goto": "/entities/cost-centers",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/registers/partners-list",
+  "goto": "/entities/partners",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Clients"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Harbour Cafe Ltd"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/registers/partner-ledger",
+  "goto": "/reports/partner-ledger",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "pick": [
+     "Partner",
+     "Harbour"
+    ]
+   },
+   {
+    "text": "Show"
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/registers/products-list",
+  "goto": "/entities/products",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Espresso beans 1 kg"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/registers/product-type-editor",
+  "goto": "/setup/products",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Goods"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/registers/product-units",
+  "goto": "/entities/products",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Espresso beans 1 kg"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Units"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/registers/sale-prices",
+  "goto": "/config/sale-prices",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/reports/dashboard",
+  "goto": "/dashboard",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/reports/dashboard-items",
+  "goto": "/config/dashboard-items",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/reports/trial-balance",
+  "goto": "/reports/trial-balance",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "text": "Show"
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/setup/migration-tree",
+  "goto": "/migration",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/setup/document-type-general",
+  "goto": "/document-types",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "INV"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/setup/print-template",
+  "goto": "/config/templates",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/stock/stock-report",
+  "goto": "/reports/stock",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "text": "Show"
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/stock/negative-stock-settings",
+  "goto": "/entities/cost-centers",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "LIFFEYTRADIN"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/users/approval-limits",
+  "goto": "/config/approval-limits",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/users/rights-menu",
+  "goto": "/rights",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "pick": [
+     "Role",
+     "Cashier"
+    ]
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Menu"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/users/rights-registers",
+  "goto": "/rights",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "pick": [
+     "Role",
+     "Seller"
+    ]
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Registers"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/users/sign-ins",
+  "goto": "/user-activity",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/users/activity-change",
+  "goto": "/user-activity",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Activity"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "click": "table tbody tr"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-general",
+  "name": "general/users/user-form",
+  "goto": "/entities/users",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Seller"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Aoife Kelly"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Sign-in"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ }
+]

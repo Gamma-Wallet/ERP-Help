@@ -1,0 +1,5 @@
+[
+ { "anonymous": true, "name": "start-here/sign-in", "goto": "/", "actions": [{ "wait": "input[name=username]" }] },
+ { "user": "ie-general", "name": "start-here/home", "goto": "/" },
+ { "user": "ie-general", "name": "start-here/dashboard", "goto": "/dashboard", "actions": [{ "sleep": 1500 }] }
+]

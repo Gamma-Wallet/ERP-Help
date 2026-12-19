@@ -17,6 +17,20 @@ export default defineConfig({
 			lastUpdated: true,
 			sidebar: [
 				{ label: 'Start here', items: [{ autogenerate: { directory: 'start-here' } }] },
+				{
+					label: 'General (every business)',
+					items: [
+						{ label: 'Documents', collapsed: true, items: [{ autogenerate: { directory: 'general/documents' } }] },
+						{ label: 'Accounting and VAT', collapsed: true, items: [{ autogenerate: { directory: 'general/accounting' } }] },
+						{ label: 'Registers', collapsed: true, items: [{ autogenerate: { directory: 'general/registers' } }] },
+						{ label: 'Money and banks', collapsed: true, items: [{ autogenerate: { directory: 'general/money' } }] },
+						{ label: 'Stock and production', collapsed: true, items: [{ autogenerate: { directory: 'general/stock' } }] },
+						{ label: 'Fixed assets', collapsed: true, items: [{ autogenerate: { directory: 'general/fixed-assets' } }] },
+						{ label: 'Reports', collapsed: true, items: [{ autogenerate: { directory: 'general/reports' } }] },
+						{ label: 'Users and rights', collapsed: true, items: [{ autogenerate: { directory: 'general/users' } }] },
+						{ label: 'Setup', collapsed: true, items: [{ autogenerate: { directory: 'general/setup' } }] },
+					],
+				},
 			],
 		}),
 	],

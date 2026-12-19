@@ -16,15 +16,15 @@ A company is made on the server by whoever runs Gamma ERP, with the `create-comp
 | Activity | What it adds |
 |---|---|
 | General | Everything in the country's pack |
-| Retail: Supermarket, Minimarket, Flower shop | Point of sale, warehouse, goods documents |
+| Retail: Supermarket, Minimarket, Flower shop | Shop till, warehouse, goods documents |
 | Retail: Computer shop | Also production and disassembly (assembling computers), repairs and sales orders |
 | Wholesale | Orders, offers, contracts, goods out to clients and staff |
 | Service | Service invoices and contracts |
 | Service: Internet provider (ISP) | Service contracts billed by plan, a till, equipment lent to clients and returned |
 | Service: Car service, Electronics repair | Repair point of sale: intake, offer, repair board, parts from the warehouse |
-| Hospitality: Bar, Restaurant, Fast food | Point of sale and kitchen goods |
-| Beauty: Barber / beauty salon | Point of sale |
-| Accommodation: Hotel | Point of sale and warehouse |
+| Hospitality: Bar, Restaurant, Fast food | Restaurant till with halls, tables and counters, the kitchen, table orders, recipes and production |
+| Beauty: Barber / beauty salon | Shop till |
+| Accommodation: Hotel | Hotel point of sale with floors and rooms, warehouse |
 
 ## First steps for the administrator
 

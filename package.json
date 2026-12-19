@@ -18,6 +18,7 @@
   "license": "AGPL-3.0-only",
   "private": true,
   "devDependencies": {
+    "playwright": "^1.56.1",
     "wrangler": "^4.176.0"
   }
 }
