@@ -1,0 +1,11 @@
+name = "gamma-erp-help"
+compatibility_date = "2026-12-01"
+
+# Static site on Workers static assets (the account is on the unified Workers & Pages model, like the Blog).
+[assets]
+directory = "./dist"
+not_found_handling = "404-page"
+
+[[routes]]
+pattern = "erphelp.gamma-wallet.com"
+custom_domain = true

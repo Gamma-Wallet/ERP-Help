@@ -1,0 +1,13 @@
+/* Gamma brand: sky blue #4fb7e8 (Development/WebSite/src/styles.css is the source of truth). System fonts. */
+:root {
+	--sl-color-accent-low: #0d3447;
+	--sl-color-accent: #4fb7e8;
+	--sl-color-accent-high: #c9ecfb;
+}
+:root[data-theme='light'] {
+	--sl-color-accent-low: #d6f0fb;
+	--sl-color-accent: #1f86b8;
+	--sl-color-accent-high: #0b3e57;
+}
+.site-title img { height: 1.6rem; width: auto; }
+.screenshot { border: 1px solid var(--sl-color-gray-5); border-radius: 0.5rem; }

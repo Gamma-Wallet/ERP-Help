@@ -1,0 +1,32 @@
+---
+title: Gamma ERP Help
+description: Help for Gamma ERP, the open-source ERP. The shared accounting setup, explained once, and step-by-step scenarios for every type of business.
+template: splash
+hero:
+  tagline: The accounting setup every company shares, explained once. Then step-by-step scenarios for your type of business, from a corner shop to a car service, an ISP or a hotel.
+  actions:
+    - text: Start here
+      link: /start-here/what-is-gamma-erp/
+      icon: right-arrow
+    - text: Gamma ERP on GitHub
+      link: https://github.com/Gamma-Wallet/GammaERP
+      icon: external
+      variant: minimal
+---
+
+import { Card, CardGrid } from '@astrojs/starlight/components';
+
+<CardGrid>
+	<Card title="Start here" icon="rocket">
+		Sign in, choose where you work, find your way around the menu and the dashboard. [Open](/start-here/what-is-gamma-erp/)
+	</Card>
+	<Card title="General" icon="open-book">
+		What every business shares: the chart of accounts and posting, documents and reversals, VAT, banks, stock, fixed assets and depreciation, closing and reports. *Coming next.*
+	</Card>
+	<Card title="By type of business" icon="seti:folder">
+		Shops, wholesale, repair services, a computer shop that assembles, an internet provider, bars, restaurants and hotels: a normal day, month end and common problems. *Being added one by one.*
+	</Card>
+	<Card title="Do it with Claude" icon="star">
+		Every action can also be done by asking Claude. Each scenario says what to ask. [How it works](/start-here/with-claude/)
+	</Card>
+</CardGrid>
