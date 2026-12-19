@@ -1,0 +1,189 @@
+[
+ {
+  "user": "ie-supermarket",
+  "name": "activities/supermarket/fresh-type",
+  "goto": "/setup/products",
+  "actions": [
+   {
+    "sleep": 1500
+   },
+   {
+    "on": "Fresh food"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-supermarket",
+  "name": "activities/supermarket/purchase-lots",
+  "goto": "/documents/purchases/01a28f99-9957-7b62-8189-b4fc8c995b1e",
+  "actions": [
+   {
+    "sleep": 1800
+   }
+  ]
+ },
+ {
+  "user": "ie-supermarket",
+  "name": "general/stock/lots-find",
+  "goto": "/lots",
+  "actions": [
+   {
+    "sleep": 1500
+   }
+  ]
+ },
+ {
+  "user": "ie-supermarket",
+  "name": "activities/supermarket/lots-expiring",
+  "goto": "/lots",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "type": [
+     "Expiring within days",
+     "0"
+    ]
+   },
+   {
+    "sleep": 1500
+   }
+  ]
+ },
+ {
+  "user": "aoife.cashier",
+  "place": "Till 1",
+  "name": "activities/supermarket/till-lot-picker",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "wait": "input[aria-label='Scan a barcode']"
+   },
+   {
+    "fill": [
+     "input[aria-label='Scan a barcode']",
+     "5391000100011"
+    ]
+   },
+   {
+    "press": "Enter"
+   },
+   {
+    "sleep": 1500
+   }
+  ]
+ },
+ {
+  "user": "aoife.cashier",
+  "name": "activities/supermarket/till-basket",
+  "actions": [
+   {
+    "text": "M1216"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "fill": [
+     "input[aria-label='Scan a barcode']",
+     "5391000100011"
+    ]
+   },
+   {
+    "press": "Enter"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "text": "M1216"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "fill": [
+     "input[aria-label='Scan a barcode']",
+     "5391000100028"
+    ]
+   },
+   {
+    "press": "Enter"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "text": "Y0103"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "fill": [
+     "input[aria-label='Scan a barcode']",
+     "5391000200018"
+    ]
+   },
+   {
+    "press": "Enter"
+   },
+   {
+    "sleep": 700
+   },
+   {
+    "fill": [
+     "input[aria-label='Scan a barcode']",
+     "5391000200025"
+    ]
+   },
+   {
+    "press": "Enter"
+   },
+   {
+    "sleep": 1000
+   }
+  ]
+ },
+ {
+  "user": "ie-supermarket",
+  "name": "activities/supermarket/till-bill",
+  "goto": "/documents/sales/01a28fa3-d94d-732e-8df1-14508802bd3c",
+  "actions": [
+   {
+    "sleep": 1800
+   }
+  ]
+ },
+ {
+  "user": "aoife.cashier",
+  "place": "Till 1",
+  "name": "activities/supermarket/till-shift",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "wait": "input[aria-label='Scan a barcode']"
+   },
+   {
+    "text": "Shift"
+   },
+   {
+    "sleep": 1500
+   }
+  ]
+ }
+]

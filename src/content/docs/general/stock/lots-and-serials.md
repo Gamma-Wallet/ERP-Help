@@ -33,7 +33,7 @@ Stock already held when you switch tracking on has no lots or numbers. Give them
 3. On anything else, click into the **Lot** box. It lists the lots the giving side holds, earliest expiry first, with quantity and expiry. Nothing is chosen for you.
 4. Post the document.
 
-A draft can be saved without a lot; the check runs at posting. At the point of sale the cashier picks one of the lots held there.
+A draft can be saved without a lot; the check runs at posting. At the point of sale the cashier picks one of the lots held there; a lot that expired is shown as *expired* and can't be picked when its type refuses expired lots.
 
 ### Find a lot and check expiry
 
@@ -43,7 +43,7 @@ A draft can be saved without a lot; the check runs at posting. At the point of s
 
 The list shows what is held of each lot, soonest expiry first. Nothing alerts anyone: you read expiry here.
 
-<!-- shot: general/stock/lots-find | /lots | The Lots Find tab with "Expiring within days" set to 30: a few lots of a food product with expiry dates, holders and quantities -->
+![The Lots Find tab: lots of milk, yogurt and cheddar with their expiry dates, where they are held and how many](/screenshots/general/stock/lots-find.png)
 
 ### Give a lot to stock already held
 

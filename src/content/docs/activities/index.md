@@ -19,5 +19,6 @@ The activity is chosen when the company is made (see [A new company](/start-here
 | Business | Demo company | Page |
 |----------|--------------|------|
 | Computer shop, with assembly and repairs | ByteBuild Computers | [Computer shop](/activities/computer-shop/) |
+| Supermarket, with lots, expiry and barcodes | Harbour Fresh Supermarket | [Supermarket](/activities/supermarket/) |
 
 More businesses are added as their scenarios are worked through.
