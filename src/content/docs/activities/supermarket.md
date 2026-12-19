@@ -29,7 +29,7 @@ Harbour Fresh's places, made in Company › Cost centres (see [Cost centres](/ge
 | CASH1 | Shop cash desk | Cash desk, account 2801 | The tills' cash goes here |
 | BANK1 | Business current account | Bank, account 2803 | Card and bank payments |
 
-On the shop's **Point of sale** tab, the **Cash desk** is set to *Shop cash desk*. In Currencies and payments › Payment methods by cost centre, Cash goes to the cash desk, and card and bank QR go to the bank account.
+On the shop's **Point of sale** tab, the **Cash desk** is set to *Shop cash desk*. In Currencies and payments › Payment methods by cost centre, three rows **for the shop** (the point of sale, not the company): Cash to the cash desk, Credit card and Bank transfer (QR) to the bank account. A link set on another cost centre is not used by the shop's tills.
 
 ### A product type that tracks lots
 

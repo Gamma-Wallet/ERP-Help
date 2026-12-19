@@ -85,9 +85,9 @@ Documents posted from now on use it. Entries already posted never change. Switch
 
 ## Check that everything balances
 
-Unbalanced scenarios tries every active scenario on two sample lines and lists the ones that cannot balance, or have no lines, and why. The samples include a sold asset's cost, depreciation and book value, so asset sale lines are checked too. A depreciation scenario of a book that does not post (the Tax book) needs no lines and is not listed. It changes nothing. An empty list means every scenario balances.
+Unbalanced scenarios tries every active scenario on two sample lines and lists the ones that cannot balance, or have no lines, and why. The samples include a sold asset's cost, depreciation and book value, so asset sale lines are checked too. A depreciation scenario of a book that does not post (the Tax book), or one that depreciates nothing (Land: no months, 0 %), needs no lines and is not listed. It changes nothing. An empty list says *Every scenario balances.*
 
-![The Unbalanced scenarios check after Show, listing scenarios with their reasons](/screenshots/general/accounting/unbalanced-scenarios.png)
+![The Unbalanced scenarios check after Show: Every scenario balances](/screenshots/general/accounting/unbalanced-scenarios.png)
 
 ## If posting is refused
 
