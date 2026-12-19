@@ -23,7 +23,7 @@ A **recipe** says what one of a product is made of. The same recipe is used thre
 
 Later productions and sales use it; documents already made do not change. Changing a row keeps the old one as history. Recipes go one level deep: an ingredient that is itself made here is produced first.
 
-<!-- shot: general/stock/recipe | /config/product-recipes | The recipe of a desktop computer: case, motherboard, processor, memory and disk, one piece each, recovered percent 100 -->
+![The recipe of the ByteBuild Office PC: processor, motherboard, two memory modules, disk and case](/screenshots/general/stock/recipe.png)
 
 ## Produce
 
@@ -34,7 +34,7 @@ Later productions and sales use it; documents already made do not change. Changi
 
 A Production document is made, numbered and posted. Ingredients leave the place at their cost, oldest layers first. The product comes in at the same place at what the raw materials cost. Waste goes out of stock as an expense.
 
-<!-- shot: general/stock/produce | /production | The Produce tab after Work out ingredients for 2 desktop computers at the workshop, one ingredient marked short -->
+![The Produce tab after Work out ingredients for 6 office PCs at the back store: the SSD is marked short, 5 held for 6 needed](/screenshots/general/stock/produce.png)
 
 ### Produce for a customer's order
 

@@ -1,0 +1,23 @@
+---
+title: Scenarios by business
+description: Step-by-step scenarios for each type of business in Gamma ERP, worked on real demo companies with real figures.
+sidebar:
+  order: 0
+---
+
+The [General](/general/documents/life-cycle/) section covers what every business shares: documents, posting, VAT, stock, depreciation, users. This section shows how **one type of business** works day to day, on a demo company of that activity in Ireland, with the real documents and figures the ERP produced.
+
+Each page follows the same pattern:
+
+1. **What the activity sets up**: the places, documents and screens the company gets when it is made with this activity.
+2. **Getting ready**: the registers and settings to fill in once.
+3. **Scenarios**: the work of a normal day, step by step, with screenshots and the entries posted.
+4. **Do it with Claude**: what to ask Claude for the same work.
+
+The activity is chosen when the company is made (see [A new company](/start-here/new-company/)). It decides the starting configuration only: everything can be changed later, and every company can use every feature.
+
+| Business | Demo company | Page |
+|----------|--------------|------|
+| Computer shop, with assembly and repairs | ByteBuild Computers | [Computer shop](/activities/computer-shop/) |
+
+More businesses are added as their scenarios are worked through.

@@ -1,0 +1,5 @@
+[
+ {"user": "ie-computers", "name": "activities/computer-shop/repair-intake", "goto": "/documents/repairs/01a28f7d-20b6-7305-bb6a-64b437f00615", "actions": [{"sleep": 1500}]},
+ {"user": "ie-computers", "name": "activities/computer-shop/repair-offer", "goto": "/documents/repairs/01a28f7d-61d4-7ce8-acf4-cfb594fab68b", "actions": [{"sleep": 1500}]},
+ {"user": "ie-computers", "name": "activities/computer-shop/repair-board-offer", "actions": [{"menu": ["Repairs", "Repair board"]}, {"sleep": 1500}]}
+]

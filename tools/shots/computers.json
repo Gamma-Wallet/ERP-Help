@@ -1,0 +1,10 @@
+[
+ {"user": "niamh.cashier", "place": "Counter till", "name": "activities/computer-shop/till-basket",
+  "actions": [{"menu": ["Point of sale", "Open the point of sale"]}, {"wait": "input[aria-label='Scan a barcode']"},
+   {"fill": ["input[aria-label='Scan a barcode']", "5391234560011"]}, {"press": "Enter"}, {"sleep": 700},
+   {"fill": ["input[aria-label='Scan a barcode']", "5391234560028"]}, {"press": "Enter"}, {"sleep": 1000}]},
+ {"user": "niamh.cashier", "name": "activities/computer-shop/till-pay",
+  "actions": [{"text": "Pay", "exact": true}, {"sleep": 1500}]},
+ {"user": "niamh.cashier", "name": "activities/computer-shop/till-paid",
+  "actions": [{"text": "Exact"}, {"sleep": 400}, {"text": "Pay 1"}, {"sleep": 2000}]}
+]

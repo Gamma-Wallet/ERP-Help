@@ -54,7 +54,7 @@ The panel opens on the new **Point of sale** tab.
 
 In the part "What it works with" you choose the bill type, money in and money out types, the cash desk, the client of a walk-in bill (usually the [general client](/general/registers/partners/#the-general-client)), the default payment method, the screen it opens and whether bills need an open shift. An empty field takes what its kind or the company sets, shown in grey. Press **Save the settings**. Only an administrator saves these.
 
-<!-- shot: general/registers/point-of-sale-tab | /entities/cost-centers | The Point of sale tab of a shop: the "What it works with" fields filled in and its places tree with one till -->
+![The Point of sale tab of ByteBuild shop: bill, money in and out types, its cash desk, the walk-in client and Cash by default](/screenshots/general/registers/point-of-sale-tab.png)
 
 ### Add its places
 

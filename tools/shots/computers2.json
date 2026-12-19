@@ -1,0 +1,128 @@
+[
+ {
+  "user": "ie-computers",
+  "name": "general/stock/recipe",
+  "goto": "/config/product-recipes",
+  "actions": [
+   {
+    "sleep": 1500
+   }
+  ]
+ },
+ {
+  "user": "ie-computers",
+  "name": "general/stock/produce",
+  "goto": "/production",
+  "actions": [
+   {
+    "sleep": 1200
+   },
+   {
+    "pick": [
+     "Product",
+     "ByteBuild Office PC"
+    ]
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "pick": [
+     "Unit",
+     "Piece"
+    ]
+   },
+   {
+    "type": [
+     "Quantity",
+     "6"
+    ]
+   },
+   {
+    "pick": [
+     "Made at",
+     "Back store"
+    ]
+   },
+   {
+    "text": "Work out ingredients"
+   },
+   {
+    "sleep": 1500
+   }
+  ]
+ },
+ {
+  "user": "ie-computers",
+  "name": "general/registers/point-of-sale-tab",
+  "goto": "/entities/cost-centers",
+  "actions": [
+   {
+    "sleep": 1500
+   },
+   {
+    "on": "ByteBuild shop"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "click": "[role=tab]:has-text('Point of sale')"
+   },
+   {
+    "sleep": 1500
+   }
+  ]
+ },
+ {
+  "user": "ie-computers",
+  "name": "activities/computer-shop/production-doc",
+  "goto": "/documents/production/01a28f7b-64d3-7ed5-bfac-c670c740e5cf",
+  "actions": [
+   {
+    "sleep": 1500
+   }
+  ]
+ },
+ {
+  "user": "ie-computers",
+  "name": "activities/computer-shop/repair-board-billed",
+  "actions": [
+   {
+    "menu": [
+     "Repairs",
+     "Repair board"
+    ]
+   },
+   {
+    "sleep": 1500
+   }
+  ]
+ },
+ {
+  "user": "ie-computers",
+  "name": "activities/computer-shop/repair-bill",
+  "goto": "/documents/sales/01a28f7e-32ed-7729-a397-71193811fc3f",
+  "actions": [
+   {
+    "sleep": 1500
+   }
+  ]
+ },
+ {
+  "user": "ie-computers",
+  "name": "activities/computer-shop/stock",
+  "goto": "/reports/stock",
+  "actions": [
+   {
+    "sleep": 1500
+   },
+   {
+    "text": "Show"
+   },
+   {
+    "sleep": 1500
+   }
+  ]
+ }
+]

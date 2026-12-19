@@ -31,6 +31,7 @@ export default defineConfig({
 						{ label: 'Setup', collapsed: true, items: [{ autogenerate: { directory: 'general/setup' } }] },
 					],
 				},
+				{ label: 'Scenarios by business', items: [{ autogenerate: { directory: 'activities' } }] },
 			],
 		}),
 	],
