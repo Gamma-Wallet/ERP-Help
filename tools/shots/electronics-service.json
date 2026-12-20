@@ -1,0 +1,48 @@
+[
+ {
+  "user": "ie-electronics",
+  "name": "activities/electronics-service/intake",
+  "goto": "/documents/repairs/01a29273-c782-7abd-94ff-4a7f053c2095",
+  "actions": [
+   {
+    "sleep": 2000
+   }
+  ],
+  "full": true
+ },
+ {
+  "user": "ie-electronics",
+  "name": "activities/electronics-service/offer",
+  "goto": "/documents/repairs/01a29273-c8b2-79ff-a37d-b0c960b59b0a",
+  "actions": [
+   {
+    "sleep": 2000
+   }
+  ]
+ },
+ {
+  "user": "ie-electronics",
+  "name": "activities/electronics-service/board",
+  "actions": [
+   {
+    "menu": [
+     "Repairs",
+     "Repair board"
+    ]
+   },
+   {
+    "sleep": 2000
+   }
+  ]
+ },
+ {
+  "user": "ie-electronics",
+  "name": "activities/electronics-service/diagnosis-bill",
+  "goto": "/documents/sales/01a29274-53d2-7ea9-a88c-de111584c0a5",
+  "actions": [
+   {
+    "sleep": 2000
+   }
+  ]
+ }
+]
