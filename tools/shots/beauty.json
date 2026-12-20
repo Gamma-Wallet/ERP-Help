@@ -1,0 +1,6 @@
+[
+ {"user":"ie-beauty","name":"activities/beauty/write-off","goto":"/documents/transfers/01a2927e-0bb6-738e-a704-e2e30257709f","actions":[{"sleep":1800}]},
+ {"user":"ie-beauty","name":"activities/beauty/write-off-posting","goto":"/documents/transfers/01a2927e-0bb6-738e-a704-e2e30257709f","actions":[{"sleep":1500},{"on":"Posting"},{"sleep":1500}]},
+ {"user":"ie-beauty","name":"activities/beauty/return-reversal","goto":"/documents/sales/01a2927e-0cf0-7230-b22a-777147b701bd","actions":[{"sleep":1800}]},
+ {"user":"ie-beauty","name":"activities/beauty/return-refund","goto":"/documents/cash-desk/01a2927e-0df1-7e59-9b2e-a1b1a727e6d0","actions":[{"sleep":1800}]}
+]

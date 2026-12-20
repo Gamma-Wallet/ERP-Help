@@ -27,5 +27,6 @@ The activity is chosen when the company is made (see [A new company](/start-here
 | Internet provider, with monthly contracts, routers lent to clients and payments at the till | Shannonside Broadband | [Internet provider](/activities/isp/) |
 | Car service, with the repair board, offers of parts and labour, and bills | Nore Valley Motors | [Car service](/activities/car-service/) |
 | Electronics repair, with a refused offer and a diagnosis fee | FixPoint Electronics | [Electronics repair](/activities/electronics-service/) |
+| Beauty or barber salon, with treatments and products at the till, colour used on clients and a return | Willow Beauty Rooms | [Beauty and barber](/activities/beauty/) |
 
 More businesses are added as their scenarios are worked through.
