@@ -1,0 +1,63 @@
+[
+ {
+  "user": "ie-garage",
+  "name": "activities/car-service/intake",
+  "goto": "/documents/repairs/01a2926e-6e7b-717c-a5f3-951852d4e063",
+  "actions": [
+   {
+    "sleep": 2000
+   }
+  ],
+  "full": true
+ },
+ {
+  "user": "ie-garage",
+  "name": "activities/car-service/offer",
+  "goto": "/documents/repairs/01a2926e-aa19-7755-bdf8-e51d36e0194a",
+  "actions": [
+   {
+    "sleep": 2000
+   }
+  ]
+ },
+ {
+  "user": "ie-garage",
+  "name": "activities/car-service/board",
+  "actions": [
+   {
+    "menu": [
+     "Repairs",
+     "Repair board"
+    ]
+   },
+   {
+    "sleep": 2000
+   }
+  ]
+ },
+ {
+  "user": "ie-garage",
+  "name": "activities/car-service/board-accepted",
+  "actions": [
+   {
+    "menu": [
+     "Repairs",
+     "Repair board"
+    ]
+   },
+   {
+    "sleep": 2000
+   }
+  ]
+ },
+ {
+  "user": "ie-garage",
+  "name": "activities/car-service/bill",
+  "goto": "/documents/sales/01a2926f-d55c-77d3-8a5f-e775d11a9aea",
+  "actions": [
+   {
+    "sleep": 2000
+   }
+  ]
+ }
+]

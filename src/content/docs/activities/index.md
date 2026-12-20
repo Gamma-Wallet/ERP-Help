@@ -25,5 +25,6 @@ The activity is chosen when the company is made (see [A new company](/start-here
 | Wholesale, with purchase orders and approvals, offers, orders and client prices | Atlantic Foods Distribution | [Wholesale](/activities/wholesale/) |
 | Office cleaning service, with a contract billed every month, wages and rent | Brightway Office Cleaning | [Service](/activities/service/) |
 | Internet provider, with monthly contracts, routers lent to clients and payments at the till | Shannonside Broadband | [Internet provider](/activities/isp/) |
+| Car service, with the repair board, offers of parts and labour, and bills | Nore Valley Motors | [Car service](/activities/car-service/) |
 
 More businesses are added as their scenarios are worked through.
