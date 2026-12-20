@@ -1,0 +1,217 @@
+[
+ {
+  "user": "niamh.desk",
+  "place": "Kenmare Bay Lodge rooms",
+  "name": "activities/hotel/rooms",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "sleep": 4000
+   }
+  ]
+ },
+ {
+  "user": "niamh.desk",
+  "place": "Kenmare Bay Lodge rooms",
+  "name": "activities/hotel/book",
+  "actions": [
+   {
+    "text": "Room 202, double, 2026-12-21, free",
+    "exact": true
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "fill": [
+     "input.nights",
+     "2"
+    ]
+   },
+   {
+    "fill": [
+     "input[aria-label=\"Guest\"]",
+     "Ciara Lynch"
+    ]
+   },
+   {
+    "sleep": 600
+   }
+  ]
+ },
+ {
+  "user": "niamh.desk",
+  "place": "Kenmare Bay Lodge rooms",
+  "name": "activities/hotel/checked-in",
+  "actions": [
+   {
+    "fill": [
+     "input[aria-label=\"Extend to\"]",
+     "2026-12-23"
+    ]
+   },
+   {
+    "sleep": 600
+   }
+  ]
+ },
+ {
+  "user": "niamh.desk",
+  "place": "Kenmare Bay Lodge rooms",
+  "name": "activities/hotel/extended",
+  "actions": [
+   {
+    "text": "Extend",
+    "exact": true
+   },
+   {
+    "sleep": 2000
+   },
+   {
+    "text": "Close",
+    "exact": true
+   },
+   {
+    "sleep": 800
+   }
+  ]
+ },
+ {
+  "user": "niamh.desk",
+  "place": "Kenmare Bay Lodge rooms",
+  "name": "activities/hotel/checkout-card",
+  "actions": [
+   {
+    "text": "Check out",
+    "exact": true
+   },
+   {
+    "sleep": 2000
+   },
+   {
+    "on": "Credit card"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "text": "Exact"
+   },
+   {
+    "sleep": 600
+   }
+  ]
+ },
+ {
+  "user": "niamh.desk",
+  "place": "Kenmare Bay Lodge rooms",
+  "name": "activities/hotel/checkout-cash",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "sleep": 4000
+   },
+   {
+    "text": "Earlier days",
+    "exact": true
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "text": "Room 103, single, Aidan Murphy",
+    "exact": true
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "text": "Check out",
+    "exact": true
+   },
+   {
+    "sleep": 2000
+   },
+   {
+    "on": "Cash"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "text": "1",
+    "exact": true
+   },
+   {
+    "text": "2",
+    "exact": true
+   },
+   {
+    "text": "0",
+    "exact": true
+   },
+   {
+    "sleep": 800
+   }
+  ]
+ },
+ {
+  "user": "niamh.desk",
+  "place": "Kenmare Bay Lodge rooms",
+  "name": "activities/hotel/rooms-week",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "sleep": 4000
+   },
+   {
+    "text": "Earlier days",
+    "exact": true
+   },
+   {
+    "sleep": 2000
+   }
+  ]
+ },
+ {
+  "user": "ie-hotel",
+  "name": "activities/hotel/bill",
+  "goto": "/documents/sales/01a29290-3b8d-7478-be46-634e7e7efd9b",
+  "actions": [
+   {
+    "sleep": 1800
+   }
+  ]
+ },
+ {
+  "user": "ie-hotel",
+  "name": "activities/hotel/bill-posting",
+  "goto": "/documents/sales/01a29290-3b8d-7478-be46-634e7e7efd9b",
+  "actions": [
+   {
+    "sleep": 1500
+   },
+   {
+    "on": "Posting"
+   },
+   {
+    "sleep": 1500
+   }
+  ]
+ }
+]

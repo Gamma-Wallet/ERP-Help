@@ -28,5 +28,6 @@ The activity is chosen when the company is made (see [A new company](/start-here
 | Car service, with the repair board, offers of parts and labour, and bills | Nore Valley Motors | [Car service](/activities/car-service/) |
 | Electronics repair, with a refused offer and a diagnosis fee | FixPoint Electronics | [Electronics repair](/activities/electronics-service/) |
 | Beauty or barber salon, with treatments and products at the till, colour used on clients and a return | Willow Beauty Rooms | [Beauty and barber](/activities/beauty/) |
+| Hotel or guesthouse, with rooms by day, check-in, check-out and the bill for the nights | Kenmare Bay Lodge | [Hotel](/activities/hotel/) |
 
 More businesses are added as their scenarios are worked through.
