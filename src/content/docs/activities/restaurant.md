@@ -45,8 +45,9 @@ The ingredients (cod, potatoes, minced beef, buns, seafood mix) are products in 
 - **Supplier** S001 Atlantic Catering Supplies Ltd, 30 days.
 - **Users:** waiter **Darragh Quinn**, role Waiter, place the dining room; cook **Maeve Reilly**, role Production point, place the Kitchen.
 
-:::note[Two things to set by hand]
-- **Point-of-sale money out for waiters.** The Waiter role gets the order, the bill and money in, but not *Point-of-sale payment* (money out of the till). The till screen asks for it and shows "this document type has not been given to you or to one of your roles". Give it to the role in System settings › Document types › Point-of-sale payment › Users.
+:::note[One thing to set by hand]
+The Waiter role gets the order, the bill, money in and money out of the till.
+
 - **Table positions are in pixels** from the top left of the plan, a table every 150 or so. Or press **Arrange** on the plan and drag the tables.
 :::
 

@@ -17,7 +17,7 @@ A company made with the activity **Car service (garage)** gets everything of [Se
 | **Repair intake** with *Item*, *Brand and model*, *Serial number or plate*, *Accessories left*, *Defect described*, *Come back on* | Booking a car in |
 | **Repair offer**, made from the intake | Parts and labour for the customer to accept |
 | Screens **Repair board** and **Repair stages**; role **Technician** | The day-to-day work |
-| Stages **Received**, **Offer given**, **Accepted**, **Ready**, **Collected**, **Refused** | Where each job is (Repairs › Repair stages can rename them or add more) |
+| Stages **Received**, **Offer given**, **Accepted**, **Ready**, **Collected**, **Refused** | Where each job is (Repairs › Repair stages can rename them or add more). The card moves by itself: to **Offer given** when the offer is made, to **Accepted** or **Refused** with the client's answer, and to **Collected** when the bill is made. **Ready** is set by hand |
 
 ## Getting ready
 
@@ -75,7 +75,7 @@ With VAT the offer comes to 336.96: 28.52 on the parts and 21.94 on the labour, 
 
 ### 3. Accepted
 
-Declan says yes on the phone. **Accepted** on the card records it. Then post the offer: posting books nothing, but the bill is made only from a posted offer, so **Make the bill** shows only after it. Move the card to **Accepted** with its stage list:
+Declan says yes on the phone. **Accepted** on the card records it. Then post the offer: posting books nothing, but the bill is made only from a posted offer, so **Make the bill** shows only after it. The card has moved to **Accepted** by itself:
 
 ![The board: the van's offer ROF1 waiting in Offer given, Declan's car in Accepted with Make the bill](/screenshots/activities/car-service/board-accepted.png)
 
@@ -94,7 +94,7 @@ On 17 December the car is ready. **Make the bill** copies the offer into a **Sal
 | 5002 Services rendered (the labour) | | 162.50 |
 | 4401 Output VAT | | 50.46 |
 
-Declan pays by card when he collects. Documents › Bank › New, **Receipt**, payment method *Credit card*, from Declan into the Business current account, one **Client** line for INVS0. REC0 posts 2803 Bank 336.96 against 2201, and the card moves to **Ready**, then **Collected**. A job in a final stage leaves the board after 30 days.
+Declan pays by card when he collects. Documents › Bank › New, **Receipt**, payment method *Credit card*, from Declan into the Business current account, one **Client** line for INVS0. REC0 posts 2803 Bank 336.96 against 2201, The card went to **Collected** when the bill was made; set it to **Ready** by hand on its stage list when the car is ready, before the bill, if you want the board to show it. A job in a final stage leaves the board after 30 days.
 
 ## A company's van on account
 

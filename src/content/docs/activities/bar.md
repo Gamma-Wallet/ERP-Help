@@ -22,7 +22,7 @@ A company made with the activity **Bar** gets the same as a [Restaurant](/activi
 | CASH1 | Bar cash desk | Cash desk, account 2801 |
 | BANK1 | Business current account | Bank, account 2803 |
 
-**A unit for drinks.** The starting units are pieces, weights, lengths and time, with no litre. Add one in Products and services › Units of measure: name *litre*, code **L**.
+**A unit for drinks.** The starting units include **Volume**: litre (**L**) and millilitre (**ML**, 1000 to the litre).
 
 | Code | Product | Sold? | Unit | Price | Recipe |
 |------|---------|-------|------|------:|--------|

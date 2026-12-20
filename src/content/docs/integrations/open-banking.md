@@ -61,14 +61,14 @@ Nothing fetches by itself. Every read of the bank is started by a person and cou
 
 For a payment method with **Shows a bank QR** ticked (the starter pack's "Bank transfer (QR)"), linked at the point of sale to a bank account as its **Cash bank** (see [Payment methods](/general/money/payment-methods/#methods-by-cost-centre)).
 
-1. On the pay screen choose **Bank transfer (QR)**. The screen shows the payment QR code, the holder, the IBAN, the amount and the reference: the codes of the bills.
+1. On the pay screen choose **Bank transfer (QR)**. A new bill is issued first: press **Issue the bill** (a bill already issued, from **Unpaid**, goes straight on). The screen shows the payment QR code, the holder, the IBAN, the amount and the reference: the codes of the bills.
 2. The customer scans it with their banking app's "scan to pay" and confirms. In the euro area it usually arrives as an instant transfer within seconds. If their app can't scan it, they type the IBAN, amount and reference shown.
 3. If the account is connected, press **Check bank**. It lists the bank's money-in lines of that amount from the last hour, those mentioning the reference first. Press **Paid** on the right one. "Not in the bank yet. Check again in a moment." means nothing has arrived.
 4. If it is not connected, check the bank app by eye and press **Received**.
 
 With **Paid**, the receipt is posted into the bank and the bank line is kept on a "Till payments" statement, already matched. With **Received**, the receipt is posted and the line is matched later on Bank statements. The QR code asks for the amount rounded to cents, and works in euro only. The ERP can't start the payment in the customer's bank.
 
-<!-- shot: integrations/till-bank-qr | /pos/shop | The pay screen of a shop till with Bank transfer (QR) chosen: QR code, holder, IBAN, amount and reference, and the Check bank button -->
+![The pay screen of a shop till with Bank transfer (QR) chosen for RCPT2: the QR code, ByteBuild Computers Ltd, the IBAN, EUR 1,105.77 · RCPT2, and Received, as the account is not connected](/screenshots/integrations/till-bank-qr.png)
 
 ## If it is refused
 

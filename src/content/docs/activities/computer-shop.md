@@ -158,7 +158,7 @@ When Sean collects the laptop, press **Make the bill**. A draft **Sales invoice,
 
 ![The repair bill INVS0, posted](/screenshots/activities/computer-shop/repair-bill.png)
 
-Take the payment with a receipt in the Cash desk or Bank documents, and move the card to **Collected**. A job in a final stage leaves the board after 30 days.
+Making the bill moved the card to **Collected** by itself. Take the payment with a receipt in the Cash desk or Bank documents. A job in a final stage leaves the board after 30 days.
 
 ![The repair board with the job billed](/screenshots/activities/computer-shop/repair-board-billed.png)
 

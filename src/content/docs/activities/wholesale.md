@@ -70,9 +70,9 @@ Now Conor can post POR0. Posting an order books nothing: it moves no stock and n
 
 The goods arrive on 17 December with the supplier's invoice MB-30871. On POR0, **Generate › Purchase invoice, goods** makes a draft with the order's lines; the owner sets the date and **Their number** and posts it. PINV0 posts 6001 Purchases of goods 1,056.00 and 2401 Input VAT 242.88 against 4101 Trade creditors 1,298.88, and the stock is in the warehouse.
 
-Its **Linked documents** tab links back to the order it was made from (the row *Created from a document*) and, once paid, to the payment:
+Its **Linked documents** tab links back to the order it was made from (the row *Created from*, with the order's type and code) and, once paid, to the payment:
 
-![PINV0, Linked documents: Created from a document, and Payment PAY0](/screenshots/activities/wholesale/purchase-invoice-linked.png)
+![PINV0, Linked documents: Created from the purchase order, and Payment PAY0](/screenshots/activities/wholesale/purchase-invoice-linked.png)
 
 The catering supplies came the same day without an order: PINV1 from S002, CDG-2026-1142, 50 kitchen roll at 8.40, 30 dishwasher tablets at 12.00 and 40 crisps at 10.80, posts 6001 1,212.00 and 2401 278.76 against 4101 1,490.76.
 
@@ -100,7 +100,7 @@ A line for a client in Catering proposes the Catering price; every other client 
 
 INV0 is made with the same lines and posted: 2201 Trade debtors 1,047.96 against 5001 Sales of goods 852.00 and 4401 Output VAT 195.96, due 18 January (30 days). The stock leaves the warehouse. An order makes one invoice: trying to make a second one from SOR0 is refused, "a document of this type was already made from it".
 
-![INV0, Linked documents: Created from a document](/screenshots/activities/wholesale/sales-invoice-linked.png)
+![INV0, Linked documents: Created from Sales order SOR0](/screenshots/activities/wholesale/sales-invoice-linked.png)
 
 The same day Kinsale Village Stores, not in Catering, is invoiced straight away with no offer: INV1, 6 cola, 5 crisps and 4 dishwasher tablets at list prices, 222.70 and VAT 51.23 (18.22 + 17.83 + 15.18: each line's VAT to the cent), 273.93.
 

@@ -78,9 +78,9 @@ INV0 posts 2201 Trade debtors 429.03 against 5001 Sales of goods 378.00 and 4401
 
 Then **Sales invoice, services**, from the shop to C001, the same day, with two **Service** lines: Event arranging, 4 hours at 45.00, and Delivery in Galway, 1 at 15.00. INVS0 posts 2201 221.33 against 5002 Services rendered 195.00 and 4401 26.33 (24.30 + 2.03: each line's VAT to the cent). A service line moves no stock.
 
-Reports › Financial › **Open invoices**, **Show**: both invoices are open, next to what the shop owes the flower market.
+Reports › Financial › **Open invoices**, **At** 19 December, **Show**: both invoices are open, next to what the shop owes the flower market. The two figures above the list are kept apart: what clients owe and what is owed to suppliers.
 
-![Open invoices: PINV0 442.29 to Dublin Flower Market, INV0 429.03 and INVS0 221.33 from Seaview Hotel](/screenshots/activities/flower-shop/open-invoices.png)
+![Open invoices at 19 December: clients owe 650.36, owed to suppliers 442.29; PINV0 to Dublin Flower Market, INV0 429.03 and INVS0 221.33 from Seaview Hotel](/screenshots/activities/flower-shop/open-invoices.png)
 
 ## Selling at the counter
 

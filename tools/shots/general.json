@@ -838,5 +838,30 @@
     "sleep": 1200
    }
   ]
+ },
+ {
+  "user": "ie-computers",
+  "name": "general/stock/serials-on-line",
+  "goto": "/documents/sales/01a292e2-c63e-7251-bab0-6b015499dd48",
+  "actions": [
+   {
+    "sleep": 2000
+   },
+   {
+    "click": "button.serials"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "PF4A1K2M"
+   },
+   {
+    "on": "PF4A1K7Q"
+   },
+   {
+    "sleep": 600
+   }
+  ]
  }
 ]

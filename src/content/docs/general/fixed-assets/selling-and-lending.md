@@ -101,7 +101,7 @@ The quantity is back at your place.
 
 You get a row per client and product with the quantity they hold.
 
-<!-- shot: general/fixed-assets/stock-held-by-clients | /reports/stock | The Stock report with Held by set to Clients and suppliers, showing equipment at clients -->
+![Stock held by clients and suppliers: one router at Mary O'Brien and one at Riverside Dental Clinic, 42.00 each](/screenshots/general/fixed-assets/stock-held-by-clients.png)
 
 ## If it is refused
 

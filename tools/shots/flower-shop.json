@@ -203,6 +203,12 @@
     "sleep": 2500
    },
    {
+    "fill": [
+     "input[type='date']",
+     "2026-12-19"
+    ]
+   },
+   {
     "text": "Show",
     "exact": true
    },

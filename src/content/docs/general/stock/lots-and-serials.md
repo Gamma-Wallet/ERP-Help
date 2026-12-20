@@ -65,7 +65,7 @@ No document is made; stock and cost stay as they are.
 
 Each number moves to the receiving side. A number that leaves the company shows "Left the company".
 
-<!-- shot: general/stock/serials-on-line | /documents/sales | A sale invoice line for a laptop, quantity 2, with the serial numbers dialog showing two numbers ticked -->
+![A sale of two laptops: the Serial numbers dialog lists the three held at the shop, two ticked, 2 of 2](/screenshots/general/stock/serials-on-line.png)
 
 ### Find a number and its history
 

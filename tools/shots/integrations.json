@@ -8,5 +8,40 @@
     "sleep": 2500
    }
   ]
+ },
+ {
+  "user": "niamh.cashier",
+  "place": "Counter till",
+  "name": "integrations/till-bank-qr",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "text": "Unpaid"
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "text": "Pay",
+    "exact": true
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "on": "Bank transfer (QR)"
+   },
+   {
+    "sleep": 2500
+   }
+  ]
  }
 ]
