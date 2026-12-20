@@ -20,7 +20,8 @@ Gamma ERP is an open-source ERP for small and medium businesses: accounting, inv
 |---|---|
 | **Start here** | Signing in, choosing where you work, the menu and the dashboard |
 | **General** | What every company shares: posting, documents and reversals, VAT, banks, stock, fixed assets and depreciation, closing, reports, users and rights. Written once, because it is the same for every business |
-| **By type of business** | A normal day, month end and common problems, as step-by-step scenarios for your activity. They link to General instead of repeating it |
-| **Countries** | What changes by country, for example fiscalisation in Albania |
+| **Scenarios by business** | A normal day, month end and common problems, as step-by-step scenarios for your activity. They link to General instead of repeating it |
+| **External integrations** | Services outside the ERP that it connects to, for example open banking |
+| **Country scenarios** | What changes by country, for example Fiskalizimi in Albania |
 
 Every scenario in this help was run on a real Gamma ERP company before it was written, and its screenshots come from that company.

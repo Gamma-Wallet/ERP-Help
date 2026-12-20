@@ -17,7 +17,7 @@ Payment methods are the ways a document can be paid. The starter pack has **Cash
 |---|---|
 | Code, Name, Description | What people read. |
 | Is cash | What it takes goes in the drawer and is counted when a shift closes. |
-| Shows a bank QR | The till shows a payment QR code for a bank account, and a **Check bank** button. See [Open banking](/general/money/open-banking/#bank-payment-qr-at-the-till). |
+| Shows a bank QR | The till shows a payment QR code for a bank account, and a **Check bank** button. See [Open banking](/integrations/open-banking/#bank-payment-qr-at-the-till). |
 
 ### Is cash
 
@@ -66,7 +66,7 @@ To remove a link, open it, press **Switch off…** and confirm.
 
 ## Related
 
-- [Open banking](/general/money/open-banking/)
+- [Open banking](/integrations/open-banking/)
 - [Bank statements](/general/money/bank-statements/)
 - [Cost centres](/general/registers/cost-centres/)
 - [Payments and open invoices](/general/documents/payments-and-open-invoices/)

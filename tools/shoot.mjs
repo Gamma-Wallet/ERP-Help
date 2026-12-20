@@ -1,5 +1,6 @@
 // Screenshots for the help, taken from demo companies on a local Gamma ERP (deploy/docker-compose.yml of GammaERP).
 //   ERP_URL=http://127.0.0.1:8090 ERP_DEMO_PASSWORD=... node tools/shoot.mjs tools/shots/general.json [name-filter]
+// Actions also: select [css, value or label] picks an option of a native select.
 // Each shot: { "user" (or "anonymous": true), "name" (file under public/screenshots, without .png), "goto", "actions": [...], "clip" (selector), "full" (bool) }.
 // Actions: {"wait": selector} {"click": selector} {"text": "button or link text"} {"fill": [selector, value]} {"menu": [group, item]}
 //          {"press": key} {"sleep": ms} {"hover": selector} {"pick": [field label, option text]} {"on": exact text to click}
@@ -56,6 +57,7 @@ async function act(page, a) {
   if (a.text) await page.getByRole(a.role ?? 'button', { name: a.text, exact: a.exact ?? false }).first().click();
   if (a.fill) await page.locator(a.fill[0]).first().fill(a.fill[1]);
   if (a.press) await page.keyboard.press(a.press);
+  if (a.select) { const sel = page.locator(a.select[0]).first(); try { await sel.selectOption({ value: a.select[1] }, { timeout: 3000 }); } catch { await sel.selectOption({ label: a.select[1] }); } }
   if (a.hover) await page.locator(a.hover).first().hover();
   if (a.menu) {
     const link = page.locator('app-shell nav.menu a.item', { hasText: a.menu[1] }).first();

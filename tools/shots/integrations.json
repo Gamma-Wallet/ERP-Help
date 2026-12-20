@@ -1,0 +1,12 @@
+[
+ {
+  "user": "ie-general",
+  "name": "integrations/provider",
+  "goto": "/open-banking",
+  "actions": [
+   {
+    "sleep": 2500
+   }
+  ]
+ }
+]

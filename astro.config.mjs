@@ -32,6 +32,8 @@ export default defineConfig({
 					],
 				},
 				{ label: 'Scenarios by business', items: [{ autogenerate: { directory: 'activities' } }] },
+				{ label: 'External integrations', items: [{ autogenerate: { directory: 'integrations' } }] },
+				{ label: 'Country scenarios', items: [{ label: 'Albania', items: [{ autogenerate: { directory: 'countries/albania' } }] }] },
 			],
 		}),
 	],

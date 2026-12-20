@@ -2,7 +2,7 @@
 title: Open banking
 description: Connect a bank account to its bank, fetch statements from it, and let customers pay at the till by scanning a bank payment QR code.
 sidebar:
-  order: 4
+  order: 1
 ---
 
 Open banking lets the ERP read your company's bank accounts through an open banking provider, under the provider's licence. With it you can fetch statements straight from the bank and check payments by bank at the till. Each company has its **own** provider, application and key, and its own contract with the provider. Gamma holds none of them.
@@ -14,11 +14,15 @@ Open banking lets the ERP read your company's bank accounts through an open bank
 You first register an application with the provider (today: Enable Banking) and receive an application id and a private key file (.pem).
 
 1. Open Currencies and payments › Open banking.
-2. Choose the provider and the banks: **Production** for real accounts, which needs a contract with the provider.
+2. Choose the provider and the **Banks**: **Sandbox (test banks)** for the provider's test banks, **Production** for real accounts, which needs a contract with the provider.
 3. Type the **Application id** and choose the **.pem** file.
 4. Check the **Return address**: where the bank sends people back after they sign in. It must be one of the application's allowed addresses at the provider. The screen proposes the ERP's own page.
-5. Set the **Days a bank connection lasts**, 1 to 180.
-6. Press **Save**.
+5. Leave **API address** empty: it is only for a copy of the provider, such as a test simulator.
+6. **Bank response secret** is optional: when the bank sends a signed message for each payment received, type the same secret as set at the bank (16 characters or more).
+7. Set the **Days a bank connection lasts**, 1 to 180.
+8. Press **Save**.
+
+![The Open banking screen of a company with no provider yet: Provider Enable Banking, Banks Sandbox (test banks), Application id, Private key (.pem), Return address, API address, Bank response secret and Days a bank connection lasts](/screenshots/integrations/provider.png)
 
 The key is sent once and **never shown again**: the page shows only its fingerprint. To change other fields later, leave the file empty to keep the key. **Switch off…** removes the provider; nothing is deleted.
 
@@ -32,14 +36,14 @@ In the **Bank accounts** table press **IBAN** on the account, type the IBAN, BIC
 
 ## Connect an account to its bank
 
+![The Bank accounts table on Bank statements with one account "Not connected" and the buttons IBAN and Connect to bank](/screenshots/integrations/bank-accounts.png)
+
 1. Press **Connect to bank** on the account.
 2. Choose the country, the bank, and **Business account** or **Personal account**. Check both the country and the bank. Press **Go to the bank**.
 3. Sign in at the bank and approve.
 4. The bank sends you back, and the ERP says the account is connected until a date. Press **Back to bank statements**.
 
 The account shows "Connected at … · until …". If the bank gave several accounts and you typed no IBAN, press **This one** on the right one. Its IBAN, BIC, holder and currency are filled in where they were empty. Fourteen days before the end it shows "Connect it again soon"; **Connect again** repeats the steps. **Disconnect** ends the session; the IBAN, BIC and holder stay.
-
-![The Bank accounts table with one account "Connected at <bank> · until <date>" and the buttons Fetch from bank, Connect again and Disconnect](/screenshots/general/money/bank-accounts-connected.png)
 
 ## Fetch a statement from the bank
 
@@ -64,7 +68,7 @@ For a payment method with **Shows a bank QR** ticked (the starter pack's "Bank t
 
 With **Paid**, the receipt is posted into the bank and the bank line is kept on a "Till payments" statement, already matched. With **Received**, the receipt is posted and the line is matched later on Bank statements. The QR code asks for the amount rounded to cents, and works in euro only. The ERP can't start the payment in the customer's bank.
 
-<!-- shot: general/money/till-bank-qr | /pos/shop | The pay screen of a shop till with Bank transfer (QR) chosen: QR code, holder, IBAN, amount and reference, and the Check bank button -->
+<!-- shot: integrations/till-bank-qr | /pos/shop | The pay screen of a shop till with Bank transfer (QR) chosen: QR code, holder, IBAN, amount and reference, and the Check bank button -->
 
 ## If it is refused
 

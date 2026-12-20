@@ -28,7 +28,7 @@ Statements are uploaded in a company, not at the group.
 
 ## Fetch from the bank
 
-If the account is connected to its bank, press **Fetch from bank** on it in the **Bank accounts** table instead of uploading a file. See [Open banking](/general/money/open-banking/#fetch-a-statement-from-the-bank).
+If the account is connected to its bank, press **Fetch from bank** on it in the **Bank accounts** table instead of uploading a file. See [Open banking](/integrations/open-banking/#fetch-a-statement-from-the-bank).
 
 ## Decide a line
 
@@ -84,7 +84,7 @@ A format says how one bank writes its file. An administrator adds one under Curr
 
 ## Related
 
-- [Open banking](/general/money/open-banking/)
+- [Open banking](/integrations/open-banking/)
 - [Payments and open invoices](/general/documents/payments-and-open-invoices/)
 - [Reversals](/general/documents/reversals/)
 - [Payment methods](/general/money/payment-methods/)

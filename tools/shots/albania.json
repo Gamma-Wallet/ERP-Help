@@ -1,0 +1,141 @@
+[
+ {
+  "user": "al-market",
+  "name": "countries/albania/fiskalizimi-connection",
+  "goto": "/fiskalizimi",
+  "actions": [
+   {
+    "sleep": 3000
+   },
+   {
+    "type": [
+     "Integration name",
+     "Gamma ERP"
+    ]
+   },
+   {
+    "select": [
+     "xpath=(//h2[normalize-space()=\"VAT groups\"]/following::select)[1]",
+     "B"
+    ]
+   },
+   {
+    "select": [
+     "xpath=(//h2[normalize-space()=\"VAT groups\"]/following::select)[2]",
+     "D"
+    ]
+   },
+   {
+    "select": [
+     "xpath=(//h2[normalize-space()=\"VAT groups\"]/following::select)[3]",
+     "E"
+    ]
+   },
+   {
+    "select": [
+     "xpath=(//h2[normalize-space()=\"VAT groups\"]/following::select)[4]",
+     "C"
+    ]
+   },
+   {
+    "select": [
+     "xpath=(//h2[normalize-space()=\"Payment methods\"]/following::select)[1]",
+     "CASH"
+    ]
+   },
+   {
+    "select": [
+     "xpath=(//h2[normalize-space()=\"Payment methods\"]/following::select)[2]",
+     "ACCOUNT"
+    ]
+   },
+   {
+    "select": [
+     "xpath=(//h2[normalize-space()=\"Payment methods\"]/following::select)[3]",
+     "CARD"
+    ]
+   },
+   {
+    "select": [
+     "xpath=(//h2[normalize-space()=\"Payment methods\"]/following::select)[4]",
+     "ACCOUNT"
+    ]
+   },
+   {
+    "select": [
+     "xpath=(//h2[normalize-space()=\"Payment methods\"]/following::select)[5]",
+     "ACCOUNT"
+    ]
+   },
+   {
+    "select": [
+     "xpath=(//h2[normalize-space()=\"Units\"]/following::select)[1]",
+     "XPP"
+    ]
+   },
+   {
+    "select": [
+     "xpath=(//h2[normalize-space()=\"Units\"]/following::select)[2]",
+     "KGM"
+    ]
+   },
+   {
+    "sleep": 500
+   }
+  ]
+ },
+ {
+  "user": "al-market",
+  "name": "countries/albania/fiskalizimi-codes",
+  "actions": [
+   {
+    "hover": "h2:has-text(\"Payment methods\")"
+   },
+   {
+    "sleep": 800
+   }
+  ]
+ },
+ {
+  "user": "al-market",
+  "name": "countries/albania/fiskalizimi-documents",
+  "actions": [
+   {
+    "hover": "h2:has-text(\"Documents that are fiscalised\")"
+   },
+   {
+    "sleep": 800
+   }
+  ]
+ },
+ {
+  "user": "al-market",
+  "name": "countries/albania/fiskalizimi-register",
+  "goto": "/fiskalizimi",
+  "actions": [
+   {
+    "sleep": 2500
+   },
+   {
+    "text": "Fiscal register",
+    "role": "tab"
+   },
+   {
+    "sleep": 2000
+   }
+  ]
+ },
+ {
+  "user": "al-market",
+  "name": "countries/albania/fiskalizimi-supplier-invoices",
+  "actions": [
+   {
+    "text": "Supplier invoices",
+    "role": "tab"
+   },
+   {
+    "sleep": 2000
+   }
+  ]
+ }
+]
