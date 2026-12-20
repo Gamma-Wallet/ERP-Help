@@ -33,7 +33,9 @@ The limit applies from the next check. To remove one, open the row and press **S
 
 Open Documents › Approvals. You see the waiting documents, oldest first: document, type, client or supplier, date, who wrote it and the total. "Nothing waits for approval." when the list is empty.
 
-<!-- shot: general/documents/approvals | /approvals | The Approvals list with two purchase orders waiting, one with Approve on and one with "Over your approval limit" -->
+![The Approvals list: purchase order POR0 of 1,298.88 written by Conor Murphy, with Approve](/screenshots/activities/wholesale/approvals.png)
+
+The [Wholesale](/activities/wholesale/#a-purchase-order-that-needs-approval) scenario shows a whole approval, from the limit to the invoice.
 
 ## Approve a document
 

@@ -1,0 +1,95 @@
+[
+ {
+  "user": "ie-wholesale",
+  "name": "activities/wholesale/purchase-order",
+  "goto": "/documents/orders/01a29211-3494-73a6-9696-2bbe15e1c756",
+  "actions": [
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-wholesale",
+  "name": "activities/wholesale/approvals",
+  "goto": "/approvals",
+  "actions": [
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-wholesale",
+  "name": "activities/wholesale/purchase-invoice-linked",
+  "goto": "/documents/purchases/01a29211-7c22-79a8-9952-cccfda637c23",
+  "actions": [
+   {
+    "sleep": 2500
+   },
+   {
+    "on": "Linked documents"
+   },
+   {
+    "sleep": 1500
+   }
+  ]
+ },
+ {
+  "user": "ie-wholesale",
+  "name": "activities/wholesale/sale-prices",
+  "actions": [
+   {
+    "menu": [
+     "Products and services",
+     "Sale prices"
+    ]
+   },
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-wholesale",
+  "name": "activities/wholesale/sales-offer",
+  "goto": "/documents/offers/01a29211-840e-7884-97a4-f55f9d006ba2",
+  "actions": [
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-wholesale",
+  "name": "activities/wholesale/sales-order-generate",
+  "goto": "/documents/orders/01a29211-8761-7f2f-8881-96292c18a899",
+  "actions": [
+   {
+    "sleep": 2500
+   },
+   {
+    "text": "Generate"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "ie-wholesale",
+  "name": "activities/wholesale/sales-invoice-linked",
+  "goto": "/documents/sales/01a29211-88f4-781f-b10e-5e717d549777",
+  "actions": [
+   {
+    "sleep": 2500
+   },
+   {
+    "on": "Linked documents"
+   },
+   {
+    "sleep": 1500
+   }
+  ]
+ }
+]
