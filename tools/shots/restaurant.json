@@ -1,0 +1,440 @@
+[
+ {
+  "user": "darragh.waiter",
+  "place": "The Quay dining room",
+  "name": "activities/restaurant/floor-empty",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "sleep": 4000
+   }
+  ]
+ },
+ {
+  "user": "darragh.waiter",
+  "place": "The Quay dining room",
+  "name": "activities/restaurant/order",
+  "actions": [
+   {
+    "text": "Table 4"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Mains"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Fish and chips"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "on": "Fish and chips"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "on": "Drinks"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Sparkling water, 750 ml"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "on": "Sparkling water, 750 ml"
+   },
+   {
+    "sleep": 1000
+   }
+  ]
+ },
+ {
+  "user": "darragh.waiter",
+  "place": "The Quay dining room",
+  "name": "activities/restaurant/tmp1",
+  "actions": [
+   {
+    "text": "Send",
+    "exact": true
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "on": "Terrace"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "text": "Table 7"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Mains"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Beef burger"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "on": "Drinks"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Cola, 330 ml bottle"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "text": "Send",
+    "exact": true
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "on": "Main room"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "text": "Table 2"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Drinks"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Cola, 330 ml bottle"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "text": "Send",
+    "exact": true
+   },
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "darragh.waiter",
+  "place": "The Quay dining room",
+  "name": "activities/restaurant/floor",
+  "actions": [
+   {
+    "sleep": 500
+   }
+  ]
+ },
+ {
+  "user": "darragh.waiter",
+  "place": "The Quay dining room",
+  "name": "activities/restaurant/cancel-order",
+  "actions": [
+   {
+    "text": "Table 2"
+   },
+   {
+    "sleep": 1500
+   }
+  ]
+ },
+ {
+  "user": "darragh.waiter",
+  "place": "The Quay dining room",
+  "name": "activities/restaurant/tmp2",
+  "actions": [
+   {
+    "text": "Cancel",
+    "exact": true
+   },
+   {
+    "sleep": 2000
+   }
+  ]
+ },
+ {
+  "user": "maeve.kitchen",
+  "place": "Kitchen",
+  "name": "activities/restaurant/kitchen",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Production point display"
+    ]
+   },
+   {
+    "sleep": 4000
+   }
+  ]
+ },
+ {
+  "user": "darragh.waiter",
+  "place": "The Quay dining room",
+  "name": "activities/restaurant/not-produced",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "sleep": 4000
+   },
+   {
+    "on": "Terrace"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "text": "Table 7"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "text": "Pay"
+   },
+   {
+    "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "darragh.waiter",
+  "place": "The Quay dining room",
+  "name": "activities/restaurant/not-produced",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "sleep": 4000
+   },
+   {
+    "on": "Terrace"
+   },
+   {
+    "sleep": 1000
+   },
+   {
+    "text": "Table 7"
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "text": "Pay 22.47"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "text": "Exact"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "text": "Pay 22.47"
+   },
+   {
+    "sleep": 1500
+   }
+  ]
+ },
+ {
+  "user": "maeve.kitchen",
+  "place": "Kitchen",
+  "name": "activities/restaurant/kitchen-produced",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Production point display"
+    ]
+   },
+   {
+    "sleep": 4000
+   },
+   {
+    "text": "All produced",
+    "exact": true
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "text": "All produced",
+    "exact": true
+   },
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "darragh.waiter",
+  "place": "The Quay dining room",
+  "name": "activities/restaurant/pay-card",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "sleep": 4000
+   },
+   {
+    "text": "Table 4"
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "text": "Pay 53.07"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Credit card"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "text": "Exact"
+   },
+   {
+    "sleep": 600
+   }
+  ]
+ },
+ {
+  "user": "darragh.waiter",
+  "place": "The Quay dining room",
+  "name": "activities/restaurant/tmp5",
+  "actions": [
+   {
+    "text": "Pay 53.07"
+   },
+   {
+    "sleep": 3000
+   }
+  ]
+ },
+ {
+  "user": "darragh.waiter",
+  "place": "The Quay dining room",
+  "name": "activities/restaurant/tmp6",
+  "actions": [
+   {
+    "text": "Tables",
+    "exact": false
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "on": "Terrace"
+   },
+   {
+    "sleep": 1000
+   },
+   {
+    "text": "Table 7"
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "text": "Pay 22.47"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Cash"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "text": "2",
+    "exact": true
+   },
+   {
+    "text": "5",
+    "exact": true
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "text": "Pay 22.47"
+   },
+   {
+    "sleep": 3000
+   }
+  ]
+ },
+ {
+  "user": "darragh.waiter",
+  "place": "The Quay dining room",
+  "name": "activities/restaurant/shift",
+  "actions": [
+   {
+    "text": "Shift",
+    "exact": false
+   },
+   {
+    "sleep": 2000
+   }
+  ]
+ }
+]
