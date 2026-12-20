@@ -9,7 +9,7 @@ export default defineConfig({
 		starlight({
 			title: 'Gamma ERP',
 			description: 'Help for Gamma ERP, the open-source ERP: the shared accounting setup, and step-by-step scenarios for every type of business.',
-			logo: { light: './src/assets/logo-light.png', dark: './src/assets/logo-dark.png', alt: 'Gamma', replacesTitle: false },
+			logo: { light: './src/assets/logo-light.png', dark: './src/assets/logo-dark.png', alt: 'Gamma ERP', replacesTitle: true },
 			favicon: '/favicon.ico',
 			customCss: ['./src/styles/brand.css'],
 			social: [{ icon: 'github', label: 'GitHub', href: 'https://github.com/Gamma-Wallet/ERP-Help' }],
