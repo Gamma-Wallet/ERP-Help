@@ -23,5 +23,6 @@ The activity is chosen when the company is made (see [A new company](/start-here
 | Minimarket, with a sale menu, card payments and cash-up | Corner Stop Minimarket | [Minimarket](/activities/minimarket/) |
 | Flower shop, with event invoices, bank receipts and wilted stock | Bloom & Stem Florist | [Flower shop](/activities/flower-shop/) |
 | Wholesale, with purchase orders and approvals, offers, orders and client prices | Atlantic Foods Distribution | [Wholesale](/activities/wholesale/) |
+| Office cleaning service, with a contract billed every month, wages and rent | Brightway Office Cleaning | [Service](/activities/service/) |
 
 More businesses are added as their scenarios are worked through.

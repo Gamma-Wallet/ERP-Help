@@ -1,0 +1,65 @@
+[
+ {
+  "user": "ie-service",
+  "name": "activities/service/invoice-run",
+  "goto": "/invoice-run",
+  "actions": [
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-service",
+  "name": "activities/service/invoice-run-made",
+  "actions": [
+   {
+    "text": "Make the invoices"
+   },
+   {
+    "sleep": 3000
+   }
+  ]
+ },
+ {
+  "user": "ie-service",
+  "name": "activities/service/offer",
+  "goto": "/documents/offers/01a29236-fee6-7173-8256-e4b65981168d",
+  "actions": [
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-service",
+  "name": "activities/service/contract",
+  "goto": "/documents/contracts/01a29237-0001-7e0b-ae50-eff6aba55b2e",
+  "actions": [
+   {
+    "sleep": 2500
+   }
+  ],
+  "full": true
+ },
+ {
+  "user": "ie-service",
+  "name": "activities/service/invoice",
+  "goto": "/documents/sales/01a29237-507b-7577-bd03-067bd43f184c",
+  "actions": [
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-service",
+  "name": "activities/service/wage-payment",
+  "goto": "/documents/bank/01a29237-ffe1-7044-8002-44cfd8ebf52c",
+  "actions": [
+   {
+    "sleep": 2500
+   }
+  ]
+ }
+]
