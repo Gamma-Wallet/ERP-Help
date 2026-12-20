@@ -1,0 +1,185 @@
+[
+ {
+  "user": "conor.bar",
+  "place": "The Lee Tap House bar",
+  "name": "activities/bar/counter-order",
+  "actions": [
+   {
+    "text": "Bar counter"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Beer"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Pint of stout"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "on": "Pint of stout"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "on": "Snacks"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Crisps, sea salt"
+   },
+   {
+    "sleep": 1000
+   }
+  ]
+ },
+ {
+  "user": "conor.bar",
+  "place": "The Lee Tap House bar",
+  "name": "activities/bar/tab-round2",
+  "actions": [
+   {
+    "sleep": 300
+   }
+  ]
+ },
+ {
+  "user": "conor.bar",
+  "place": "The Lee Tap House bar",
+  "name": "activities/bar/lounge",
+  "actions": [
+   {
+    "sleep": 300
+   }
+  ]
+ },
+ {
+  "user": "conor.bar",
+  "place": "The Lee Tap House bar",
+  "name": "activities/bar/counter-cash",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "sleep": 4000
+   },
+   {
+    "on": "Other places"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "text": "Bar counter"
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "text": "Pay 16.73"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Cash"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "text": "2",
+    "exact": true
+   },
+   {
+    "text": "0",
+    "exact": true
+   },
+   {
+    "sleep": 800
+   }
+  ]
+ },
+ {
+  "user": "conor.bar",
+  "place": "The Lee Tap House bar",
+  "name": "activities/bar/tmp5",
+  "actions": [
+   {
+    "text": "Pay 16.73"
+   },
+   {
+    "sleep": 3000
+   }
+  ]
+ },
+ {
+  "user": "conor.bar",
+  "place": "The Lee Tap House bar",
+  "name": "activities/bar/tab-pay",
+  "actions": [
+   {
+    "text": "Tables"
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "on": "Lounge"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "text": "Lounge 2"
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "text": "Pay 46.49"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Credit card"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "text": "Exact"
+   },
+   {
+    "sleep": 600
+   }
+  ]
+ },
+ {
+  "user": "conor.bar",
+  "place": "The Lee Tap House bar",
+  "name": "activities/bar/tmp6",
+  "actions": [
+   {
+    "text": "Pay 46.49"
+   },
+   {
+    "sleep": 3000
+   }
+  ]
+ }
+]

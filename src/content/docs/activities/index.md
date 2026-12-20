@@ -30,5 +30,6 @@ The activity is chosen when the company is made (see [A new company](/start-here
 | Beauty or barber salon, with treatments and products at the till, colour used on clients and a return | Willow Beauty Rooms | [Beauty and barber](/activities/beauty/) |
 | Hotel or guesthouse, with rooms by day, check-in, check-out and the bill for the nights | Kenmare Bay Lodge | [Hotel](/activities/hotel/) |
 | Restaurant, with tables, waiters, the kitchen display, recipes and paying the table | The Quay Kitchen | [Restaurant](/activities/restaurant/) |
+| Bar or pub, with the counter, tabs at tables and pints from the keg by recipe | The Lee Tap House | [Bar](/activities/bar/) |
 
 More businesses are added as their scenarios are worked through.
