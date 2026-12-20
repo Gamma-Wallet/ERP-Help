@@ -53,11 +53,11 @@ easyPos has its own codes. Further down the Settings tab, give each of your rows
 Then fill:
 
 - **Bank account on the bill**: IBAN, holder, bank, SWIFT, country and currency, printed on a bill paid by bank transfer (ACCOUNT).
-- **Documents that are fiscalised**: the document types reported when they are posted. The pack's ticks are usually enough.
+- **Documents that are fiscalised**: the document types reported when they are posted. The pack's ticks are usually enough. When two types have the same name, each shows in grey the type it sits under and its code.
 - **Cash deposit / withdraw**: the document types that report cash put into or taken out of the till.
 - **Supplier invoices**: what an invoice from the tax system becomes. Choose the purchase and credit-note document types, the warehouse or cost centre, and the type and category of a new supplier.
 
-![The bank account printed on the bill, and the list of document types that are fiscalised, with the sales invoices, credit notes, point-of-sale receipt and point-of-sale reversal ticked](/screenshots/countries/albania/fiskalizimi-documents.png)
+![The bank account printed on the bill, and the list of document types that are fiscalised; types with the same name show the type they sit under and their code in grey](/screenshots/countries/albania/fiskalizimi-documents.png)
 
 Press **Test and save**. Nothing is saved unless easyPos accepts the token. **Switch off…** stops the reporting later and keeps the register.
 
