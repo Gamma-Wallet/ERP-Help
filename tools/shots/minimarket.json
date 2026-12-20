@@ -126,6 +126,60 @@
  {
   "user": "sean.till",
   "place": "Till 1",
+  "name": "activities/minimarket/till-money-out",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "sleep": 5000
+   },
+   {
+    "text": "Money in / out"
+   },
+   {
+    "sleep": 1000
+   },
+   {
+    "text": "Money out",
+    "role": "radio"
+   },
+   {
+    "sleep": 2000
+   },
+   {
+    "fill": [
+     "input[placeholder='e.g. ice from the shop']",
+     "Cleaning supplies from the hardware shop"
+    ]
+   },
+   {
+    "text": "6",
+    "exact": true
+   },
+   {
+    "text": ".",
+    "exact": true
+   },
+   {
+    "text": "5",
+    "exact": true
+   },
+   {
+    "text": "0",
+    "exact": true
+   },
+   {
+    "sleep": 800
+   }
+  ]
+ },
+ {
+  "user": "sean.till",
+  "place": "Till 1",
   "name": "activities/minimarket/till-shift",
   "actions": [
    {
@@ -164,7 +218,7 @@
  {
   "user": "ie-minimarket",
   "name": "activities/minimarket/bakery-payment",
-  "goto": "/documents/cash-desk/01a28fe4-7b34-7932-abf8-66db455976ea",
+  "goto": "/documents/cash-desk/01a291ff-6f49-77e2-9b0e-5edfba418e53",
   "actions": [
    {
     "sleep": 2000

@@ -1,11 +1,11 @@
 ---
 title: Minimarket (sale menu, card payments, cash-up)
-description: A one-room corner shop that sells from a sale menu of tiles at the till, takes cash and cards, closes the shift 0.50 short, writes off stale bread and pays its bakery from the cash desk, worked on the demo company Corner Stop Minimarket.
+description: A one-room corner shop that sells from a sale menu of tiles at the till, takes cash and cards, pays a cleaning bill out of the drawer, closes the shift 0.50 short, writes off stale bread and pays its bakery from the cash desk, worked on the demo company Corner Stop Minimarket.
 sidebar:
   order: 3
 ---
 
-Corner Stop Minimarket is a corner shop in Wexford with one room and one till. There is no stockroom: deliveries go straight onto the shelves. Its cashier **taps products on a sale menu** instead of scanning, takes **cash and cards**, and counts the drawer at night. Every figure on this page is what the demo company posted.
+Corner Stop Minimarket is a corner shop in Wexford with one room and one till. There is no stockroom: deliveries go straight onto the shelves. Its cashier **taps products on a sale menu** instead of scanning, takes **cash and cards**, pays small bills out of the drawer, and counts the drawer at night. Every figure on this page is what the demo company posted.
 
 ## What the activity sets up
 
@@ -48,7 +48,8 @@ The till shows **product categories** as tabs. In System settings › Types and 
 Sale prices (Products and services › Sale prices) are **before VAT**; the till adds the VAT of each product's group.
 
 - **Suppliers** S001 Wexford Wholesale Foods Ltd (30 days) and S002 Morning Bakery Ltd (paid on delivery).
-- A cashier, **Seán Walsh**, with the role Cashier and Till 1 as his place.
+- A cashier, **Seán Walsh**, with the role Cashier and Till 1 as his place (Company › Users).
+- Seán also as **staff**, so the till can pay money out to him: Company › Employees, E001 Seán Walsh, type Worker, category Staff, **made while working at the shop**. A till lists the people of its shop and of the places below it, not those made at the company, so staff who take money from a till are made at its shop.
 
 ### The sale menu
 
@@ -86,11 +87,11 @@ The first customer takes bread and milk: two taps on the **Bakery and dairy** ta
 
 The second takes an iced coffee and a chocolate bar. On the payment screen Seán picks **Credit card**:
 
-![Paying 3.79 by credit card](/screenshots/activities/minimarket/till-card.png)
+![Paying 3.78 by credit card](/screenshots/activities/minimarket/till-card.png)
 
-RCPT1 posts 2201 3.79 against 5001 3.08 and 4401 Output VAT 0.71. The payment POSR1 goes to the **bank account**, 2803, not the cash desk: the payment method's row for the shop says where each method's money goes (see [Payment methods](/general/money/payment-methods/)).
+RCPT1 posts 2201 3.78 against 5001 3.08 and 4401 Output VAT 0.70. The payment POSR1 goes to the **bank account**, 2803, not the cash desk: the payment method's row for the shop says where each method's money goes (see [Payment methods](/general/money/payment-methods/)).
 
-The till adds up VAT as the bill does: each line unrounded, the total rounded to the cent once. 2.3247 + 1.4637 make 3.79.
+Each line's value and its VAT are rounded to the cent, as on a printed receipt, and the till adds them up the same way as the bill: 1.89 + 0.43 VAT and 1.19 + 0.27 VAT make 3.78.
 
 The third customer takes two waters and crisps:
 
@@ -98,15 +99,23 @@ The third customer takes two waters and crisps:
 
 Cash, 4.27: RCPT2 posts 5001 3.47 and 4401 0.80.
 
+## Money out for cleaning supplies
+
+At lunchtime Seán buys cleaning supplies at the hardware shop next door with 6.50 from the drawer. On the **Money in / out** tab he picks **Money out**; the till proposes the only staff member of the shop, himself. He types the reason and the amount and presses **Record money out**:
+
+![Money out: 6.50 to Seán Walsh for cleaning supplies from the hardware shop](/screenshots/activities/minimarket/till-money-out.png)
+
+POSP0 posts 2303 Advances to employees 6.50 against 2801 Cash in hand 6.50: the money is out of the drawer and Seán owes the receipt. When he brings it, the owner books the expense against 2303 in the back office.
+
 ## Cashing up 0.50 short
 
-At night the **Shift** tab shows 3 bills, 11.45 in sales, of which 7.66 in cash. The card payment is not in the drawer, so it isn't counted.
+At night the **Shift** tab shows 3 bills, 11.44 in sales, of which 7.66 in cash, and 6.50 money out. The card payment is not in the drawer, so it isn't counted.
 
-![The Shift tab: 3 bills, sales 11.45, cash 7.66, opening cash 100.00](/screenshots/activities/minimarket/till-shift.png)
+![The Shift tab: 3 bills, sales 11.44, cash 7.66, money out 6.50, opening cash 100.00](/screenshots/activities/minimarket/till-shift.png)
 
-Seán counts **107.16**, writes "Short 0.50" in **Note** and presses **Close the shift**. The till only now shows the expected cash, 100.00 + 7.66 = 107.66, and the difference, **−0.50**. A closed shift is final; Point of sale › **Shifts** keeps every one:
+Seán counts **100.66**, writes "Short 0.50" in **Note** and presses **Close the shift**. The till only now shows the expected cash, 100.00 + 7.66 − 6.50 = 101.16, and the difference, **−0.50**. A closed shift is final; Point of sale › **Shifts** keeps every one:
 
-![The Shifts screen: Till 1, opening 100.00, expected 107.66, counted 107.16, difference −0.50](/screenshots/activities/minimarket/shift-closed.png)
+![The Shifts screen: Till 1, opening 100.00, expected 101.16, counted 100.66, difference −0.50](/screenshots/activities/minimarket/shift-closed.png)
 
 ## Writing off the stale bread
 
@@ -125,8 +134,9 @@ This is a back-office payment from the cash desk, not from the till: it is not p
 | | |
 |-|-|
 | Shop stock | 17 bread, 23 milk, 46 water, 23 iced coffee, 29 crisps, 39 chocolate |
-| 2801 Shop cash desk | 7.66 in from the till, 28.00 out to the bakery |
-| 2803 Bank | 3.79 from the card payment |
+| 2801 Shop cash desk | 7.66 in from the till, 6.50 out to Seán, 28.00 out to the bakery |
+| 2803 Bank | 3.78 from the card payment |
+| 2303 Advances to employees | 6.50 until Seán brings the receipt |
 | 4101 Trade creditors | 108.85 still owed to Wexford Wholesale Foods |
 
 ## Do it with Claude
@@ -140,5 +150,5 @@ Ask in your own words; Claude shows what it will do and waits for your yes. For 
 - *"Write off 2 loaves of white sliced pan from the shop."* (`save_draft_document` with a stock write-off, `post_document`)
 - *"Pay Morning Bakery's PINV1 from the shop cash desk."* (`open_items`, `save_draft_document` with a payment, `post_document`)
 
-The basket at the till is rung up on the till screen itself.
+The basket and the money out are done on the till screen itself.
 :::

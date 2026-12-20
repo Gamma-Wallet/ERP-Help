@@ -34,9 +34,11 @@ You can change any of them. Changing the unit asks for the proposal again.
 
 Type **Quantity**, **Price** and **Discount** (per unit), and pick **VAT**. On each line:
 
-- Net = (price − discount) × quantity
-- VAT = net × the VAT group's rate / 100
+- Net = (price − discount) × quantity, rounded to the cent
+- VAT = net × the VAT group's rate / 100, rounded to the cent
 - Total = net + VAT
+
+Rounding is half up (0.005 becomes 0.01), so the document's total is the sum of its lines as a receipt prints them: a sale price of 6.36 with 13.5% VAT is 6.36 + 0.86 = 7.22.
 
 Company currency amounts are worked out at the document's rate. The totals under the grid show discount, net, VAT and total.
 
