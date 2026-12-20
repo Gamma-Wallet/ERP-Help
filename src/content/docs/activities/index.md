@@ -31,5 +31,4 @@ The activity is chosen when the company is made (see [A new company](/start-here
 | Hotel or guesthouse, with rooms by day, check-in, check-out and the bill for the nights | Kenmare Bay Lodge | [Hotel](/activities/hotel/) |
 | Restaurant, with tables, waiters, the kitchen display, recipes and paying the table | The Quay Kitchen | [Restaurant](/activities/restaurant/) |
 | Bar or pub, with the counter, tabs at tables and pints from the keg by recipe | The Lee Tap House | [Bar](/activities/bar/) |
-
-More businesses are added as their scenarios are worked through.
+| Fast food, paid at the counter, with meals by recipe and stale stock written off | Shannon Street Burgers | [Fast food](/activities/fast-food/) |

@@ -1,0 +1,233 @@
+[
+ {
+  "user": "tara.till",
+  "place": "Till 1",
+  "name": "activities/fast-food/till-meal",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "sleep": 4000
+   },
+   {
+    "on": "Meals"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Cheeseburger meal: burger and chips"
+   },
+   {
+    "sleep": 700
+   },
+   {
+    "on": "Drinks"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Cola, 500 ml bottle"
+   },
+   {
+    "sleep": 900
+   }
+  ]
+ },
+ {
+  "user": "tara.till",
+  "place": "Till 1",
+  "name": "activities/fast-food/tmp1",
+  "actions": [
+   {
+    "text": "Pay",
+    "exact": true
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Credit card"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "text": "Exact"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "text": "Pay 12.16"
+   },
+   {
+    "sleep": 3000
+   }
+  ]
+ },
+ {
+  "user": "tara.till",
+  "place": "Till 1",
+  "name": "activities/fast-food/till-family",
+  "actions": [
+   {
+    "on": "Burgers"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Cheeseburger"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "on": "Cheeseburger"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "on": "Sides"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Chips, regular"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "on": "Chips, regular"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "on": "Drinks"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Cola, 500 ml bottle"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "on": "Cola, 500 ml bottle"
+   },
+   {
+    "sleep": 900
+   }
+  ]
+ },
+ {
+  "user": "tara.till",
+  "place": "Till 1",
+  "name": "activities/fast-food/till-cash",
+  "actions": [
+   {
+    "text": "Pay",
+    "exact": true
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Cash"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "text": "3",
+    "exact": true
+   },
+   {
+    "text": "0",
+    "exact": true
+   },
+   {
+    "sleep": 800
+   }
+  ]
+ },
+ {
+  "user": "tara.till",
+  "place": "Till 1",
+  "name": "activities/fast-food/tmp2",
+  "actions": [
+   {
+    "text": "Pay 26.58"
+   },
+   {
+    "sleep": 3000
+   },
+   {
+    "on": "Meals"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Cheeseburger meal: burger and chips"
+   },
+   {
+    "sleep": 700
+   },
+   {
+    "text": "Pay",
+    "exact": true
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Cash"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "text": "Exact"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "text": "Pay 9.08"
+   },
+   {
+    "sleep": 3000
+   }
+  ]
+ },
+ {
+  "user": "ie-fastfood",
+  "name": "activities/fast-food/stock",
+  "goto": "/reports/stock",
+  "actions": [
+   {
+    "sleep": 2000
+   },
+   {
+    "text": "Show",
+    "exact": true
+   },
+   {
+    "sleep": 2500
+   }
+  ]
+ }
+]
