@@ -1,0 +1,139 @@
+[
+ {
+  "user": "ie-isp",
+  "name": "activities/isp/contract",
+  "goto": "/documents/contracts/01a29262-7380-7332-86d7-707eec67645c",
+  "actions": [
+   {
+    "sleep": 2500
+   }
+  ],
+  "full": true
+ },
+ {
+  "user": "ie-isp",
+  "name": "activities/isp/pos-contract",
+  "goto": "/documents/contracts/01a29262-7cf7-73bf-ac32-5e3ec143c185",
+  "actions": [
+   {
+    "sleep": 2500
+   },
+   {
+    "on": "Linked documents"
+   },
+   {
+    "sleep": 1200
+   }
+  ],
+  "full": true
+ },
+ {
+  "user": "ie-isp",
+  "name": "activities/isp/router-transfer",
+  "goto": "/documents/transfers/01a29262-78a6-7c7e-a0fc-30dd3d7ffe4f",
+  "actions": [
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-isp",
+  "name": "activities/isp/stock-held-by-clients",
+  "goto": "/reports/stock",
+  "actions": [
+   {
+    "sleep": 2000
+   },
+   {
+    "pick": [
+     "Held by",
+     "Clients and suppliers"
+    ]
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "text": "Show"
+   },
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-isp",
+  "name": "activities/isp/invoice-run",
+  "goto": "/invoice-run",
+  "actions": [
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-isp",
+  "name": "activities/isp/invoice-run-made",
+  "actions": [
+   {
+    "text": "Make the invoices"
+   },
+   {
+    "sleep": 2000
+   }
+  ]
+ },
+ {
+  "user": "ciara.till",
+  "place": "Till 1",
+  "name": "activities/isp/till-contracts",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "sleep": 4000
+   },
+   {
+    "text": "Contracts"
+   },
+   {
+    "sleep": 2000
+   }
+  ]
+ },
+ {
+  "user": "ciara.till",
+  "place": "Till 1",
+  "name": "activities/isp/till-contract-pay",
+  "actions": [
+   {
+    "text": "Take payment"
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "on": "Cash"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "text": "6",
+    "exact": true
+   },
+   {
+    "text": "0",
+    "exact": true
+   },
+   {
+    "sleep": 1000
+   }
+  ]
+ }
+]

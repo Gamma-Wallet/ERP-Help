@@ -24,5 +24,6 @@ The activity is chosen when the company is made (see [A new company](/start-here
 | Flower shop, with event invoices, bank receipts and wilted stock | Bloom & Stem Florist | [Flower shop](/activities/flower-shop/) |
 | Wholesale, with purchase orders and approvals, offers, orders and client prices | Atlantic Foods Distribution | [Wholesale](/activities/wholesale/) |
 | Office cleaning service, with a contract billed every month, wages and rent | Brightway Office Cleaning | [Service](/activities/service/) |
+| Internet provider, with monthly contracts, routers lent to clients and payments at the till | Shannonside Broadband | [Internet provider](/activities/isp/) |
 
 More businesses are added as their scenarios are worked through.
