@@ -21,5 +21,6 @@ The activity is chosen when the company is made (see [A new company](/start-here
 | Computer shop, with assembly and repairs | ByteBuild Computers | [Computer shop](/activities/computer-shop/) |
 | Supermarket, with lots, expiry and barcodes | Harbour Fresh Supermarket | [Supermarket](/activities/supermarket/) |
 | Minimarket, with a sale menu, card payments and cash-up | Corner Stop Minimarket | [Minimarket](/activities/minimarket/) |
+| Flower shop, with event invoices, bank receipts and wilted stock | Bloom & Stem Florist | [Flower shop](/activities/flower-shop/) |
 
 More businesses are added as their scenarios are worked through.

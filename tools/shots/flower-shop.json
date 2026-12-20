@@ -1,0 +1,240 @@
+[
+ {
+  "user": "niamh.till",
+  "place": "Till 1",
+  "name": "activities/flower-shop/till-menu",
+  "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "wait": "input[aria-label='Scan a barcode']"
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "on": "Cut flowers"
+   },
+   {
+    "sleep": 1000
+   }
+  ]
+ },
+ {
+  "user": "niamh.till",
+  "place": "Till 1",
+  "name": "activities/flower-shop/till-basket",
+  "actions": [
+   {
+    "on": "Red rose, long stem"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "on": "Red rose, long stem"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "on": "Red rose, long stem"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "on": "Red rose, long stem"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "on": "Red rose, long stem"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "on": "Red rose, long stem"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "on": "Cards and wrapping"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Greeting card"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "on": "Gift wrap and ribbon"
+   },
+   {
+    "sleep": 800
+   }
+  ]
+ },
+ {
+  "user": "niamh.till",
+  "place": "Till 1",
+  "name": "activities/flower-shop/till-change",
+  "actions": [
+   {
+    "text": "Pay"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Cash"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "text": "4",
+    "exact": true
+   },
+   {
+    "text": "0",
+    "exact": true
+   },
+   {
+    "sleep": 800
+   }
+  ]
+ },
+ {
+  "user": "niamh.till",
+  "place": "Till 1",
+  "name": "activities/flower-shop/tmp-sale1",
+  "actions": [
+   {
+    "text": "Pay 3"
+   },
+   {
+    "sleep": 7000
+   }
+  ]
+ },
+ {
+  "user": "niamh.till",
+  "place": "Till 1",
+  "name": "activities/flower-shop/tmp-sale2",
+  "actions": [
+   {
+    "on": "Plants"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Phalaenopsis orchid in pot"
+   },
+   {
+    "sleep": 700
+   },
+   {
+    "text": "Pay"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Credit card"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "text": "Exact"
+   },
+   {
+    "sleep": 500
+   },
+   {
+    "text": "Pay 3"
+   },
+   {
+    "sleep": 7000
+   }
+  ]
+ },
+ {
+  "user": "niamh.till",
+  "place": "Till 1",
+  "name": "activities/flower-shop/till-shift",
+  "actions": [
+   {
+    "text": "Shift"
+   },
+   {
+    "sleep": 2000
+   }
+  ]
+ },
+ {
+  "user": "ie-flowers",
+  "name": "activities/flower-shop/hotel-invoice",
+  "goto": "/documents/sales/01a29202-27c0-79b3-a045-5c1e10f27209",
+  "actions": [
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-flowers",
+  "name": "activities/flower-shop/open-invoices",
+  "goto": "/reports/open-items",
+  "actions": [
+   {
+    "sleep": 2500
+   },
+   {
+    "text": "Show",
+    "exact": true
+   },
+   {
+    "sleep": 3000
+   }
+  ]
+ },
+ {
+  "user": "ie-flowers",
+  "name": "activities/flower-shop/hotel-receipt",
+  "goto": "/documents/bank/01a29204-6fce-7942-8ecf-9e1618386986",
+  "actions": [
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-flowers",
+  "name": "activities/flower-shop/write-off",
+  "goto": "/documents/transfers/01a29204-71a7-7ee0-bb2b-5a20abdf00a9",
+  "actions": [
+   {
+    "sleep": 2500
+   },
+   {
+    "on": "Posting"
+   },
+   {
+    "sleep": 1500
+   }
+  ]
+ }
+]
