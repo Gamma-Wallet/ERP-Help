@@ -2,7 +2,7 @@
  {
   "user": "darragh.waiter",
   "place": "The Quay dining room",
-  "name": "activities/restaurant/floor-empty",
+  "name": "activities/restaurant/order",
   "actions": [
    {
     "menu": [
@@ -12,14 +12,7 @@
    },
    {
     "sleep": 4000
-   }
-  ]
- },
- {
-  "user": "darragh.waiter",
-  "place": "The Quay dining room",
-  "name": "activities/restaurant/order",
-  "actions": [
+   },
    {
     "text": "Table 4"
    },
@@ -62,13 +55,8 @@
    {
     "sleep": 1000
    }
-  ]
- },
- {
-  "user": "darragh.waiter",
-  "place": "The Quay dining room",
-  "name": "activities/restaurant/tmp1",
-  "actions": [
+  ],
+  "after": [
    {
     "text": "Send",
     "exact": true
@@ -173,13 +161,8 @@
    {
     "sleep": 1500
    }
-  ]
- },
- {
-  "user": "darragh.waiter",
-  "place": "The Quay dining room",
-  "name": "activities/restaurant/tmp2",
-  "actions": [
+  ],
+  "after": [
    {
     "text": "Cancel",
     "exact": true
@@ -202,40 +185,6 @@
    },
    {
     "sleep": 4000
-   }
-  ]
- },
- {
-  "user": "darragh.waiter",
-  "place": "The Quay dining room",
-  "name": "activities/restaurant/not-produced",
-  "actions": [
-   {
-    "menu": [
-     "Point of sale",
-     "Open the point of sale"
-    ]
-   },
-   {
-    "sleep": 4000
-   },
-   {
-    "on": "Terrace"
-   },
-   {
-    "sleep": 800
-   },
-   {
-    "text": "Table 7"
-   },
-   {
-    "sleep": 1200
-   },
-   {
-    "text": "Pay"
-   },
-   {
-    "sleep": 1200
    }
   ]
  },
@@ -353,26 +302,14 @@
    {
     "sleep": 600
    }
-  ]
- },
- {
-  "user": "darragh.waiter",
-  "place": "The Quay dining room",
-  "name": "activities/restaurant/tmp5",
-  "actions": [
+  ],
+  "after": [
    {
     "text": "Pay 53.07"
    },
    {
     "sleep": 3000
-   }
-  ]
- },
- {
-  "user": "darragh.waiter",
-  "place": "The Quay dining room",
-  "name": "activities/restaurant/tmp6",
-  "actions": [
+   },
    {
     "text": "Tables",
     "exact": false

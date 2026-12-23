@@ -37,13 +37,8 @@
    {
     "sleep": 900
    }
-  ]
- },
- {
-  "user": "tara.till",
-  "place": "Till 1",
-  "name": "activities/fast-food/tmp1",
-  "actions": [
+  ],
+  "after": [
    {
     "text": "Pay",
     "exact": true
@@ -161,13 +156,8 @@
    {
     "sleep": 800
    }
-  ]
- },
- {
-  "user": "tara.till",
-  "place": "Till 1",
-  "name": "activities/fast-food/tmp2",
-  "actions": [
+  ],
+  "after": [
    {
     "text": "Pay 26.58"
    },

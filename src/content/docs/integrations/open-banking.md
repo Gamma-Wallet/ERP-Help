@@ -24,7 +24,7 @@ You first register an application with the provider (today: Enable Banking) and 
 
 ![The Open banking screen of a company with no provider yet: Provider Enable Banking, Banks Sandbox (test banks), Application id, Private key (.pem), Return address, API address, Bank response secret and Days a bank connection lasts](/screenshots/integrations/provider.png)
 
-The key is sent once and **never shown again**: the page shows only its fingerprint. To change other fields later, leave the file empty to keep the key. **Switch off…** removes the provider; nothing is deleted.
+The key is sent once and **never shown again**: the page shows only its fingerprint. To change other fields later, leave the file empty to keep the key. The key is set only on this screen. Claude can change the provider's other settings after your yes, but never takes the key. **Switch off…** removes the provider; nothing is deleted.
 
 :::note
 The provider is never copied. A company copied from another company of the group does not get its provider or key: each company enters its own.
@@ -32,7 +32,7 @@ The provider is never copied. A company copied from another company of the group
 
 ## Type an account's IBAN
 
-In the **Bank accounts** table press **IBAN** on the account, type the IBAN, BIC and holder, and press **Save**. This is enough for a payment QR code, even without a connection.
+In the **Bank accounts** table press **IBAN** on the account, type the IBAN, BIC and holder, and press **Save**. This is enough for a payment QR code, even without a connection. The same IBAN and BIC go into the SEPA file of a payment run.
 
 ## Connect an account to its bank
 
@@ -61,7 +61,7 @@ Nothing fetches by itself. Every read of the bank is started by a person and cou
 
 For a payment method with **Shows a bank QR** ticked (the starter pack's "Bank transfer (QR)"), linked at the point of sale to a bank account as its **Cash bank** (see [Payment methods](/general/money/payment-methods/#methods-by-cost-centre)).
 
-1. On the pay screen choose **Bank transfer (QR)**. A new bill is issued first: press **Issue the bill** (a bill already issued, from **Unpaid**, goes straight on). The screen shows the payment QR code, the holder, the IBAN, the amount and the reference: the codes of the bills.
+1. On the pay screen choose **Bank transfer (QR)**. A new bill is issued first: press **Issue the bill** (a bill already issued, from **Unpaid**, goes straight on). The screen shows the payment QR code, the holder, the IBAN, the amount and the reference: the codes of the bills. When a bill is paid in parts (split bills), the QR code asks for the part.
 2. The customer scans it with their banking app's "scan to pay" and confirms. In the euro area it usually arrives as an instant transfer within seconds. If their app can't scan it, they type the IBAN, amount and reference shown.
 3. If the account is connected, press **Check bank**. It lists the bank's money-in lines of that amount from the last hour, those mentioning the reference first. Press **Paid** on the right one. "Not in the bank yet. Check again in a moment." means nothing has arrived.
 4. If it is not connected, check the bank app by eye and press **Received**.

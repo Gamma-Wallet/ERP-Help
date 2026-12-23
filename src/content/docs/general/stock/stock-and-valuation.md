@@ -77,6 +77,12 @@ The part a place lacks is valued at the oldest cost the company holds elsewhere 
 Lots and serial numbers have their own checks at posting, whatever the negative stock setting says. See [Lots and serial numbers](/general/stock/lots-and-serials/).
 :::
 
+## Back-dated stock documents
+
+Posting refuses a stock document dated before the last posted movement of the same product at the same place, because costs are worked out in date order: "Widget at WH1 already moved on 2026-12-20 with FBM0; this document is dated 2026-12-10. Date it 2026-12-20 or later." The same day posts. Saving a draft is not checked.
+
+A company that accepts the cost effect sets **Back-dated stock documents allowed** to **1** in the company's properties (Company › Cost centres, the company). Costs of later movements are then not worked out again. Empty means refused. A company made before 21 December gets the setting from Configuration updates. Until then the check runs as if it were empty.
+
 ## Correcting stock
 
 A posted document is final. To correct it, post a [reversal](/general/documents/reversals/). The reversal puts back or takes off the layers its line moved. If part of a purchase has already been sold or moved, that later document is reversed first.
@@ -87,6 +93,7 @@ A posted document is final. To correct it, post a [reversal](/general/documents/
 - "… comes in only with a purchase bill or from another place of the company."
 - The side makes cost layers but names no product value for them: the posting groups need an administrator. See [Posting groups](/general/accounting/posting-groups/).
 - A reversal for more than the original line moved, or of a purchase whose stock has already gone.
+- **{item} at {place} already moved on {date} with {number}**: date the document that day or later, or allow back-dated stock documents.
 
 ## Related
 

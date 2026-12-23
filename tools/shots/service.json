@@ -38,6 +38,12 @@
   "actions": [
    {
     "sleep": 2500
+   },
+   {
+    "click": "[role=tab]:has-text(\"Properties\"), button:has-text(\"Properties\")"
+   },
+   {
+    "sleep": 1000
    }
   ],
   "full": true

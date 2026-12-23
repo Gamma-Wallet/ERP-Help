@@ -15,7 +15,7 @@ The lines are the grid of a document: what you sell, buy, move or book. Each lin
 ## Add a line
 
 1. Press **Add line**. If the type has several kinds of line, pick the kind.
-2. Or press Enter in a cell of the last line to add a line of the first kind.
+2. Or press **Ctrl+Enter**. In the lines, **Enter** goes to the next cell, then the next line, and adds a line after the last one. **↑** and **↓** go to the same cell on the line above or below.
 
 The new line gets the kind's default quantity and discount (else quantity 1), the first VAT group and the document's currency.
 
@@ -42,7 +42,7 @@ Rounding is half up (0.005 becomes 0.01), so the document's total is the sum of 
 
 Company currency amounts are worked out at the document's rate. The totals under the grid show discount, net, VAT and total.
 
-On a payment or receipt, a line also has an **Invoice number**. See [Payments and open invoices](/general/documents/payments-and-open-invoices/).
+On a payment or receipt, a line also has an **Invoice number**. For an invoice in another currency, the line then shows the **Exchange gain** or **Exchange loss** that posting books. See [Payments and open invoices](/general/documents/payments-and-open-invoices/).
 
 ## Give a line its own place
 
@@ -50,7 +50,7 @@ When a side of the document is a cost centre, a **Place** column shows. It lets 
 
 ## Change the kind or remove a line
 
-Pick another **Kind** (the item and unit are cleared), or press the bin at the end of the line. Changes are stored when you save.
+Pick another **Kind** (the item and unit are cleared), or press the bin at the end of the line, or **Ctrl+Delete** in one of its cells. The message "Line n removed." has **Undo**, which puts it back until you save. Changes are stored when you save.
 
 ## Serial numbers
 
@@ -69,7 +69,7 @@ For a product that tracks lots, type the lot and, for a new lot, its expiry date
 
 ## Stock checks
 
-The stock checks run on every save and again at posting. They do not run on offers, orders and contracts, which move nothing. Serial numbers and lots are checked at posting only.
+The stock checks run on every save and again at posting. They do not run on offers, orders and contracts, which move nothing. Serial numbers and lots are checked at posting only. At posting, a stock line dated before the last posted movement of the same product at the same place is refused, unless the company allows back-dated stock documents.
 
 - **Negative stock** is a company setting, separately for cost centres, partners and employees. Where it is forbidden, a place cannot go below zero.
 - **Cost** is first in, first out, per place. A purchase makes a cost layer; a sale or transfer takes the oldest layers.

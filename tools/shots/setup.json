@@ -1,0 +1,250 @@
+[
+ {
+  "user": "ie-group",
+  "place": "Liffey Retail Ltd",
+  "name": "general/setup/charts-categories",
+  "actions": [
+   {
+    "menu": [
+     "Accounting setup",
+     "Chart types and categories"
+    ]
+   },
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-group",
+  "place": "Liffey Retail Ltd",
+  "name": "general/setup/charts-statutory",
+  "actions": [
+   {
+    "menu": [
+     "Accounting setup",
+     "Chart types and categories"
+    ]
+   },
+   {
+    "sleep": 2000
+   },
+   {
+    "click": "tr:has-text('IAS 1 captions') button:has-text('Edit')"
+   },
+   {
+    "sleep": 1500
+   }
+  ],
+  "after": [
+   {
+    "press": "Escape"
+   }
+  ]
+ },
+ {
+  "user": "ie-group",
+  "place": "Liffey Retail Ltd",
+  "name": "general/setup/charts-list",
+  "actions": [
+   {
+    "menu": [
+     "Accounting setup",
+     "Chart of accounts"
+    ]
+   },
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-group",
+  "place": "Liffey Retail Ltd",
+  "name": "general/setup/account-mapping",
+  "actions": [
+   {
+    "menu": [
+     "Accounting setup",
+     "Account mapping"
+    ]
+   },
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-group",
+  "place": "Liffey Retail Ltd",
+  "name": "general/setup/scenario-lines",
+  "actions": [
+   {
+    "menu": [
+     "Accounting setup",
+     "Scenario lines"
+    ]
+   },
+   {
+    "sleep": 2000
+   },
+   {
+    "fill": [
+     "input[placeholder='Search']",
+     "Group chart"
+    ]
+   },
+   {
+    "sleep": 2000
+   }
+  ]
+ },
+ {
+  "user": "ie-group",
+  "place": "Liffey Retail Ltd",
+  "name": "general/setup/posting-three-charts",
+  "goto": "/documents/sales/01a2a1c1-a497-76dd-a796-86b66f5077bd",
+  "actions": [
+   {
+    "sleep": 1800
+   },
+   {
+    "on": "Posting"
+   },
+   {
+    "sleep": 2000
+   }
+  ],
+  "height": 1500
+ },
+ {
+  "user": "ie-general",
+  "name": "general/setup/company-properties",
+  "actions": [
+   {
+    "sleep": 2500
+   },
+   {
+    "click": "tr:has-text(\"LIFFEYTRADIN\") >> nth=0"
+   },
+   {
+    "sleep": 2000
+   },
+   {
+    "reveal": "Save"
+   },
+   {
+    "sleep": 300
+   }
+  ],
+  "place": "Liffey Trading Ltd",
+  "height": 1300,
+  "goto": "/entities/cost-centers"
+ },
+ {
+  "user": "ie-general",
+  "name": "general/setup/skins",
+  "actions": [
+   {
+    "menu": [
+     "System settings",
+     "Skins"
+    ]
+   },
+   {
+    "sleep": 2500
+   }
+  ],
+  "place": "Liffey Trading Ltd"
+ },
+ {
+  "user": "ie-general",
+  "name": "general/setup/updates-list",
+  "actions": [
+   {
+    "menu": [
+     "System settings",
+     "Configuration updates"
+    ]
+   },
+   {
+    "sleep": 2500
+   }
+  ],
+  "place": "Liffey Trading Ltd"
+ },
+ {
+  "user": "ie-general",
+  "name": "general/setup/updates-show",
+  "actions": [
+   {
+    "menu": [
+     "System settings",
+     "Configuration updates"
+    ]
+   },
+   {
+    "sleep": 2000
+   },
+   {
+    "click": "tr:has-text(\"payment-runs\") button:has-text(\"Show\")"
+   },
+   {
+    "sleep": 2500
+   }
+  ],
+  "place": "Liffey Trading Ltd"
+ },
+ {
+  "user": "ie-bar",
+  "name": "general/setup/pos-settings",
+  "actions": [
+   {
+    "menu": [
+     "Company",
+     "Cost centres"
+    ]
+   },
+   {
+    "sleep": 2000
+   },
+   {
+    "on": "The Lee Tap House bar"
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "on": "Point of sale"
+   },
+   {
+    "sleep": 2000
+   }
+  ],
+  "height": 1400
+ },
+ {
+  "user": "ie-general",
+  "name": "general/setup/company-settings-lower",
+  "actions": [
+   {
+    "sleep": 2500
+   },
+   {
+    "click": "tr:has-text(\"LIFFEYTRADIN\") >> nth=0"
+   },
+   {
+    "sleep": 2000
+   },
+   {
+    "reveal": "Back-dated stock documents allowed"
+   },
+   {
+    "sleep": 300
+   }
+  ],
+  "place": "Liffey Trading Ltd",
+  "height": 1300,
+  "goto": "/entities/cost-centers"
+ }
+]

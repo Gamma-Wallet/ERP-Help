@@ -9,7 +9,7 @@ A company is made on the server by whoever runs Gamma ERP, with the `create-comp
 
 - the **starter pack of its country**: chart of accounts, VAT groups, document types, posting rules, depreciation, payment methods and more;
 - only what its **activity** (type of business) needs from that pack;
-- a first administrator with a password to change at the first sign-in, and a first Claude token.
+- a first administrator with a password to change at the first sign-in, and a first Claude token with no end date. Switch it off once you have made your own token.
 
 ## Types of business
 
@@ -21,8 +21,8 @@ A company is made on the server by whoever runs Gamma ERP, with the `create-comp
 | Wholesale | Orders, offers, contracts, goods out to clients and staff |
 | Service | Service invoices and contracts |
 | Service: Internet provider (ISP) | Service contracts billed by plan, a till, equipment lent to clients and returned |
-| Service: Car service, Electronics repair | Repair point of sale: intake, offer, repair board, parts from the warehouse |
-| Hospitality: Bar, Restaurant, Fast food | Restaurant till with halls, tables and counters, the kitchen, table orders, recipes and production |
+| Service: Car service, Electronics repair | Repair point of sale: intake, offer, repair board, parts from the warehouse, and a diagnosis charge when the client refuses the repair |
+| Hospitality: Bar, Restaurant, Fast food | Restaurant till with halls, tables and counters, the kitchen, table orders, recipes and production, and split bills |
 | Beauty: Barber / beauty salon | Shop till |
 | Accommodation: Hotel | Hotel point of sale with floors and rooms, warehouse |
 
@@ -34,3 +34,4 @@ A company is made on the server by whoever runs Gamma ERP, with the `create-comp
 4. Add the places you work from: cash desks, banks, warehouses, points of sale.
 5. Make the users and give them rights.
 6. To work through Claude, see [Do it with Claude](/start-here/with-claude/). The first token already works.
+7. For a company made before 21 December: System settings › **Configuration updates**: apply the updates your company has not had yet.

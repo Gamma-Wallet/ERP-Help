@@ -12,15 +12,15 @@ Besides saving and posting, a saved document has a few more actions in its edito
 
 ## See the history
 
-Open the **History** tab. It lists the date and time of each earlier version, newest first. Every save and every post keeps one. "No earlier versions" means the document is as first saved.
+Open the **History** tab, or look at the **Activity** panel beside the document on a wide screen (**Activity** / **Hide the activity** shows or hides it). It shows, newest first, who did what and when: made the draft, changed the header (each field with its old and new value), added, changed or removed a line, posted it. The panel shows the latest 12. A new document says "No changes recorded yet."
 
 ## Go to the previous or next document
 
-Press the left or right arrow at the top. You move to the document of the same type made just before or after it, among those you can see. An arrow is off at the end.
+Press the left or right arrow at the top, or **Alt+←** / **Alt+→**. You move to the document of the same type made just before or after it, among those you can see. An arrow is off at the end.
 
 ## Print
 
-1. Press **Print**.
+1. Press **More › Print**. (A draft can also be posted and printed in one step: the arrow next to **Post** › **Post and print**.)
 
 A PDF opens in a new tab, using the document type's print template.
 
@@ -33,7 +33,7 @@ A PDF opens in a new tab, using the document type's print template.
 
 ## Send by e-mail
 
-1. Press **E-mail**.
+1. Press **More › E-mail**.
 2. Type the recipients, separated by commas, semicolons or spaces.
 3. Add a subject and a message if you want.
 4. Press **Send**.
@@ -48,7 +48,15 @@ Beside a chosen From or To side, click **Balance {amount}**. Unsaved work is sav
 
 ## Copy a document
 
-There is no separate copy button. Use **Repeat** to make a copy of any document for another day, or **Generate** to make the next document of a chain. See [Making one document from another](/general/documents/flows/).
+There is no separate copy button. Use **More › Repeat** to make a copy of any document for another day, or the document types under **More › Create** to make the next document of a chain. See [Making one document from another](/general/documents/flows/).
+
+## SEPA file
+
+On a posted payment, **More › SEPA file** downloads the bank file of its transfers, for your bank's online banking. The same file comes from Currencies and payments › **Payment run**.
+
+## Keyboard
+
+**Ctrl+S** saves, **Ctrl+Enter** adds a line, **Alt+←** / **Alt+→** open the previous and next document, **Ctrl+Delete** removes the line you are in.
 
 ## Export the list to Excel
 

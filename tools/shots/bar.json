@@ -5,6 +5,22 @@
   "name": "activities/bar/counter-order",
   "actions": [
    {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ],
+    "float": 150
+   },
+   {
+    "sleep": 3000
+   },
+   {
+    "on": "Other places"
+   },
+   {
+    "sleep": 800
+   },
+   {
     "text": "Bar counter"
    },
    {
@@ -45,36 +61,14 @@
  {
   "user": "conor.bar",
   "place": "The Lee Tap House bar",
-  "name": "activities/bar/tab-round2",
-  "actions": [
-   {
-    "sleep": 300
-   }
-  ]
- },
- {
-  "user": "conor.bar",
-  "place": "The Lee Tap House bar",
-  "name": "activities/bar/lounge",
-  "actions": [
-   {
-    "sleep": 300
-   }
-  ]
- },
- {
-  "user": "conor.bar",
-  "place": "The Lee Tap House bar",
   "name": "activities/bar/counter-cash",
   "actions": [
    {
-    "menu": [
-     "Point of sale",
-     "Open the point of sale"
-    ]
+    "text": "Send",
+    "exact": true
    },
    {
-    "sleep": 4000
+    "sleep": 2000
    },
    {
     "on": "Other places"
@@ -92,7 +86,7 @@
     "text": "Pay 16.73"
    },
    {
-    "sleep": 1200
+    "sleep": 1500
    },
    {
     "on": "Cash"
@@ -111,31 +105,66 @@
    {
     "sleep": 800
    }
-  ]
- },
- {
-  "user": "conor.bar",
-  "place": "The Lee Tap House bar",
-  "name": "activities/bar/tmp5",
-  "actions": [
+  ],
+  "after": [
    {
     "text": "Pay 16.73"
    },
    {
-    "sleep": 3000
+    "sleep": 2500
    }
   ]
  },
  {
   "user": "conor.bar",
   "place": "The Lee Tap House bar",
-  "name": "activities/bar/tab-pay",
+  "name": "activities/bar/tab-round2",
   "actions": [
    {
-    "text": "Tables"
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
    },
    {
-    "sleep": 1500
+    "sleep": 3000
+   },
+   {
+    "on": "Lounge"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "text": "Lounge 2"
+   },
+   {
+    "sleep": 1200
+   },
+   {
+    "on": "Beer"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Pint of lager"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "on": "Pint of lager"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "text": "Send",
+    "exact": true
+   },
+   {
+    "sleep": 2500
    },
    {
     "on": "Lounge"
@@ -150,10 +179,79 @@
     "sleep": 1500
    },
    {
-    "text": "Pay 46.49"
+    "on": "Beer"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Pint of lager"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "on": "Pint of lager"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "on": "Spirits"
+   },
+   {
+    "sleep": 800
+   },
+   {
+    "on": "Irish whiskey, 35.5 ml"
+   },
+   {
+    "sleep": 600
+   },
+   {
+    "on": "Irish whiskey, 35.5 ml"
+   },
+   {
+    "sleep": 1000
+   }
+  ]
+ },
+ {
+  "user": "conor.bar",
+  "place": "The Lee Tap House bar",
+  "name": "activities/bar/lounge",
+  "actions": [
+   {
+    "text": "Send",
+    "exact": true
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "on": "Lounge"
    },
    {
     "sleep": 1200
+   }
+  ]
+ },
+ {
+  "user": "conor.bar",
+  "place": "The Lee Tap House bar",
+  "name": "activities/bar/tab-pay",
+  "actions": [
+   {
+    "text": "Lounge 2"
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "text": "Pay 46.49"
+   },
+   {
+    "sleep": 1500
    },
    {
     "on": "Credit card"
@@ -165,20 +263,15 @@
     "text": "Exact"
    },
    {
-    "sleep": 600
+    "sleep": 800
    }
-  ]
- },
- {
-  "user": "conor.bar",
-  "place": "The Lee Tap House bar",
-  "name": "activities/bar/tmp6",
-  "actions": [
+  ],
+  "after": [
    {
     "text": "Pay 46.49"
    },
    {
-    "sleep": 3000
+    "sleep": 2500
    }
   ]
  }

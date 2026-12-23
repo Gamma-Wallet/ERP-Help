@@ -67,7 +67,7 @@ Darragh opens the shift with **200.00** in the drawer and opens the point of sal
 
 **Cancelling an order.** Table 2 changes its mind. Darragh taps the table, where each order is listed with **Cancel**:
 
-![Table 2: order PSO2, 4.31, with Cancel](/screenshots/activities/restaurant/cancel-order.png)
+![Table 2: the sent order, 4.31, with Cancel](/screenshots/activities/restaurant/cancel-order.png)
 
 The order is switched off and leaves the table. Nothing was posted, so nothing is reversed.
 
@@ -75,7 +75,7 @@ The order is switched off and leaves the table. Nothing was posted, so nothing i
 
 The kitchen has a screen (Point of sale › Production point display; **Full screen** for a wall-mounted one). Each order is a card with its table, its age in minutes, the waiter and the dishes to make. The drinks are listed under *Ordered with no production point*: they have no route, so they don't wait for the kitchen.
 
-![The kitchen display: Table 4, PSO0, 2 Fish and chips; Table 7, PSO1, 1 Beef burger; each with Produced and All produced](/screenshots/activities/restaurant/kitchen.png)
+![The kitchen display: Table 4, its order, 2 Fish and chips; Table 7, its order, 1 Beef burger; each with Produced and All produced](/screenshots/activities/restaurant/kitchen.png)
 
 **A bill waits for the kitchen.** Table 7 wants to pay before the burger is out. Darragh opens the table and presses Pay, but the bill is refused:
 
@@ -85,7 +85,7 @@ Nothing is posted; the table stays open.
 
 **Made.** When the plates go out, Maeve presses **All produced** on each card. Each press posts a **Production** document, which takes the recipe's ingredients out of the Kitchen and brings the dish into the dining room:
 
-![The display after both cards: nothing to produce; Produced: 1 Beef burger, Table 7, PRD1; 2 Fish and chips, Table 4, PRD0](/screenshots/activities/restaurant/kitchen-produced.png)
+![The display after both cards: nothing to produce; Produced: 1 Beef burger, Table 7; 2 Fish and chips, Table 4; each with its production document](/screenshots/activities/restaurant/kitchen-produced.png)
 
 - PRD0 takes 0.4 kg of cod (5.60) and 0.6 kg of potatoes (0.66) for the two fish and chips: 6.26.
 - PRD1 takes 0.18 kg of minced beef (1.71) and a bun (0.45) for the burger: 2.16.
@@ -102,6 +102,12 @@ Table 4 pays by card. Darragh opens the table, presses **Pay 53.07**, **Credit c
 - **The bill** RCPT0: 2201 Trade debtors 53.07 against 5001 Sales of goods 46.00 and 4401 Output VAT 7.07 (5.00 on the food at 13.5%, 2.07 on the water at 23%).
 - **Stock:** the two dishes made in the kitchen and the two waters leave the dining room.
 - **The payment** POSR0 puts the 53.07 into 2803, the bank.
+
+:::tip[Splitting the bill]
+When the guests pay separately, press **Split by items** on Pay and pick each guest's items with **+** and **−**. Each guest gets their own bill and pays with their own method. Pay then opens again with what is left at the table.
+
+To share one bill, press **Split 2**, **Split 3** or **Split 4**, or type a **Part to pay**. Each share is paid in turn, and the bill stays on the unpaid list until the parts add up. **Whole bill** goes back to paying everything.
+:::
 
 The table is free again.
 
@@ -133,4 +139,5 @@ Ask in your own words; Claude shows what it will do and waits for your yes. Wait
 - *"Add a recipe: fish and chips takes 0.2 kg cod and 0.3 kg potatoes."* (`save_configuration_row` with model product-recipes)
 - *"Send starters and mains to the kitchen."* (`save_configuration_row` with model production-routes)
 - *"How much cod is left in the kitchen?"* (`stock`)
+- *"Table 4 pays separately: the two fish for one, the waters for the other."* (`pos_orders` with items, `bill_pos_orders` with items, `pay_pos_bills`)
 :::

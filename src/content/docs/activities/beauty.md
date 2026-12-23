@@ -80,7 +80,7 @@ WOF0 posts 7705 Inventory losses and waste 9.00 against 6001 Purchases of goods 
 
 Later the client who bought the serum comes back. It's the wrong one for her hair, the bottle is unopened, and Willow gives her money back. The till has no return button. A return is two reversals in the back office, made by someone with the right to reverse:
 
-1. **The sale.** Open RCPT3 in Documents › Sales, **Generate › Reverse…**, and reverse it whole. The **Point-of-sale reversal** RRET0 books 5001 26.00 and 4401 5.98 against 2201 31.98, and the serum goes back into the salon's stock.
+1. **The sale.** Open RCPT3 in Documents › Sales, **More › Reverse…**, and reverse it whole. The **Point-of-sale reversal** RRET0 books 5001 26.00 and 4401 5.98 against 2201 31.98, and the serum goes back into the salon's stock.
 
    ![Point-of-sale reversal RRET0: Hair serum, 100 ml, 1 at 26.00, VAT 5.98, total 31.98, a reversal of RCPT3](/screenshots/activities/beauty/return-reversal.png)
 
@@ -89,7 +89,7 @@ Later the client who bought the serum comes back. It's the wrong one for her hai
    ![Point-of-sale refund POSREF0: Salon cash desk 31.98, a reversal of POSR3](/screenshots/activities/beauty/return-refund.png)
 
 :::tip[Only part of a bill]
-When a client returns one thing from a bill with several, the receipt can be reversed in part: in the Reverse dialog, set each line's quantity to reverse, and 0 for every line that stays sold. A line left as it is reverses whole. One payment can't be split, though, so sell take-home products on their own bill when you can: a return is then simple.
+When a client returns one thing from a bill with several, the receipt can be reversed in part: in the Reverse dialog, set each line's quantity to reverse, and 0 for every line that stays sold. A line left as it is reverses whole. One payment can't be split, though, so sell take-home products on their own bill when you can: reversing it is then simple. (A point of sale with **Split bills** turned on can bill items separately.)
 :::
 
 ## Closing the shift

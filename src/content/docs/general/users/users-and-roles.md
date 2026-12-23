@@ -56,7 +56,11 @@ Open the user, add or remove roles in **Categories**, and press **Save**. Their 
 
 ## Claude tokens
 
-An administrator can see another user's Claude tokens and switch one off, for example when a laptop is lost: the user's **Sign-in** tab › **Claude tokens**. The token stops working at once. Each user handles their own tokens in the account menu. See [Do it with Claude](/start-here/with-claude/).
+An administrator can see another user's Claude tokens and switch one off, for example when a laptop is lost: the user's **Sign-in** tab › **Claude tokens**. The token stops working at once. Each token shows when it ends ("Expired" once passed). Each user handles their own tokens in the account menu. See [Do it with Claude](/start-here/with-claude/).
+
+## Favourites and saved views
+
+Each user's **Favourites** (up to 50) and saved list views belong to them, per company. A shared view shows to every user of the company.
 
 ## Switch a user off
 

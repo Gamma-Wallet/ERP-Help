@@ -18,6 +18,8 @@ The starter pack gives the categories Products, Services and a folder Assets (La
 1. Press a category. A folder holds other categories, so it can't be pressed.
 2. Type in **Search by code or name**, or press a type chip.
 
+The categories pane folds away and can be dragged wider. **Open wide** lets the open product take the list's place.
+
 ## Add a product
 
 1. Press the category, then **New**.

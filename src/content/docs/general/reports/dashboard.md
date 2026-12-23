@@ -5,9 +5,9 @@ sidebar:
   order: 2
 ---
 
-The dashboard is the first screen of the menu. It shows the cards, charts and top lists your company configured, and each one opens the report behind it. Amounts come from posted documents, net of VAT, with reversals subtracted, in the company's currency.
+The dashboard shows the cards, charts and top lists your company configured, and each one opens the report behind it. Its first five cards and its first monthly chart also show on Home. Amounts come from posted documents, net of VAT, with reversals subtracted, in the company's currency.
 
-**Where:** Dashboard, at the top of the menu.
+**Where:** **Dashboard**, from the **Modules** button or the search. Home shows its first cards.
 **Who:** anyone given Dashboard in their menu. Administrators always can. What it shows is changed by an administrator under Reports › Dashboard items.
 
 ## See the dashboard
@@ -23,7 +23,7 @@ What you see:
 - A **total** card shows the change from the period before.
 - A **balance** or **overdue** card shows the amount at the **Up to** day.
 - A **drafts** card counts documents not posted yet.
-- A **chart** shows the twelve months up to the end of the period.
+- A **chart** shows the twelve months up to the end of the period. A chart with only zeros says "Nothing in this period." **Show as table** lists the same numbers.
 - A **top list** shows up to ten rows.
 
 **Cost centre** narrows the items read from document lines. Balance, drafts and overdue cards do not take it.

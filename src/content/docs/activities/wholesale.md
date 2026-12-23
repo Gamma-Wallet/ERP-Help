@@ -56,7 +56,7 @@ Conor orders from Munster Beverages: Documents › Orders › New, **Purchase or
 
 ![Purchase order POR0: 60 cola and 100 water from Munster Beverages, total 1,298.88](/screenshots/activities/wholesale/purchase-order.png)
 
-When he presses **Post**, it is refused: **it waits for approval.** The owner opens Documents › **Approvals**, which shows who wrote it and the total:
+When he presses **Post**, it is refused: **it waits for approval.** The owner presses the bell at the top (or opens Documents › **Approvals**), which shows who wrote it and the total:
 
 ![The Approvals list: POR0, Purchase order, Munster Beverages Ltd, written by Conor Murphy, 1,298.88, with Approve](/screenshots/activities/wholesale/approvals.png)
 
@@ -68,7 +68,7 @@ Now Conor can post POR0. Posting an order books nothing: it moves no stock and n
 
 ### The supplier's invoice from the order
 
-The goods arrive on 17 December with the supplier's invoice MB-30871. On POR0, **Generate › Purchase invoice, goods** makes a draft with the order's lines; the owner sets the date and **Their number** and posts it. PINV0 posts 6001 Purchases of goods 1,056.00 and 2401 Input VAT 242.88 against 4101 Trade creditors 1,298.88, and the stock is in the warehouse.
+The goods arrive on 17 December with the supplier's invoice MB-30871. On POR0, **More › Purchase invoice, goods** makes a draft with the order's lines; the owner sets the date and **Their number** and posts it. PINV0 posts 6001 Purchases of goods 1,056.00 and 2401 Input VAT 242.88 against 4101 Trade creditors 1,298.88, and the stock is in the warehouse.
 
 Its **Linked documents** tab links back to the order it was made from (the row *Created from*, with the order's type and code) and, once paid, to the payment:
 
@@ -92,11 +92,11 @@ A line for a client in Catering proposes the Catering price; every other client 
 
 **Post** makes the offer final; it books nothing.
 
-**The order.** The café group accepts with their order number HCG-PO-4471. On QUO0, **Generate › Sales order**; their number goes in **Their number**, and SOR0 is posted. Again nothing is booked.
+**The order.** The café group accepts with their order number HCG-PO-4471. On QUO0, **More › Sales order**; their number goes in **Their number**, and SOR0 is posted. Again nothing is booked.
 
-**The invoice.** The goods leave on 19 December. On SOR0, **Generate** offers the next document:
+**The invoice.** The goods leave on 19 December. On SOR0, **More** offers the next document under **Create**:
 
-![Sales order SOR0 with the Generate menu open: INV Sales invoice, goods](/screenshots/activities/wholesale/sales-order-generate.png)
+![Sales order SOR0 with the More menu open: under Create, INV Sales invoice, goods](/screenshots/activities/wholesale/sales-order-generate.png)
 
 INV0 is made with the same lines and posted: 2201 Trade debtors 1,047.96 against 5001 Sales of goods 852.00 and 4401 Output VAT 195.96, due 18 January (30 days). The stock leaves the warehouse. An order makes one invoice: trying to make a second one from SOR0 is refused, "a document of this type was already made from it".
 

@@ -7,16 +7,15 @@ sidebar:
 
 A document can make the next document of a chain: offer to order, order to invoice, contract to invoice. You can also repeat any document for another day. Which document may make which is your company's configuration.
 
-**Where:** a saved document › **Generate**, **Repeat**, and the **Linked documents** tab. The allowed chains are set under System settings › Document flows.
+**Where:** a saved document › **More** (group **Create**: **Repeat** and the documents it can make), and the **Linked documents** tab. The allowed chains are set under System settings › Document flows.
 **Who:** the target document type given to you, and write rights on its category.
 
 ## Make the next document
 
-1. Open the document and press **Generate**.
-2. Pick the type to make. A greyed item cannot be taken now: hover over it to see why.
-3. An unsaved document is saved first.
+1. Open the document and press **More**. Under **Create**, pick the type to make. A greyed item cannot be taken now: hover over it to see why.
+2. An unsaved document is saved first.
 
-![The Generate menu of a posted sales offer, listing invoice, order and contract](/screenshots/general/documents/generate-menu.png)
+![The More menu of a posted sales offer: Print and E-mail under Send; Repeat, invoice, order and contract under Create](/screenshots/general/documents/generate-menu.png)
 
 A new **draft** of the target type opens, for you to check and post.
 

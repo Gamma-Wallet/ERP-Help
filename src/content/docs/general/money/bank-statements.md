@@ -14,15 +14,17 @@ A bank statement brings your bank's lines into the ERP so you can check them aga
 ## Before you start
 
 - You need a bank: a cost centre of a type that takes bank statements. In the starter pack that is the type Bank. See [Cost centres](/general/registers/cost-centres/#mark-a-type-as-a-bank-or-a-production-point).
-- You need a file format that matches your bank's file. The starter pack has one: "Date, text, reference, amount".
+- You need a file format that matches your bank's file. The starter pack has two: "Date, text, reference, amount" (a CSV file) and "CAMT.053 (ISO 20022)" (the XML statement most banks offer). A company made before 21 December gets the CAMT.053 format from System settings › Configuration updates.
 
 ## Upload a statement
 
 1. Pick the **Bank**.
 2. Pick the **File format**. With only one, it is picked for you.
-3. Pick the file under **Upload statement** (.csv or .txt, at most 5 MB).
+3. Pick the file under **Upload statement** (.csv or .txt, or .xml for CAMT.053, at most 5 MB).
 
 The screen says "x lines added, y already held." Lines of amount 0 and empty rows are left out. A line counts as already held when that bank has one with the same date, amount, text and reference, so you can upload the same file again safely. If nothing is new, no statement is made.
+
+For a CAMT.053 file only booked entries come in, and an entry the bank already sent (same bank reference) is never taken twice. The screen also shows the opening balance, the bank's closing balance, the ledger and the difference. When the opening balance is not the ledger's balance at the end of the day before, a warning says an earlier statement may be missing. The lines come in anyway.
 
 Statements are uploaded in a company, not at the group.
 
@@ -66,7 +68,7 @@ For a file uploaded by mistake: press **Remove** and confirm. The statement and 
 
 ## File formats
 
-A format says how one bank writes its file. An administrator adds one under Currencies and payments › Bank statement formats:
+A format says how one bank writes its file. Its **Kind** is CSV (read by the columns below) or CAMT.053 (the columns are not used). An administrator adds one under Currencies and payments › Bank statement formats:
 
 1. Press **Add**.
 2. Fill in, from a sample of the bank's file: the name, the separator, how many header lines to skip, the column of the date and its format (such as dd/MM/yyyy), the text column, the reference column if any, and either one amount column (money in positive, money out negative) or one column for money in and one for money out. Tick **Decimal comma** if the file writes 1.234,56. Columns count from 1.
@@ -75,6 +77,7 @@ A format says how one bank writes its file. An administrator adds one under Curr
 ## If it is refused
 
 - "Line n: the date can't be read." or "Line n: the amount can't be read.": the whole file is refused, usually because the format does not fit.
+- A CAMT.053 file that is not XML, has no statement, or has an entry without a date or an amount is refused whole.
 - "Add a cost centre of type Bank first."
 - "Choose a bank and a file format first."
 - "This statement line is already decided."

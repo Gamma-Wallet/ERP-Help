@@ -34,7 +34,7 @@ Nothing changes while you look.
 2. Post or switch off any drafts still listed.
 3. Press **Close the year**. The button is on only when no draft is left and debit equals credit.
 
-The company's posting lock moves to the year's last day. Nothing can be posted on a day up to it, reversals included. If the year was already closed, nothing changes.
+The company's posting lock moves to the year's last day. It is a lock with no chart, so it closes every chart. Nothing can be posted on a day up to it, reversals included. If the year was already closed, nothing changes.
 
 ## Close a year and change the company's currency
 

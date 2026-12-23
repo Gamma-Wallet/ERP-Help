@@ -55,7 +55,7 @@ The check runs every row through the same rules as the screens, so it finds exac
 
 If there are problems, fix the file and import again. If there are none, press **Confirm**, or **Cancel**.
 
-Confirm saves every row; with any error it saves none. Rows are matched by code: an existing row is updated, a new one is added. The step shows as **Imported**.
+Confirm saves every row; with any error it saves none. Rows are matched by code: an existing row is updated, a new one is added. In the opening balances of clients and suppliers a row may name the partner by its exact name instead of its code, when only one has that name. A code or name that several rows answer to is refused, with their codes. In the posting groups import, the **Chart** column holds the chart's code. Empty is the statutory chart. The step shows as **Imported**.
 
 ## Opening balances
 

@@ -65,7 +65,7 @@ Press **Test and save**. Nothing is saved unless easyPos accepts the token. **Sw
 
 You do nothing extra. Every posted document of a fiscalised type is reported once, after it is posted, whatever the payment method, bank included.
 
-- **At the till** the bill is made only when the cashier presses **Pay** or **Issue the bill**, so it carries the payment method chosen. After every bill the till shows the fiscal QR code and the NIVF. **Print receipt** prints the 80 mm receipt with the fiscal number, NIVF, NSLF, the NIVFSH of an e-invoice, and the QR code of the verification link.
+- **At the till** the bill is made only when the cashier presses **Pay** or **Issue the bill**, so it carries the payment method chosen. Where the point of sale splits bills, **Split by items** makes a separate bill and fiscal receipt for each guest, with their own method. A bill paid in shares or parts is issued with the method of the first part. The later parts are payments on it, by any method. After every bill the till shows the fiscal QR code and the NIVF. **Print receipt** prints the 80 mm receipt with the fiscal number, NIVF, NSLF, the NIVFSH of an e-invoice, and the QR code of the verification link.
 - **A sales invoice** prints on A4 with the same fiscal block at the end.
 - **Hotel check-out** works like the till: the stay's bill is made when the cashier pays or issues it.
 - **Event seats** are billed when they are booked, because the bill is what holds the seats.
@@ -76,9 +76,13 @@ You do nothing extra. Every posted document of a fiscalised type is reported onc
 Nothing is blocked. The bill stays posted and shows **Not fiscalised**, with **Send again**, at the till and in the register. Nothing is sent again by itself: a person presses **Send again**. It resends the same bill, so it never makes a second fiscal bill. A document sent but not confirmed prints *Not fiscalised*.
 :::
 
+### Posted, never sent
+
+If the server stops between posting and sending (a restart, an update), the bill is posted with no receipt at all. The **Fiscal register** then shows a card **Posted, never sent** above its filters. It lists such documents posted more than two minutes ago, with **Send**. **Send** reports the document as its posting would have, so it can never make a second fiscal bill. Nothing is sent by itself.
+
 ## Correct a fiscalised bill
 
-There is no edit and no return button. Reverse the bill from the documents screen (see [Reversals](/general/documents/reversals/)):
+A fiscalised bill is never edited. Reverse it from its document: **More › Reverse…** (see [Reversals](/general/documents/reversals/)):
 
 - reversing the **whole** bill sends a **cancellation** to easyPos, and the original shows *Cancelled* in the register;
 - reversing **part** of it sends a **correction** with negative quantities, and the original shows *Corrected*.
@@ -107,7 +111,7 @@ The invoices other businesses issued to your company are held by the tax system.
 
 ## Through Claude
 
-An administrator can do all of this through Claude with the MCP tools `fiskalizimi`, `save_fiskalizimi`, `switch_off_fiskalizimi`, `fiskalizimi_operators`, `fiskalizimi_taxpayers`, `fiscal_register`, `fiscal_send_again`, `supplier_invoices` and `make_supplier_invoice_draft`. Claude accepts the token only after your explicit yes, and never gives it back.
+An administrator can do all of this through Claude with the MCP tools `fiskalizimi`, `save_fiskalizimi`, `switch_off_fiskalizimi`, `fiskalizimi_operators`, `fiskalizimi_taxpayers`, `fiscal_register`, `fiscal_send_again`, `fiscal_not_sent`, `fiscal_send_not_sent`, `supplier_invoices` and `make_supplier_invoice_draft`. Claude accepts the token only after your explicit yes, and never gives it back.
 
 ## If it is refused
 

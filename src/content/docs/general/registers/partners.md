@@ -27,7 +27,7 @@ The screen has categories on the left, the category's partners in the middle and
    - **Name** and **Description**.
    - **Categories.** Add Suppliers as well for a partner that is both.
    - **Payment days** (see below).
-   - The type's properties: in the starter pack, tax number, city, address, phone and e-mail.
+   - The type's properties: in the starter pack, tax number, city, address, phone and e-mail. A supplier's **IBAN** and **BIC** are where a payment run's SEPA transfers go.
 3. Press **Save**.
 
 The partner can now be chosen on documents. No balance changes.

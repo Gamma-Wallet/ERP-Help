@@ -50,10 +50,28 @@
   "name": "activities/hotel/checked-in",
   "actions": [
    {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "sleep": 4000
+   },
+   {
+    "text": "Klaus Weber"
+   },
+   {
+    "sleep": 1200
+   },
+   {
     "fill": [
      "input[aria-label=\"Extend to\"]",
-     "2026-12-23"
+     "23/12/2026"
     ]
+   },
+   {
+    "press": "Tab"
    },
    {
     "sleep": 600
@@ -86,6 +104,28 @@
   "place": "Kenmare Bay Lodge rooms",
   "name": "activities/hotel/checkout-card",
   "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "sleep": 4000
+   },
+   {
+    "text": "Earlier days",
+    "exact": true
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "text": "Byrne"
+   },
+   {
+    "sleep": 800
+   },
    {
     "text": "Check out",
     "exact": true

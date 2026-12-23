@@ -50,7 +50,7 @@ On 20 November Shannon Tech Park asks for a price. Documents › Offers › New,
 
 ## The contract
 
-The client accepts on 25 November and sends its own reference, STP-CLN-2026. On QUOS0, **Generate › Sales contract, services** makes a draft with the offer's line. The owner enters their number, **Start date** 1 December 2026 and **End date** 30 November 2027, and posts it. A contract books nothing either: it is the agreement the invoices are made from.
+The client accepts on 25 November and sends its own reference, STP-CLN-2026. On QUOS0, **More › Sales contract, services** makes a draft with the offer's line. The owner enters their number, **Start date** 1 December 2026 and **End date** 30 November 2027, and posts it. A contract books nothing either: it is the agreement the invoices are made from.
 
 Once the contract is saved, its **billing plan** shows: **Every (months)** 1 and **Next date** 1 December 2026, then **Save the billing plan**.
 
@@ -66,7 +66,7 @@ On 20 December the owner opens Contracts › **Invoice run**. It lists every con
 
 **Make the invoices** makes one draft invoice per due contract, and moves each contract's next date on by its months in the same step, so a period is never billed twice. The list is then empty:
 
-![After the run: INVS0 made from SCONS0, and No contract is due](/screenshots/activities/service/invoice-run-made.png)
+![After the run: the invoice made from SCONS0, No contract is due, and the message 1 invoice made.](/screenshots/activities/service/invoice-run-made.png)
 
 The invoices are **drafts**: the owner checks INVS0 and posts it under Documents › Sales. It posts 2201 Trade debtors 1,362.00 against 5002 Services rendered 1,200.00 and 4401 Output VAT 162.00, due 19 January (30 days).
 

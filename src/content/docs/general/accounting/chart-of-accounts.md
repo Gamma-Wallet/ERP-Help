@@ -66,6 +66,8 @@ One chart category is marked as the **statutory** chart. It is the chart that po
 
 A company may also post to a second chart, such as a group chart or an IFRS chart. Every statutory account it posts to then needs exactly one matching account there, set under Accounting setup › Account mapping. Postings write the statutory entries and then the same amounts again on the mapped accounts.
 
+Mapping changes apply from then on. **Accounting setup › Re-map a period** brings one chart's past entries to today's mapping, as a draft group adjustment you check and post. Instead of mapping every entry, posting group lines can write only some entries on another chart: see [Posting groups](/general/accounting/posting-groups/). A document type can also post to one chart only (a group adjustment journal): see [Document types](/general/setup/document-types/). One chart's period can be closed on its own: see [Closed periods](/general/accounting/closed-periods/).
+
 ## Export and import
 
 If Migration is in your menu, the chart has **Export**, **Template** and **Import** buttons. An import is checked first and lists any problems. Nothing is saved until you press **Confirm**, and then every row is saved, or none.

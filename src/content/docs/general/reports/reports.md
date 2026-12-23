@@ -18,10 +18,10 @@ Reports read **posted** documents. None of them changes anything, so you can ope
 |---|---|
 | Balance sheet | The company's position at a day, beside the same day a year before |
 | Profit and loss | The result of a period, beside the same period a year before |
-| Trial balance | Per account: the balance before the period, its debit and credit, the balance at its end and the year to date |
+| Trial balance | Per account: the balance before the period, its debit and credit, the balance at its end and the year to date. At the group, the **Company** filter shows one member's entries on the group's chart. |
 | Account ledger | The entries of an account and the accounts under it, with a running balance |
 | Ageing | What each client or supplier has open at a day, by how late it is |
-| Open invoices | Posted invoices not yet covered at a day, for clients and suppliers |
+| Open invoices | Posted invoices not yet covered at a day, for clients and suppliers, with the open amount in Lcu and in the invoice's own currency |
 | Client and supplier ledger | One client's or supplier's documents, with a running balance |
 | Staff ledger | The documents behind a member of staff's balance |
 | Cost centre ledger | The posted documents behind a cost centre's balance |
@@ -56,6 +56,8 @@ Reports read **posted** documents. None of them changes anything, so you can ope
 2. Fill in the filters. Required filters are marked, and **Show** stays off until they are filled.
 3. Press **Show**.
 
+A report with no filters shows at once when it opens. **Refresh** reads it again.
+
 You get the figures, a chart on some reports, and a table with its totals, 100 rows a page. A report opened from a link, such as a dashboard card or a row of another report, shows at once.
 
 ![The Trial balance for this month, with the filters on top and the totals row](/screenshots/general/reports/trial-balance.png)
@@ -73,7 +75,7 @@ These reports have the buttons: Trial balance, Account ledger, Client and suppli
 ## What every report shares
 
 - **Posted data only.** Drafts are left out.
-- **The company's currency.** Amounts are in the company's own currency. Reversals count negative where a report says so.
+- **The company's currency.** Amounts are in the company's own currency (Lcu). Open invoices also shows each invoice's own currency. Reversals count negative where a report says so.
 - **Two languages.** Reports show in the company's language or in English. The chart of accounts keeps its names in the country's language.
 - **Read only.** To correct a figure, correct the document behind it with a reversal. See [Reversals](/general/documents/reversals/).
 

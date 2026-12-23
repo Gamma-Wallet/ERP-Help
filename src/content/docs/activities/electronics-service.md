@@ -9,7 +9,7 @@ FixPoint Electronics repairs phones, laptops and televisions at a counter in Wat
 
 ## What the activity sets up
 
-A company made with the activity **Electronics repair service** gets the same as the car service: the **Repair shop** place type, the **Repair intake** and **Repair offer**, the **Repair board** and **Repair stages**, and the role **Technician**. The intake's *Serial number or plate* field takes a device's serial number or a phone's IMEI.
+A company made with the activity **Electronics repair service** gets the same as the car service: the **Repair shop** place type, the **Repair intake** and **Repair offer**, the **Repair board** and **Repair stages**, and the role **Technician**. The intake's *Serial number or plate* field takes a device's serial number or a phone's IMEI. The repair counter's **Diagnosis service** (Point-of-sale settings) is the service **Bill the diagnosis** charges when a customer refuses the offer. A company made before 21 December gets it from System settings › Configuration updates.
 
 ## Getting ready
 
@@ -61,7 +61,7 @@ On the board the two jobs now stand side by side: Patrick's offer waits for his 
 
 **Refused.** At 276.91 Patrick would rather buy a new television. **Refused** on the card records his answer, and the card moves to **Refused**, a final stage. The offer is never posted and never billed: it books nothing, and the TV board stays in stock. The draft offer remains linked to the intake, so the job's history shows what was offered.
 
-**The diagnosis fee.** Finding the fault took time, and FixPoint charges 25.00 for it. On 19 December, when Patrick collects the television, Documents › Sales › New, **Sales invoice, services**, from the Repair counter to Patrick, one **Service item** line: *Diagnosis*, 1. The price comes from the product.
+**The diagnosis fee.** Finding the fault took time, and FixPoint charges 25.00 for it. On 19 December, when Patrick collects the television, Ronan presses **Bill the diagnosis** on the refused card. It makes a draft **Sales invoice, services** to Patrick, made from the offer, with one line: the repair counter's diagnosis service (Point-of-sale settings › **Diagnosis service**). The price comes from the product. He checks it and posts it.
 
 ![Sales invoice INVS1 to Patrick Nolan: Diagnosis 25.00, VAT 13.5% 3.38, total 28.38](/screenshots/activities/electronics-service/diagnosis-bill.png)
 
@@ -83,5 +83,5 @@ Ask in your own words; Claude shows what it will do and waits for your yes. For 
 
 - *"Book in Patrick Nolan's Samsung TV, serial 0B4X3HNM700512, no picture on HDMI, for Ronan."* (`repair` with action new, `save_draft_document` for the intake)
 - *"Offer him the main board and an hour and a half."* (`repair` with action offer, `save_draft_document`)
-- *"He refused. Bill him the diagnosis and record that he paid cash."* (`repair` with action decide and move, `save_draft_document` with a sales invoice and a receipt, `post_document`)
+- *"He refused. Bill him the diagnosis and record that he paid cash."* (`repair` with action decide, `repair_bill_diagnosis`, `post_document`, `save_draft_document` with a receipt)
 :::

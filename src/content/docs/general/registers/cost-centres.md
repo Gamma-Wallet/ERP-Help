@@ -18,7 +18,7 @@ Your country's starter pack gives the kinds. The usual ones are:
 | Kind | What it is for |
 |---|---|
 | Company | Keeps its own books. Holds the tax number, country, activity and company-wide settings. |
-| Cash desk, Bank | Where money is kept. Each needs a name, a currency and an account. |
+| Cash desk, Bank | Where money is kept. Each needs a name, a currency and an account. A bank's IBAN, BIC and holder are also used by payment runs. |
 | Warehouse | Where stock is kept. |
 | Office | A place with an address. |
 | Production point | Has a production point display. |
@@ -31,7 +31,7 @@ Your country's starter pack gives the kinds. The usual ones are:
 3. In **Logo**, choose a PNG or JPEG image if you want it on your prints.
 4. Press **Save**.
 
-Every PDF the company prints then shows the logo, the company's name, trade name, tax number, address, phone and e-mail at the top. The company's properties also hold the [negative stock](/general/stock/stock-and-valuation/#negative-stock) settings and the month the fiscal year starts.
+Every PDF the company prints then shows the logo, the company's name, trade name, tax number, address, phone and e-mail at the top. The company's properties also hold the [negative stock](/general/stock/stock-and-valuation/#negative-stock) settings, whether back-dated stock documents are allowed, and the month the fiscal year starts.
 
 ## Add a cash desk, bank, warehouse or office
 
@@ -52,7 +52,7 @@ The panel opens on the new **Point of sale** tab.
 
 ### Set what it works with
 
-In the part "What it works with" you choose the bill type, money in and money out types, the cash desk, the client of a walk-in bill (usually the [general client](/general/registers/partners/#the-general-client)), the default payment method, the screen it opens and whether bills need an open shift. An empty field takes what its kind or the company sets, shown in grey. Press **Save the settings**. Only an administrator saves these.
+In the part "What it works with" you choose the bill type, money in and money out types, the cash desk, the client of a walk-in bill (usually the [general client](/general/registers/partners/#the-general-client)), the default payment method, the screen it opens, whether bills need an open shift, whether bills may be split (**Split bills**, on for restaurants and cafés), and for a repair shop the **Diagnosis service** billed when a client refuses a repair. An empty field takes what its kind or the company sets, shown in grey. Press **Save the settings**. Only an administrator saves these.
 
 ![The Point of sale tab of ByteBuild shop: bill, money in and out types, its cash desk, the walk-in client and Cash by default](/screenshots/general/registers/point-of-sale-tab.png)
 

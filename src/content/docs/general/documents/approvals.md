@@ -7,7 +7,7 @@ sidebar:
 
 Some document types need approval. A document of such a type whose total is over its writer's limit cannot be posted, or turned into the next document, until someone approves it by hand.
 
-**Where:** Documents › Approvals. Limits: Users and rights › Approval limits.
+**Where:** Documents › Approvals. The bell in the top bar shows how many documents wait for you, and opens Approvals. Home shows the same number in **To approve**. Limits: Users and rights › Approval limits.
 **Who:** the Approvals screen in your menu and a limit that covers the document, or an administrator. Only administrators set limits.
 
 ## How it works

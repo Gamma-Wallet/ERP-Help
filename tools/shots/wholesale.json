@@ -28,7 +28,7 @@
     "sleep": 2500
    },
    {
-    "on": "Linked documents"
+    "click": "[role=tab]:has-text(\"Linked documents\"), button:has-text(\"Linked documents\")"
    },
    {
     "sleep": 1500
@@ -69,7 +69,8 @@
     "sleep": 2500
    },
    {
-    "text": "Generate"
+    "text": "More",
+    "exact": true
    },
    {
     "sleep": 1200
@@ -85,7 +86,7 @@
     "sleep": 2500
    },
    {
-    "on": "Linked documents"
+    "click": "[role=tab]:has-text(\"Linked documents\"), button:has-text(\"Linked documents\")"
    },
    {
     "sleep": 1500

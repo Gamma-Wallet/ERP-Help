@@ -10,14 +10,14 @@ A closed period is a lock on posting. Nothing can be posted on a day up to the l
 **Where:** Accounting setup › Closed periods.
 **Who:** anyone with the item in their menu reads. Only an administrator changes it.
 
-The screen has one field: **Locked until**, the last closed day. If the company has more than one active row, the latest date counts.
+Each row has **Locked until**, the last closed day, and an optional **Chart**: the one chart it closes, such as the group chart. Empty closes every chart. A document is refused when a lock with no chart, or a lock on a chart it writes to, covers its posting date. So the group chart can stay open for adjustments while the company's own books are closed, or the other way round.
 
 ![The Closed periods list with Locked until set to the end of last month](/screenshots/general/accounting/closed-periods.png)
 
 ## Lock up to a day
 
 1. Press **Add**, or click the existing row.
-2. Set **Locked until**.
+2. Set **Locked until**, and **Chart** if the lock is for one chart only.
 3. Press **Save**.
 
 From then on, any posting dated on that day or earlier is refused with "the period is closed up to …".
@@ -34,6 +34,8 @@ Sometimes a closed period must be opened again, for example to post a forgotten 
 2. Or press **Switch off…** to remove the lock altogether.
 
 Days after the new date can be posted again. A fiscal year whose last day is now after the lock shows as not closed on Close the year. The row's earlier versions stay in its history.
+
+**Close the year** sets a lock with no chart.
 
 ## What the lock stops
 

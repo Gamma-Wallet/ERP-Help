@@ -16,7 +16,11 @@ After signing in, the page **Where do you work today?** lists the places linked 
 
 ## Change it
 
-Account menu › **Change cost centre**, or press the cost centre line at the top of the side menu.
+Account menu › **Change cost centre**, the company name in the top bar, or the **Workplace** at the foot of the side menu.
+
+## Claude's place
+
+Claude chooses its own place for each sign-in. Each Claude app and each token keeps its own place, even after the server restarts. Choosing a place on the screens does not move Claude, and Claude's choice does not move you.
 
 ## If the list is empty
 

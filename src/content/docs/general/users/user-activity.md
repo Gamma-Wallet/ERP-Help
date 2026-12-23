@@ -20,7 +20,7 @@ You see the activity of your place and the places below it. Days are whole days,
 
 Each row shows **When**, **User** and **Event**: Signed in, Signed out or Wrong password. You see at most 500 rows, newest first.
 
-![The Sign-ins tab for the last seven days, with a few sign-ins, a sign-out and a wrong password](/screenshots/general/users/sign-ins.png)
+![The Sign-ins tab for the last seven days: each sign-in with its user, time and result](/screenshots/general/users/sign-ins.png)
 
 ## Read what was done
 

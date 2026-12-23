@@ -7,13 +7,13 @@ sidebar:
 
 A posted document never changes. To correct it, you make a **reversal**: a new document with From and To swapped, debit and credit swapped, linked to the original and posted straight away. Then, if needed, you post the right document.
 
-**Where:** a posted document › **Generate** › **Reverse…**. The item shows only when your company has a document type that reverses this type.
+**Where:** a posted document › **More** › **Reverse…**. The item shows only when your company has a document type that reverses this type.
 **Who:** write rights on the document's category, and the reversal type given to you with write rights on its category (the Reversals category in the starter configuration).
 
 ## Reverse a whole document
 
 1. Open the posted document.
-2. Press **Generate**, then **Reverse…**
+2. Press **More**, then **Reverse…**
 3. Set the posting date. Today is proposed.
 4. Press **Reverse**.
 
@@ -40,7 +40,7 @@ Debit and credit are shared in proportion. You can reverse again later for what 
 
 ## Reverse a sheet
 
-A posted sheet of journals is reversed whole: **Generate › Reverse…**, set the date, press **Reverse**. Every journal under it is reversed together, all or nothing. Reversing a depreciation journal cancels its run.
+A posted sheet of journals is reversed whole: **More › Reverse…**, set the date, press **Reverse**. Every journal under it is reversed together, all or nothing. Reversing a depreciation journal cancels its run.
 
 ## What you cannot do
 

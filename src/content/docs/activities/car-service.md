@@ -17,6 +17,7 @@ A company made with the activity **Car service (garage)** gets everything of [Se
 | **Repair intake** with *Item*, *Brand and model*, *Serial number or plate*, *Accessories left*, *Defect described*, *Come back on* | Booking a car in |
 | **Repair offer**, made from the intake | Parts and labour for the customer to accept |
 | Screens **Repair board** and **Repair stages**; role **Technician** | The day-to-day work |
+| Service **Diagnosis**, the repair point's **Diagnosis service** in Point-of-sale settings | **Bill the diagnosis** on a refused card: a draft invoice for finding the fault |
 | Stages **Received**, **Offer given**, **Accepted**, **Ready**, **Collected**, **Refused** | Where each job is (Repairs › Repair stages can rename them or add more). The card moves by itself: to **Offer given** when the offer is made, to **Accepted** or **Refused** with the client's answer, and to **Collected** when the bill is made. **Ready** is set by hand |
 
 ## Getting ready
@@ -71,7 +72,7 @@ Eoin checks the car: the service is due and the front pads are worn. On the card
 
 With VAT the offer comes to 336.96: 28.52 on the parts and 21.94 on the labour, each line's VAT to the cent. The card shows the offer and waits for Declan's answer; meanwhile the courier company's van has come in too:
 
-![The repair board: the van in Received with Make the offer, Declan's car with ROF0 and the buttons Accepted and Refused](/screenshots/activities/car-service/board.png)
+![The repair board: the van in Received with Make the offer, Declan's car in Offer given with ROF0 and the buttons Accepted and Refused](/screenshots/activities/car-service/board.png)
 
 ### 3. Accepted
 

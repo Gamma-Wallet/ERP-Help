@@ -22,6 +22,7 @@ When you post a document, Gamma ERP writes entries to the accounts. Which accoun
 - **Which amount** of the document line it takes: the line's value without VAT, its VAT, its value with VAT, the stock cost it moved, and so on.
 - **Which account.** Either an account named on the scenario line, or an account that the engine finds: the account held by the From side or the To side (for example a cash desk's or a bank's own account), or the line's own account on journal lines.
 - **Which cost centre** the entry carries: the From side's, the To side's, or none.
+- **Which chart.** Empty: the company's statutory chart, copied to the charts it maps to. Or another chart of the company, or the group's chart (marked ▲). A line that takes its account from the document writes the statutory chart only.
 
 ## How posting picks a scenario
 
@@ -30,9 +31,11 @@ For each line of the document you post:
 1. Gamma ERP takes the scenarios of this document type and this kind of line.
 2. It keeps those whose scope fits the line.
 3. The most specific one wins. A scenario for "products of type Goods" beats one for "all products".
-4. It works out every entry of every line and checks that total debit equals total credit.
+4. It works out every entry of every line and checks that debit equals credit in each chart.
 
 It is all or nothing: if one line has no scenario, or the entries do not balance, nothing is written.
+
+Each chart must balance on its own. The group's chart is kept in the group's currency: amounts are converted at the company's rate on the posting day, and with no rate the posting is refused. A chart the company fills by account mapping can't also take such lines.
 
 ![The posting scenarios list, with the scenarios of "Sales invoice, goods" visible and one opened](/screenshots/general/accounting/posting-scenarios.png)
 
@@ -66,7 +69,7 @@ Posting writes:
 Debit equals credit, so the posting goes through. A service item line on the same type would use a different scenario, with no stock lines.
 
 :::tip
-Before posting, open the document's **Posting** tab. It shows exactly the entries the document would write, worked out from the saved document.
+Before posting, open the document's **Posting** tab (or the arrow next to **Post** › **Preview posting**). It shows the entries the document would write, one table for each chart, each **Balanced** or **Not balanced**. A changed draft is saved first and stays a draft.
 :::
 
 ## The client's balance is separate
@@ -79,7 +82,7 @@ The client's balance is not an account entry. Each side of the document type say
 2. Choose the document type × kind of line and the scope. Give it a name.
 3. Press **Save**.
 4. Under Accounting setup › Scenario lines, add its lines: side, amount, where the account comes from, and the account if it is named.
-5. Open Accounting setup › Unbalanced scenarios and press **Show** to check it.
+5. Open Accounting setup › Unbalanced scenarios: it checks every scenario as it opens (**Refresh** checks again).
 
 Documents posted from now on use it. Entries already posted never change. Switching a scenario or a line off stops posting from using it; it is not deleted.
 
@@ -87,7 +90,7 @@ Documents posted from now on use it. Entries already posted never change. Switch
 
 Unbalanced scenarios tries every active scenario on two sample lines and lists the ones that cannot balance, or have no lines, and why. The samples include a sold asset's cost, depreciation and book value, so asset sale lines are checked too. A depreciation scenario of a book that does not post (the Tax book), or one that depreciates nothing (Land: no months, 0 %), needs no lines and is not listed. It changes nothing. An empty list says *Every scenario balances.*
 
-![The Unbalanced scenarios check after Show: Every scenario balances](/screenshots/general/accounting/unbalanced-scenarios.png)
+![The Unbalanced scenarios check: Every scenario balances](/screenshots/general/accounting/unbalanced-scenarios.png)
 
 ## If posting is refused
 
@@ -96,6 +99,9 @@ Unbalanced scenarios tries every active scenario on two sample lines and lists t
 - **Debit is not equal to credit**: a scenario line is missing or on the wrong side. Run Unbalanced scenarios.
 - **An entry would go to a group account**: name an account under it.
 - **An account has no mapped account** in the company's second chart: see Account mapping.
+- **In chart …, debit … ≠ credit …**: the lines of that chart don't balance.
+- **The chart … is kept in …: the company has no rate of …**: enter the group currency's rate for the day.
+- **The period is closed up to …**: also when the group's chart, or a lock on one of the charts, is closed.
 
 An amount of 0 writes nothing. Scenario errors come as a full list, not one at a time.
 

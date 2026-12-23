@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Every document in Gamma ERP has a **document type**: sales invoice, purchase order, point-of-sale receipt, goods transfer, depreciation journal and so on. The type decides how its documents behave: whether posting books anything, which type reverses it, who may use it, which sides and lines it has, its VAT groups and its payment methods. All of this is your company's configuration, filled in by the starter pack of your country, not built into the program.
+Every document in Gamma ERP has a **document type**: sales invoice, purchase order, point-of-sale receipt, goods transfer, depreciation journal and so on. The type decides how its documents behave: whether posting books anything, which type reverses it, who may use it, which sides and lines it has, its VAT groups, its payment methods and its own fields (properties). All of this is your company's configuration, filled in by the starter pack of your country, not built into the program.
 
 **Where:** System settings › Document types.
 **Who:** anyone with it in their menu can read it. Only an administrator changes anything; for others the fields stay off.
@@ -19,7 +19,8 @@ On the left are the types, grouped by document category (Sales, Purchases, Order
 | General | What the type does (below) |
 | Users | Who may use it |
 | From / To | Who or what each side of the document can be, such as a warehouse and a client |
-| Transaction types, VAT groups, Payment methods | Which lines, VAT groups and payment methods its documents offer |
+| Properties | The type's own fields, filled on each of its documents: a delivery address, a delivery date, a contract number |
+| Transaction types, VAT groups, Payment methods | Which lines, VAT groups and payment methods its documents offer. On the line types, the column **Revalues receivables** marks the line types a revaluation uses. |
 
 ![The General tab of Sales invoice, goods, with its boxes ticked](/screenshots/general/setup/document-type-general.png)
 
@@ -37,8 +38,14 @@ The main boxes:
 - **Over the limit of its writer it waits for approval.** See [Approval limits](/general/users/approval-limits/).
 - **Its posted documents sell the fixed assets on their lines.** See [Selling and lending assets](/general/fixed-assets/selling-and-lending/).
 - **A contract billed by a plan**, **Can be marked accepted or refused by the client**, and the boxes for the production point display, the Production screen and the repair board.
+- **Posts to this chart only.** Its documents post to that chart only, as they are, not mapped: a group adjustment journal. Empty: the statutory chart, mapped to the others.
+- **Make a group adjustment journal** (on a journal sheet type): choose the group **Chart** and the **Journal to copy**, press **Make**. It copies the sheet and the journal, with their reversals, posting to the group chart only.
 
 The change applies from now on. The old settings stay as history.
+
+## The type's own fields
+
+On **Properties**, an administrator presses **Edit the properties**, then adds, changes or removes fields, or copies them from another type (**Copy from a type…**), and presses **Save**. They are the same kinds of field as on a register's type. They show on the document's **Properties** tab, next to **Header**. A required one must be filled before the document saves. They are not printed and not asked at the till. A field the ERP itself reads shows "Used by the ERP": its code can't change and it can't be removed.
 
 ## Who may use the type
 
@@ -54,6 +61,14 @@ The screen has no **New** button. A new type is added from a file, then finished
 4. Choose the new type and fill in its tabs.
 
 The buttons show for those with Migration in their menu. See [Bringing in your data](/general/setup/bringing-in-data/). A type's numbers run from its first to its last number; the next number can be set in the Migration step **Next document numbers**.
+
+## Codes
+
+A type's code starts its documents' numbers (INV1, INV2…). The menus, the list's type filter and the search show the type's name only. Each country's starter pack writes the codes in the country's language. Albania: the point-of-sale receipt is FPOS, its reversal FSPOS, the point-of-sale order PPOS. Ireland and Malta keep theirs. A company made before 22 December gets the new codes from Configuration updates. A code you changed yourself stays. Documents already made keep their numbers.
+
+## Configuration updates
+
+A company gets its country pack when it is made. Later changes to the pack come as **updates**: System settings › **Configuration updates** lists them with "Not yet" or the day applied. **Show** lists row by row what it would add, change or switch off. A row you changed yourself is left out, and your own value stays. **Apply the update** does it all or nothing, once. Administrators only.
 
 ## Configuration lists
 

@@ -13,7 +13,7 @@ Every step is started by a person: posting, billing a contract, running deprecia
 
 ## A posted document is final
 
-A draft can be changed or thrown away. A **posted** document cannot be edited or deleted. To correct it, you make a **reversal**: a new document that undoes it, all of it or part of it. Then you post the right one. The history always shows both.
+A draft can be changed or thrown away. A **posted** document cannot be edited or deleted. To correct it, you make a **reversal**: a new document that undoes it, all of it or part of it. Then you post the right one. The history always shows both. **Undo** on a removed line works only on a draft, before you save.
 
 ## Nothing is deleted
 
@@ -29,4 +29,4 @@ Your menu shows only what was given to you or your role. A document type, a repo
 
 ## Two languages
 
-Each company works in its own language and in English. Names you type have a row for each. The chart of accounts stays in the country's language, and printed documents use the company's language.
+Each company works in its own language and in English. Names you type have a row for each. The chart of accounts stays in the country's language, and printed documents use the company's language. Dates and amounts follow the company's country on every screen, whatever language you read it in.

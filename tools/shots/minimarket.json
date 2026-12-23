@@ -183,6 +183,18 @@
   "name": "activities/minimarket/till-shift",
   "actions": [
    {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "wait": "input[aria-label='Scan a barcode']"
+   },
+   {
+    "sleep": 2500
+   },
+   {
     "text": "Shift"
    },
    {

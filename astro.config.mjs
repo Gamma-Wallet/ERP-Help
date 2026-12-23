@@ -17,6 +17,7 @@ export default defineConfig({
 			lastUpdated: true,
 			sidebar: [
 				{ label: 'Start here', items: [{ autogenerate: { directory: 'start-here' } }] },
+				{ label: 'Setup and configuration', items: [{ autogenerate: { directory: 'setup' } }] },
 				{
 					label: 'General (every business)',
 					items: [

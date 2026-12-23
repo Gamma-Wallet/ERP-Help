@@ -48,7 +48,7 @@ On 2 December Nordic Network delivers 10 routers at 42.00 and 20 cables at 1.80,
 
 ## A business on a monthly contract
 
-**Offer and contract.** On 24 November the clinic gets an offer, QUOS0, for business fibre at 89.00 a month. They accept on 27 November with their reference RDC-NET-24. On the offer, **Generate › Sales contract, services** makes SCONS0, with **Start date** 1 December 2026 and **End date** 30 November 2028, a two-year term. It is posted, and its billing plan is set to every 1 month from 1 December.
+**Offer and contract.** On 24 November the clinic gets an offer, QUOS0, for business fibre at 89.00 a month. They accept on 27 November with their reference RDC-NET-24. On the offer, **More › Sales contract, services** makes SCONS0, with **Start date** 1 December 2026 and **End date** 30 November 2028, a two-year term. It is posted, and its billing plan is set to every 1 month from 1 December.
 
 ![Sales contract SCONS0 to Riverside Dental Clinic: 1 Gb fibre at 89.00 a month, billed every month, 1 December 2026 to 30 November 2028](/screenshots/activities/isp/contract.png)
 
@@ -60,7 +60,7 @@ On 2 December Nordic Network delivers 10 routers at 42.00 and 20 cables at 1.80,
 
 **Make the invoices** makes the draft INVS1 and moves the contract's next date to 1 January 2027:
 
-![After the run: INVS1 made from SCONS0, No contract is due, and the message 1 invoice made.](/screenshots/activities/isp/invoice-run-made.png)
+![After the run: the invoice made from SCONS0, No contract is due, and the message 1 invoice made.](/screenshots/activities/isp/invoice-run-made.png)
 
 INVS1, checked and posted, books 2201 109.47 against 5002 89.00 and 4401 20.47. The invoice run is explained step by step on the [Service](/activities/service/) page.
 
@@ -90,7 +90,7 @@ The two routers at clients are worth 42.00 each at cost. The report also counts 
 
 **Take payment** makes this month's receipt from the contract, posts it, and opens the usual Pay screen. Ciara chooses **Cash** and types the 60.00 Mary hands over; the till shows 4.65 change:
 
-![Pay: RCPT0 55.35, Cash, received 60, change 4.65, Pay 55.35](/screenshots/activities/isp/till-contract-pay.png)
+![Pay: the contract payment, 55.35, Cash, received 60, change 4.65, Pay 55.35](/screenshots/activities/isp/till-contract-pay.png)
 
 **Pay 55.35** finishes it, and the till confirms "Paid 55.35; change 4.65."
 

@@ -118,64 +118,20 @@
  {
   "user": "niamh.till",
   "place": "Till 1",
-  "name": "activities/flower-shop/tmp-sale1",
-  "actions": [
-   {
-    "text": "Pay 3"
-   },
-   {
-    "sleep": 7000
-   }
-  ]
- },
- {
-  "user": "niamh.till",
-  "place": "Till 1",
-  "name": "activities/flower-shop/tmp-sale2",
-  "actions": [
-   {
-    "on": "Plants"
-   },
-   {
-    "sleep": 800
-   },
-   {
-    "on": "Phalaenopsis orchid in pot"
-   },
-   {
-    "sleep": 700
-   },
-   {
-    "text": "Pay"
-   },
-   {
-    "sleep": 1200
-   },
-   {
-    "on": "Credit card"
-   },
-   {
-    "sleep": 600
-   },
-   {
-    "text": "Exact"
-   },
-   {
-    "sleep": 500
-   },
-   {
-    "text": "Pay 3"
-   },
-   {
-    "sleep": 7000
-   }
-  ]
- },
- {
-  "user": "niamh.till",
-  "place": "Till 1",
   "name": "activities/flower-shop/till-shift",
   "actions": [
+   {
+    "menu": [
+     "Point of sale",
+     "Open the point of sale"
+    ]
+   },
+   {
+    "wait": "input[aria-label='Scan a barcode']"
+   },
+   {
+    "sleep": 2500
+   },
    {
     "text": "Shift"
    },

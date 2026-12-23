@@ -66,7 +66,7 @@ The bill RCPT0 books 2201 Trade debtors 16.73 against 5001 Sales of goods 13.60 
 
 At 8 o'clock Lounge 2 orders two pints of lager. Conor sends the round (PSO1) and leaves the tab open. At 9 they order the same again with two whiskeys. The first round is listed at the top of the table; the new one is below it:
 
-![Lounge 2: the first round PSO1 15.25 with Cancel; the new round 2 Pint of lager 15.25 and 2 Irish whiskey 15.99, 31.24; Pay 15.25](/screenshots/activities/bar/tab-round2.png)
+![Lounge 2: the first round, sent, 15.25 with Cancel; the new round 2 Pint of lager 15.25 and 2 Irish whiskey 15.99, 31.24; Pay 15.25](/screenshots/activities/bar/tab-round2.png)
 
 After **Send** the lounge shows the table's tab, 46.49. *Open* at the top is the total of every open place:
 
@@ -77,6 +77,8 @@ At closing time Lounge 2 pays the tab by card. **Pay 46.49** makes one bill from
 ![Pay: New bill, Lounge 2, 46.49, credit card, received 46.49](/screenshots/activities/bar/tab-pay.png)
 
 RCPT1 books 5001 37.80 and 4401 8.69 against 2201 46.49. The four pints take 2.272 L of lager and the two whiskeys 0.071 L from the bottle. POSR1 puts the 46.49 into 2803, the bank.
+
+If the lounge table pays separately, **Split by items** bills each person's rounds on their own. See [Restaurant](/activities/restaurant/).
 
 ## Closing the shift
 

@@ -17,6 +17,7 @@ A company made with the activity **Computer shop (assembly and repairs)** gets, 
 | Documents for purchases, sales, transfers, **Production**, point-of-sale bills and money, **Repair intake** and **Repair offer** | The work below |
 | Screens **Point of sale**, **Repair board**, **Orders to produce**, **Recipes**, **Serial numbers** | The day-to-day screens |
 | Roles **Cashier** and **Technician** | Staff at the till and at the repair desk |
+| Service **Diagnosis**, the repair point's **Diagnosis service** in Point-of-sale settings | **Bill the diagnosis** on a refused card: a draft invoice for finding the fault |
 
 ## Getting ready
 

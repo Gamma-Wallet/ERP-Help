@@ -53,6 +53,18 @@ If that day already has a rate, it changes and the old one stays as history.
 
 The company's own currency is set when the company is made. It can only change from the start of a fiscal year, as part of closing the year.
 
+## Exchange differences and revaluation
+
+A payment of an invoice in another currency books an exchange gain or loss: see [Payments and open invoices](/general/documents/payments-and-open-invoices/).
+
+At a month or year end, **Currencies and payments › Revalue foreign currency** brings the open invoices in other currencies to a day's rate.
+
+1. Pick the **Day** and read each invoice's difference.
+2. **Make the draft** makes a Revaluation sheet.
+3. Check it and post it.
+
+The partner's balance takes the difference in Lcu (the company currency). The invoice stays open in its own currency. Nothing runs by itself.
+
 ## If it is refused
 
 - "A currency code is three letters, such as EUR."
