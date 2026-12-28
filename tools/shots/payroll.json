@@ -100,5 +100,67 @@
     "sleep": 2000
    }
   ]
+ },
+ {
+  "user": "ie-service",
+  "name": "general/payroll/staff-details",
+  "actions": [
+   {
+    "menu": [
+     "Payroll",
+     "Employees"
+    ]
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "on": "Staff"
+   },
+   {
+    "sleep": 900
+   },
+   {
+    "on": "Tomás Ryan"
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "reveal": "BIC"
+   },
+   {
+    "sleep": 500
+   }
+  ],
+  "height": 1000
+ },
+ {
+  "user": "ie-service",
+  "name": "general/payroll/show-on-payslip",
+  "actions": [
+   {
+    "menu": [
+     "Payroll",
+     "Employees"
+    ]
+   },
+   {
+    "sleep": 1000
+   },
+   {
+    "text": "Set up"
+   },
+   {
+    "sleep": 1500
+   },
+   {
+    "on": "Worker"
+   },
+   {
+    "sleep": 1800
+   }
+  ],
+  "height": 950
  }
 ]

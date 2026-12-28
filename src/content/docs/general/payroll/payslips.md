@@ -2,7 +2,7 @@
 title: Payslips
 description: Make, post, pay and correct a payslip in Gamma ERP. A payslip is a financial document like a bill - its lines post to the chart of accounts, and what is owed goes on the employee's balance.
 sidebar:
-  order: 2
+  order: 3
 ---
 
 A payslip is a financial document, like a bill. It has lines, it is a draft until you post it, and posting writes it in the chart of accounts. Make one for each employee every month, with one line per pay item.
@@ -58,6 +58,20 @@ These are the accounts of the Irish starter pack. Yours are in your [posting gro
 
 ![The Posting tab of PSL1: debit and credit both 2,948.00, balanced](/screenshots/general/payroll/posting.png)
 
+## Print it
+
+Open the payslip and press **More › Print**. The PDF is in your company's language and shows:
+
+- your company and its details, the month, and the employee with the [details you chose](/general/payroll/staff-details/#choose-what-the-payslip-prints);
+- the earnings with quantity and rate, and the gross pay;
+- the deductions;
+- the **net to pay**, and the IBAN it goes to;
+- the employer costs, apart, because they are not taken from the pay.
+
+![A payslip of Tomás Ryan as a PDF, still a draft: his details, gross pay 2,320.00, deductions 370.00, net to pay 1,950.00 with the IBAN, and the employer costs](/screenshots/general/payroll/payslip-print.png)
+
+This one is a draft, so it says it is not posted. Posting removes that line and keeps the employee's details as they are that day. A payslip posted before your ERP had staff details prints none.
+
 ## Pay it
 
 Make a **Wage payment** to the employee from the bank or the cash desk, as in the [Service](/activities/service/#wages-and-rent-from-the-bank) scenario. A wage payment doesn't name the payslip it pays: the two meet on the employee's balance.
@@ -87,5 +101,6 @@ Ask in your own words; Claude shows what it will do and waits for your yes. For 
 
 ## Related
 
+- [Staff details](/general/payroll/staff-details/)
 - [Pay settings](/general/payroll/pay-settings/)
 - [The life of a document](/general/documents/life-cycle/)

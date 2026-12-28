@@ -2,7 +2,7 @@
 title: Pay settings
 description: Set up payroll in Gamma ERP - the pay items, and what each employee is paid for a month, a shift or an hour, from a day on. As a grid of everyone, or as the contract of one employee.
 sidebar:
-  order: 1
+  order: 2
 ---
 
 Before the first payslip, set two things: the **pay items** (what you pay for) and the **pay settings** (what each employee gets for one of them). The payslips then fill in the rates.
@@ -15,7 +15,7 @@ The pictures are from the demo company Brightway Office Cleaning. All amounts ar
 
 - **No Payroll menu?** Your company was made before payroll was added. An administrator applies two [configuration updates](/setup/configuration-updates/): **Payslips**, then **Pay settings**.
 - Payslips are not in the starter packs of Belgium, Czechia, France, Greece, Italy, Luxembourg, North Macedonia, Portugal, Romania, Slovakia and Spain yet.
-- Add your staff under Payroll › **Employees**.
+- Add your staff under Payroll › **Employees**, with their [details](/general/payroll/staff-details/).
 
 ## 1. Add the pay items
 
