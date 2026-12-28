@@ -66,6 +66,7 @@ Companies made before 28 December 2026 also lack these:
 | Payslips | The payslip document, its lines, posting groups and the Payroll menu. |
 | Pay settings | The Pay settings screen in the Payroll menu. Apply Payslips first. |
 | Staff details | Personal and social insurance numbers, bank account and more on every employee, and which of them the payslip prints. |
+| Payroll: rates and formulas | The Rates and formulas screen in the Payroll menu, for the Calculate button on payslips. Apply Payslips first. |
 | Balance sheet and profit and loss lines (Cyprus) | The lines the accounts are shown on in the statements. |
 
 Apply them oldest first. A later one may need a row an earlier one adds; it then shows those rows as Left out.

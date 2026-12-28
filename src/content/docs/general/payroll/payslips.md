@@ -2,7 +2,7 @@
 title: Payslips
 description: Make, post, pay and correct a payslip in Gamma ERP. A payslip is a financial document like a bill - its lines post to the chart of accounts, and what is owed goes on the employee's balance.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 A payslip is a financial document, like a bill. It has lines, it is a draft until you post it, and posting writes it in the chart of accounts. Make one for each employee every month, with one line per pay item.
@@ -25,14 +25,14 @@ Type every amount as a positive number. The kind of line does the rest.
 
 1. Press **New Payslip**. Pick the employee and the company or place that pays.
 2. Add a line for each pay item, with the quantity: 1 month, or 18 shifts. The rate comes from the [pay settings](/general/payroll/pay-settings/) in force on the document date. You can change it.
-3. Add the deductions and the employer costs, and type their amounts.
+3. Press **Calculate**: the deductions and employer costs are worked out from your [rates and formulas](/general/payroll/rates-and-formulas/). Or add those lines and type their amounts.
 4. Save, check, and **Post**.
 
 :::caution
-Gamma ERP does not work out insurance and tax yet. Get the amounts from your accountant or your country's calculator.
+Gamma ERP has no country's insurance and tax rates in it. Enter your own first, from your tax authority or your accountant.
 :::
 
-Tomás Ryan worked 18 day shifts and 4 night shifts in December. The amounts are invented:
+Tomás Ryan worked 18 day shifts and 4 night shifts in December. Here the amounts were typed, and they are invented:
 
 | Line | Quantity | Rate | Amount |
 |---|--:|--:|--:|
@@ -95,6 +95,7 @@ A posted payslip is final. Open it, choose **More › Reverse…**, and make a n
 Ask in your own words; Claude shows what it will do and waits for your yes. For example:
 
 - *"Make Tomás's December payslip: 18 day shifts, 4 night shifts, PRSI 95, tax 275, employer PRSI 258."* (`save_draft_document` with a payslip)
+- *"Calculate the insurance and tax."* (`calculate_document`)
 - *"Post it."* (`post_document`)
 - *"Pay him from the bank."* (`save_draft_document` with a wage payment)
 :::
@@ -103,4 +104,5 @@ Ask in your own words; Claude shows what it will do and waits for your yes. For 
 
 - [Staff details](/general/payroll/staff-details/)
 - [Pay settings](/general/payroll/pay-settings/)
+- [Rates and formulas](/general/payroll/rates-and-formulas/)
 - [The life of a document](/general/documents/life-cycle/)

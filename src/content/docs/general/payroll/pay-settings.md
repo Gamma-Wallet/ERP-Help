@@ -13,7 +13,7 @@ The pictures are from the demo company Brightway Office Cleaning. All amounts ar
 
 ## Before you start
 
-- **No Payroll menu?** Your company was made before payroll was added. An administrator applies two [configuration updates](/setup/configuration-updates/): **Payslips**, then **Pay settings**.
+- **No Payroll menu?** Your company was made before payroll was added. An administrator applies the [configuration updates](/setup/configuration-updates/): **Payslips**, then **Pay settings**. For [rates and formulas](/general/payroll/rates-and-formulas/), also **Payroll: rates and formulas**.
 - Payslips are not in the starter packs of Belgium, Czechia, France, Greece, Italy, Luxembourg, North Macedonia, Portugal, Romania, Slovakia and Spain yet.
 - Add your staff under Payroll › **Employees**, with their [details](/general/payroll/staff-details/).
 
@@ -71,5 +71,6 @@ Ask in your own words; Claude shows what it will do and waits for your yes. For 
 
 ## Related
 
+- [Rates and formulas](/general/payroll/rates-and-formulas/)
 - [Payslips](/general/payroll/payslips/)
 - [Products](/general/registers/products/)
