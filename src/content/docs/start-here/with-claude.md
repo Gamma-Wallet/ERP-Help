@@ -31,4 +31,17 @@ Add a custom connector with the address `https://<your ERP>/mcp` and no token. C
 - **Its own place.** Before it reads or writes, Claude chooses where to work, as you do after signing in. Each sign-in keeps its own place, even after the server restarts.
 - **Nothing runs by itself.** Claude acts only when you ask.
 
+## Changing how the ERP works: configuration, not code
+
+Gamma ERP is open source, so an AI assistant may offer to change its code. It doesn't need to. Accounts, VAT, document types, pay items, menus and rights are your company's configuration.
+
+Ask for the result you want. The assistant should then:
+
+1. Read the page of the guide that covers it (`search_guide`, `read_guide`).
+2. Read your configuration as it is now.
+3. Show you what will change, and wait for your yes.
+4. Change the configuration by the guide's instructions, and leave the code alone.
+
+If the configuration can't do what you want, the assistant should say so and let you decide. The rule for assistants is in the guide: [Changing the configuration](https://github.com/Gamma-Wallet/GammaERP/blob/develop/.md/changing-the-configuration.md).
+
 Each scenario in this help ends with a **Do it with Claude** box: what to ask, and which tools Claude will use.

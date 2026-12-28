@@ -20,11 +20,12 @@ A new company already holds its country's starter pack: a statutory chart of acc
 | 9 | Registers | Types, categories and properties of products, clients and suppliers, staff. | [Products](/general/registers/products/), [Clients and suppliers](/general/registers/partners/) |
 | 10 | Money | Payment methods, currencies and daily rates, bank statement formats (CSV or CAMT.053), open banking. | [Payment methods](/general/money/payment-methods/), [Currencies and rates](/general/money/currencies-and-rates/), [Bank statements](/general/money/bank-statements/), [Open banking](/integrations/open-banking/) |
 | 11 | Users and rights | Users, roles, which menus and categories each may use, approval limits. | [Users and roles](/general/users/users-and-roles/), [Rights](/general/users/rights/), [Approval limits](/general/users/approval-limits/) |
-| 12 | Your data | Accounts, clients, products, prices, staff and opening balances from Excel. | [Bringing in your data](/general/setup/bringing-in-data/) |
-| 13 | Later changes | New configuration of the country pack, applied when you choose. | [Configuration updates](/setup/configuration-updates/) |
+| 12 | Payroll | Pay items, what each employee is paid, and who may see it. | [Pay settings](/general/payroll/pay-settings/), [Payslips](/general/payroll/payslips/) |
+| 13 | Your data | Accounts, clients, products, prices, staff and opening balances from Excel. | [Bringing in your data](/general/setup/bringing-in-data/) |
+| 14 | Later changes | New configuration of the country pack, applied when you choose. | [Configuration updates](/setup/configuration-updates/) |
 
 :::note[Configuration, not code]
-Everything on these pages is your company's configuration: rows you can read, change and switch off. The program only guarantees that a posting is all or nothing, that each chart balances, and that nothing is ever deleted. A starter pack only proposes rows.
+Everything on these pages is your company's configuration: rows you can read, change and switch off. The program only guarantees that a posting is all or nothing, that each chart balances, and that nothing is ever deleted. A starter pack only proposes rows. The same holds for AI assistants: they [change the configuration, not the code](/start-here/with-claude/#changing-how-the-erp-works-configuration-not-code).
 :::
 
 ## A group of companies

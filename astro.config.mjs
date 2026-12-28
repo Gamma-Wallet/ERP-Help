@@ -25,6 +25,7 @@ export default defineConfig({
 						{ label: 'Accounting and VAT', collapsed: true, items: [{ autogenerate: { directory: 'general/accounting' } }] },
 						{ label: 'Registers', collapsed: true, items: [{ autogenerate: { directory: 'general/registers' } }] },
 						{ label: 'Money and banks', collapsed: true, items: [{ autogenerate: { directory: 'general/money' } }] },
+						{ label: 'Payroll', collapsed: true, items: [{ autogenerate: { directory: 'general/payroll' } }] },
 						{ label: 'Stock and production', collapsed: true, items: [{ autogenerate: { directory: 'general/stock' } }] },
 						{ label: 'Fixed assets', collapsed: true, items: [{ autogenerate: { directory: 'general/fixed-assets' } }] },
 						{ label: 'Reports', collapsed: true, items: [{ autogenerate: { directory: 'general/reports' } }] },

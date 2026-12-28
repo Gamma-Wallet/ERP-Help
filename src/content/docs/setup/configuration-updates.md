@@ -59,7 +59,15 @@ Companies made before 21 December 2026 lack these until they apply their updates
 | Redesign | The new built-in skins. A skin you changed yourself stays. |
 | Local document codes (Albania and others) | Document type codes in the country's own language. |
 
-Apply them oldest first. Updates are independent, but a later one may need a row an earlier one adds; it then shows those rows as Left out.
+Companies made before 28 December 2026 also lack these:
+
+| Update | What it brings |
+|---|---|
+| Payslips | The payslip document, its lines, posting groups and the Payroll menu. |
+| Pay settings | The Pay settings screen in the Payroll menu. Apply Payslips first. |
+| Balance sheet and profit and loss lines (Cyprus) | The lines the accounts are shown on in the statements. |
+
+Apply them oldest first. A later one may need a row an earlier one adds; it then shows those rows as Left out.
 
 ## From the server
 

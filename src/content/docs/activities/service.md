@@ -85,7 +85,7 @@ Next month the run finds SCONS0 again on 1 January, and so on until the end date
 
 ![Wage payment PAYW0 to Aoife Kelly: 2,100.00 from the Business current account](/screenshots/activities/service/wage-payment.png)
 
-A wage payment pays wages already owed: it clears 4203. The wage cost itself, with its taxes, is booked by the payroll entry for the month.
+A wage payment pays wages already owed: it clears 4203. The wage cost itself, with its taxes, is booked by the month's [payslips](/general/payroll/payslips/).
 
 **Rent.** On 1 December, **Rent payment** PAYR0 to the landlord S003, "Rent December", 950.00, posts 7101 Rent against 2803 Bank.
 

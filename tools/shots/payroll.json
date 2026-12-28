@@ -1,0 +1,104 @@
+[
+ {
+  "user": "ie-service",
+  "name": "general/payroll/grid",
+  "actions": [
+   {
+    "menu": [
+     "Payroll",
+     "Pay settings"
+    ]
+   },
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-service",
+  "name": "general/payroll/contract",
+  "actions": [
+   {
+    "click": "a:has-text('Tomás Ryan')"
+   },
+   {
+    "sleep": 2000
+   }
+  ]
+ },
+ {
+  "user": "ie-service",
+  "name": "general/payroll/payslips",
+  "actions": [
+   {
+    "menu": [
+     "Payroll",
+     "Payslips"
+    ]
+   },
+   {
+    "sleep": 2500
+   }
+  ]
+ },
+ {
+  "user": "ie-service",
+  "name": "general/payroll/payslip",
+  "actions": [
+   {
+    "on": "PSL1"
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "text": "Hide the activity"
+   },
+   {
+    "sleep": 600
+   }
+  ],
+  "height": 1100
+ },
+ {
+  "user": "ie-service",
+  "name": "general/payroll/posting",
+  "actions": [
+   {
+    "click": "[role=tab]:has-text(\"Posting\")"
+   },
+   {
+    "sleep": 2000
+   }
+  ],
+  "height": 1200
+ },
+ {
+  "user": "ie-service",
+  "name": "general/payroll/staff-ledger",
+  "actions": [
+   {
+    "menu": [
+     "Payroll",
+     "Staff ledger"
+    ]
+   },
+   {
+    "sleep": 2500
+   },
+   {
+    "pick": [
+     "Staff",
+     "Tomás Ryan"
+    ]
+   },
+   {
+    "text": "Show",
+    "exact": true
+   },
+   {
+    "sleep": 2000
+   }
+  ]
+ }
+]
